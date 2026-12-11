@@ -27,7 +27,7 @@ Esta habilidad se activa cuando el usuario solicita programar, diseñar o evalua
 
 1. **Fase 1 — Mapa de Relaciones Curriculares por Producto (100 % RAs y CEs):**
    * Inventario previo obligatorio del 100 % de los RAs y CEs oficiales del módulo (calcados literalmente del BOE/TodoFP y decreto autonómico).
-   * Asociación relacional de todos los CEs a productos técnicos tangibles o desempeños presenciales en taller/laboratorio en **1 fila independiente por Producto (Columna 1 = Producto)** con codificación alfanumérica unificada (`[RA].[CE].[Bloque Contenidos].[OG].[CPPS].[Producto]`), aplicando la **Doble Evidencia Profesional** (entregable documentado/digital + verificación presencial en taller) cuando el RA admita IA como copiloto.
+   * Asociación relacional de todos los CEs a productos técnicos tangibles o desempeños presenciales en taller/laboratorio en **1 fila independiente por Producto (Columna 1 = Producto)** con codificación alfanumérica unificada (`[RA].[CE].[Bloque Contenidos].[OG].[CPPS].[Producto]`), aplicando la **Doble Evidencia Profesional** (entregable documentado/digital + verificación presencial en taller) cuando el RA admita IA como copiloto e incluyendo una columna final breve de **Naturaleza Técnica (CE/RA) e Implicación de la IA** (copiloto documentado, auditoría técnica o ejecución presencial sin IA con EPIs).
 2. **Fase 2 — Rúbricas Analíticas por Producto con Graduadores Técnicos (100 % Productos y CEs):**
    * **Una rúbrica analítica independiente por cada Producto tangible** de la Fase 1 (prohibido agrupar varios productos en una sola rúbrica).
    * **Verbo técnico invariable** en los 4 niveles (Insuficiente 1-4, Suficiente/Bien 5-6, Notable 7-8, Sobresaliente 9-10).

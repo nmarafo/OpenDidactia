@@ -89,10 +89,11 @@ Al concluir cada fase o unidad didáctica, el agente **se detiene obligatoriamen
 7. **Clasificación Obligatoria por Producto (1 fila = 1 Producto; PROHIBIDO clasificar o agrupar por Criterio):**
    * Cada Producto (`[Criterio].[Secuencia]`) ocupa **su propia fila independiente** (`2N` filas para `N` criterios) con el Producto en la **Columna 1**, su fracción textual del criterio, sus Descriptores Operativos (o CC en Infantil) y sus Saberes Básicos específicos (Bloque y n.º oficial). Queda terminantemente prohibido agrupar los 2 productos de un criterio en una sola fila o asignar descriptores y saberes en bloque al criterio.
    * **Tabla de Deconstrucción Obligatoria (Columna 1 = Producto):**
-     `| Instrumento de Evaluación (Producto Numerado) | N.º Criterio | Parte del Criterio Evaluada (Cita Textual) | Descriptores Operativos / Comp. Clave del Producto | Saberes Básicos del Producto (Bloque y N.º Oficial) |`
+     `| Instrumento de Evaluación (Producto Numerado) | N.º Criterio | Parte del Criterio Evaluada (Cita Textual) | Descriptores Operativos / Comp. Clave del Producto | Saberes Básicos del Producto (Bloque y N.º Oficial) | Naturaleza (CE) e Implicación de la IA |`
+     *(En la columna final, explicar en 1-2 líneas la naturaleza del producto respecto al CE —creación/análisis vs. presencial— y el papel concreto de la IA: apoyo ético contrastado, auditoría crítica o sin IA; en Educación Infantil, concretar únicamente la naturaleza lúdica, manipulativa u observacional sin IA del alumnado).*
    * *Micro-ejemplo (2 filas independientes para el criterio 1.1):*
-     `| **1.1.1.** [Producto A] | 1.1 | *"[Primera parte literal]"* | [Descriptores A] | [Bloque y n.º específicos de 1.1.1] |`
-     `| **1.1.2.** [Producto B] | 1.1 | *"[Segunda parte literal]"* | [Descriptores B restantes] | [Bloque y n.º específicos de 1.1.2] |`
+     `| **1.1.1.** [Producto A] | 1.1 | *"[Primera parte literal]"* | [Descriptores A] | [Bloque y n.º específicos de 1.1.1] | Creación/análisis (IA apoyo ético contrastado) |`
+     `| **1.1.2.** [Producto B] | 1.1 | *"[Segunda parte literal]"* | [Descriptores B restantes] | [Bloque y n.º específicos de 1.1.2] | Desempeño presencial/oral (sin IA; defensa en vivo) |`
 8. **Línea de Auditoría de Cobertura:** Antes del menú de control inter-fase, imprimir obligatoriamente:  
    `✅ Control de Cobertura por Producto: 100% cubierto (N de N criterios oficiales deconstruidos en 2N productos en filas individuales | 100% descriptores repartidos | 0 omitidos)`.
 

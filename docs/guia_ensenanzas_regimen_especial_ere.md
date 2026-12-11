@@ -69,7 +69,7 @@ Cualquier agente de IA que trabaje en el marco ERE debe aplicar rigurosamente lo
 
 Cuando el alumnado dispone de IA capaz de redactar ensayos, memorias técnicas, análisis armónicos o guiones escritos, la planificación ERE refuerza la verificación presencial e interpersonal sin alterar la normativa sectorial de cada enseñanza:
 
-1. **Fase 1 clasificada por Evidencia / Producto (Columna 1 = Evidencia):** Cada prueba, audición, proyecto o tarea comunicativa ocupa su propia fila independiente (prohibido agrupar por criterio), combinando entregables escritos/proyectuales con desempeño presencial verificable.
+1. **Fase 1 clasificada por Evidencia / Producto (Columna 1 = Evidencia):** Cada prueba, audición, proyecto o tarea comunicativa ocupa su propia fila independiente (prohibido agrupar por criterio), incluyendo en la columna final (`Naturaleza [CE/RA] e Implicación IA`) la explicación breve de cómo responde al criterio/RA, qué verificación presencial exige y qué uso de IA se permite o excluye según la rama.
 2. **Fase 2 con calificación estrictamente individual y rigor sectorial:** Queda prohibido asignar porcentajes arbitrarios a la «actitud» o a la simple presencialidad (salvo el porcentaje legal de pérdida de evaluación continua previsto en la norma) y emitir calificaciones grupales indistintas. Las dinámicas entre iguales (críticas de taller, *peer-critique* en EEAASS o *feedback* tras audiciones) son **exclusivamente formativas**.
 
 | Rama ERE | Riesgo principal con IA | Respuesta presencial e interpersonal | Regla sectorial preservada |

@@ -32,7 +32,8 @@ Liste el 100% de criterios/RAs oficiales y clasifique en **1 fila independiente 
 - Rama C (Artes Plásticas y Diseño): Módulos de Taller y Teóricos. Cuaderno de proceso presencial, críticas colectivas de taller, prototipos físicos y defensa oral individual de Obra Final/Proyecto Integrado.
 - Rama D (Música y Danza): Asignaturas individuales y colectivas. Repertorio, lectura a vista, improvisación, escucha interactiva en cámara/coro y audición pública comentada.
 - Rama E (Artísticas Superiores - EEAASS): Créditos ECTS y Guías Docentes. Seminarios críticos presenciales, peer-critique formativo, cuadernos contrastados y defensa pública de proyectos/TFE.
-- Tabla obligatoria (Col. 1 = Evidencia; 1 fila por Evidencia): | Evidencia / Producto Numerado | Bloque / Destreza / Módulo | Criterios o RAs Oficiales | Contenidos / Repertorio | Verificación Presencial |
+- Tabla obligatoria (Col. 1 = Evidencia; 1 fila por Evidencia): | Evidencia / Producto Numerado | Bloque / Destreza / Módulo | Criterios o RAs Oficiales | Contenidos / Repertorio | Naturaleza (CE/RA) e Implicación IA |
+  (Col. 5: 1-2 líneas explicando naturaleza respecto al CE/RA, verificación presencial y papel permitido o excluido de la IA según la rama).
 - Auditoría obligatoria: `✅ Control de Cobertura ERE por Evidencia: 100% cubierto (N de N criterios/RAs en M evidencias en filas individuales | 0 omitidos)`.
 [AL COMPLETAR: Imprima auditoría de cobertura 100% y menú de Fase 1].
 

@@ -58,9 +58,13 @@ Dado que OpenDidactia deconstruye por defecto cada criterio de Régimen General 
 2. **Instrumento `X.X.2` — Desempeño presencial, oral, manipulativo o cooperativo en aula:**
    * Se desarrolla cara a cara sin delegación posible en la IA (*La Pecera*, defensa en *Galería*, explicación cruzada en *Rompecabezas/Jigsaw*, fase individual + consenso en *1-2-4*, resolución en silencio tras *Lápices al centro*, interpretación o práctica en vivo).
 
-### Ejemplo aplicado en 2.º de ESO (Música)
-* **Instrumento `1.1.1` (Producto de análisis):** *Guía auditiva comentada sobre un fragmento musical tradicional o urbano* (elaborada en clase o con apoyo digital guiado).
-* **Instrumento `1.1.2` (Desempeño presencial):** *Audición comentada en vivo y defensa oral en La Pecera* identificando ritmo, timbre, forma y textura sin leer un guion generado externamente.
+### Ejemplo aplicado en Fase 1 — 2.º de ESO (Música)
+Desde la propia tabla de Fase 1 se explicita la naturaleza de cada producto respecto al Criterio de Evaluación (CE) y la implicación de la IA (en Educación Infantil la columna final describe únicamente su naturaleza lúdica, manipulativa u observacional sin IA del alumnado):
+
+| Instrumento (Producto Numerado) | N.º Criterio | Parte del Criterio Evaluada | Descriptores | Saberes | Naturaleza del Producto (CE) e Implicación de la IA |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| **1.1.1.** Guía auditiva comentada | Crit. 1.1 | *"Identificar los principales rasgos estilísticos..."* | `CCL2, CP3, CD1` | Bloque A.1, A.3 | **Creación/análisis** (evidencia análisis documental). **IA:** apoyo ético permitido en búsqueda y borrador con contraste de fuentes reales. |
+| **1.1.2.** Audición comentada en vivo en *La Pecera* | Crit. 1.1 | *"...relacionándolos con su contexto histórico y cultural."* | `CCEC1, CCEC2` | Bloque A.2, A.4 | **Desempeño presencial/oral** (verifica dominio real del CE en aula). **IA:** sin IA; defensa oral individual sin guion. |
 
 De este modo, la autenticidad de la evaluación no depende de detectores poco fiables, sino de la **propia arquitectura de las evidencias**.
 

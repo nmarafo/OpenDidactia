@@ -45,7 +45,7 @@ Reparte la totalidad de los Criterios de Evaluación de la norma entre los produ
 * Ejemplo: Si el RA 1 tiene 5 Criterios de Evaluación (a, b, c, d, e) y el Producto 1 cubre los criterios a, b y c, el Producto 2 debe incorporar obligatoriamente los criterios d y e (pudiendo reforzar o repetir alguno si aporta valor técnico).
 
 PASO 5: Generación de la Matriz del Mapa de Relaciones (Columna 1 = Producto; 1 Fila por Producto)
-Presenta los resultados en una tabla con **1 fila independiente por Producto Técnico** (nunca agrupes distintos productos en la misma celda; cada producto agrupa los CEs que cubre) con estas 7 columnas en orden exacto:
+Presenta los resultados en una tabla con **1 fila independiente por Producto Técnico** (nunca agrupes distintos productos en la misma celda; cada producto agrupa los CEs que cubre) con estas 8 columnas en orden exacto:
 1. `Instrumento de Evaluación (Producto Técnico Alfanumérico)`
 2. `N.º de RA`
 3. `Criterios de Evaluación vinculados (Letras CE oficiales: a, b, c...)`
@@ -53,12 +53,13 @@ Presenta los resultados en una tabla con **1 fila independiente por Producto Té
 5. `Contenidos básicos asociados (Bloque y N.º oficial)`
 6. `Orientaciones pedagógicas aplicables`
 7. `Objetivos generales (OG) y Competencias (CPPS) evaluadas`
+8. `Naturaleza Técnica (CE/RA) e Implicación de la IA` (1-2 líneas explicando la naturaleza técnica del producto respecto al CE/RA y el papel permitido o excluido de la IA: copiloto profesional documentado, auditoría técnica de IA o ejecución presencial sin IA en puesto con EPIs).
 
 Micro-ejemplo de estructura (2 productos distintos del RA 1 en filas independientes):
-| Instrumento de Evaluación (Producto Técnico Alfanumérico) | N.º de RA | CEs vinculados | Texto literal de los CEs | Contenidos básicos | Orientaciones pedagógicas | OG y CPPS |
-| :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **1.a).Recepción.a).d). Albarán y control térmico** | RA 1 | a), b) | *"[Texto literal CE a y b]"* | Bloque 1 | Práctica en almacén | OG 1 / CPPS 2 |
-| **1.c).Mermas.c).h). Auditoría presencial en taller** | RA 1 | c) | *"[Texto literal CE c]"* | Bloque 2 | Verificación *in situ* | OG 3 / CPPS 8 |
+| Instrumento de Evaluación (Producto Técnico Alfanumérico) | N.º de RA | CEs vinculados | Texto literal de los CEs | Contenidos básicos | Orientaciones pedagógicas | OG y CPPS | Naturaleza Técnica (CE/RA) e Implicación de la IA |
+| :--- | :---: | :---: | :--- | :--- | :--- | :--- | :--- |
+| **1.a).Recepción.a).d). Albarán y control térmico** | RA 1 | a), b) | *"[Texto literal CE a y b]"* | Bloque 1 | Práctica en almacén | OG 1 / CPPS 2 | Registro técnico documental vinculado a recepción real. **IA:** copiloto admitido en formato/cálculo previo con validación presencial. |
+| **1.c).Mermas.c).h). Auditoría presencial en taller** | RA 1 | c) | *"[Texto literal CE c]"* | Bloque 2 | Verificación *in situ* | OG 3 / CPPS 8 | Desempeño presencial en puesto con EPIs verificando trazabilidad. **IA:** sin IA; ejecución y defensa técnica directa. |
 
 PASO 6: Codificación Alfanumérica Unificada
 En la columna del Instrumento de Evaluación, añade al final el código alfanumérico estandarizado en formato:

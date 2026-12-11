@@ -47,10 +47,10 @@
 
 ### 3.3. Tabla de Deconstrucción de Criterios por Producto (1 Fila = 1 Producto)
 *(REGLA ESTRICTA: Cada Producto ocupa su propia fila independiente; prohibido agrupar los 2 productos de un criterio en una sola fila o asignar descriptores/saberes en bloque al criterio)*
-| Instrumento de Evaluación (Producto Numerado) | N.º Criterio | Fracción del Criterio Evaluada (Cita Textual) | Descriptores Operativos / Comp. Clave del Producto | Saberes Básicos del Producto (Bloque y N.º) |
-| :--- | :---: | :--- | :--- | :--- |
-| **[X.X.1] [Producto 1 tangible]** | **Crit. [X.X]** | *"[Primera parte literal del criterio]"* | *[Subconjunto A de descriptores]* | *[Bloque y n.º específicos de X.X.1]* |
-| **[X.X.2] [Producto 2 tangible]** | **Crit. [X.X]** | *"[Segunda parte literal del criterio]"* | *[Subconjunto B restante — 100% cubierto]* | *[Bloque y n.º específicos de X.X.2]* |
+| Instrumento de Evaluación (Producto Numerado) | N.º Criterio | Fracción del Criterio Evaluada (Cita Textual) | Descriptores Operativos / Comp. Clave del Producto | Saberes Básicos del Producto (Bloque y N.º) | Naturaleza (CE) e Implicación IA |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| **[X.X.1] [Producto 1 tangible]** | **Crit. [X.X]** | *"[Primera parte literal del criterio]"* | *[Subconjunto A de descriptores]* | *[Bloque y n.º específicos de X.X.1]* | Creación/análisis (IA apoyo ético contrastado; en EI lúdico/manipulativo) |
+| **[X.X.2] [Producto 2 tangible]** | **Crit. [X.X]** | *"[Segunda parte literal del criterio]"* | *[Subconjunto B restante — 100% cubierto]* | *[Bloque y n.º específicos de X.X.2]* | Desempeño presencial/oral (sin IA; defensa/observación en aula) |
 
 ### 3.4. Saberes Básicos Implicados
 * *[Bloque oficial de saberes básicos de Cantabria vinculados al reto].*

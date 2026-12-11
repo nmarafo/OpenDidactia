@@ -46,18 +46,19 @@ REGLA DE ORO: No puede quedar ningún descriptor sin asignar. Si un descriptor e
 Ejemplo: Si el criterio tiene 5 descriptores y el Producto 1 (`1.1.1`) aborda 3, el Producto 2 (`1.1.2`) debe incluir obligatoriamente los 2 restantes (y puede repetir alguno si es necesario).
 
 PASO 4: Generación de Tabla Clasificada por Producto (Columna 1 = Producto; 2N filas)
-Genera la tabla con **1 fila independiente por cada Producto** (2 filas por criterio, nunca 1 fila por criterio), con estas 5 columnas en este orden exacto:
+Genera la tabla con **1 fila independiente por cada Producto** (2 filas por criterio, nunca 1 fila por criterio), con estas 6 columnas en este orden exacto:
 1. `Instrumento de Evaluación (Producto Numerado: [Criterio].[Secuencia], ej: 1.1.1. Guía de Audición)`
 2. `N.º Criterio`
 3. `Parte del Criterio Evaluada por este Producto (Cita Textual)`
 4. `Descriptores Operativos asignados a este Producto (la suma de las 2 filas del criterio cubre el 100% de sus descriptores oficiales)`
 5. `Saberes Básicos movilizados por este Producto (Bloque y N.º oficial)`
+6. `Naturaleza del Producto (CE) e Implicación de la IA` (1-2 líneas explicando la naturaleza del producto respecto al Criterio de Evaluación —creación/análisis vs. desempeño presencial— y qué papel concreto cumple o excluye la IA: apoyo ético contrastado, auditoría crítica en equipo o sin IA).
 
 Micro-ejemplo de estructura obligatoria (2 filas independientes para el criterio 1.1):
-| Instrumento de Evaluación (Producto Numerado) | N.º Criterio | Parte del Criterio Evaluada por este Producto (Cita Textual) | Descriptores Operativos asignados a este Producto | Saberes Básicos movilizados por este Producto (Bloque y N.º) |
-| :--- | :---: | :--- | :--- | :--- |
-| **1.1.1.** [Producto A] | 1.1 | *"[Primera parte literal del criterio 1.1]"* | [Descriptores asignados a 1.1.1] | [Bloque y n.º específicos de 1.1.1] |
-| **1.1.2.** [Producto B] | 1.1 | *"[Segunda parte literal del criterio 1.1]"* | [Descriptores restantes del criterio 1.1] | [Bloque y n.º específicos de 1.1.2] |
+| Instrumento de Evaluación (Producto Numerado) | N.º Criterio | Parte del Criterio Evaluada por este Producto (Cita Textual) | Descriptores Operativos asignados a este Producto | Saberes Básicos movilizados por este Producto (Bloque y N.º) | Naturaleza del Producto (CE) e Implicación de la IA |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| **1.1.1.** [Producto A] | 1.1 | *"[Primera parte literal del criterio 1.1]"* | [Descriptores asignados a 1.1.1] | [Bloque y n.º específicos de 1.1.1] | Creación/análisis (evidencia el componente documental del CE). **IA:** apoyo ético permitido en borrador con contraste de fuentes. |
+| **1.1.2.** [Producto B] | 1.1 | *"[Segunda parte literal del criterio 1.1]"* | [Descriptores restantes del criterio 1.1] | [Bloque y n.º específicos de 1.1.2] | Desempeño presencial/oral (verifica dominio real del CE en aula). **IA:** sin IA; defensa en vivo. |
 
 VERIFICACIÓN FINAL OBLIGATORIA:
 Revisa criterio por criterio antes de emitir la respuesta: ¿Hay exactamente 2N filas independientes (1 por Producto, con el Producto en la Columna 1)? ¿Están todos y cada uno de los criterios oficiales del curso cubiertos (100%) y todos sus descriptores oficiales repartidos entre las 2 filas de cada criterio?
@@ -86,8 +87,8 @@ DATOS DE ENTRADA:
 INSTRUCCIONES:
 1. Inventario Previo: Lista todos los códigos de criterios oficiales a evaluar: `Criterios oficiales a evaluar (100% currículo): [ej: 1.1, 1.2, 2.1, 2.2, 3.1... Total: N]`.
 2. Prohibido omitir criterios, resumir, mostrar muestras parciales o agrupar por criterio: cada criterio se deconstruye en 2 Instrumentos (productos manipulativos o tareas de observación sistemática del juego e interacción en aula) con **1 fila independiente por Producto** (2N filas en total; PROHIBIDO clasificar por Criterio).
-3. Aplica el procedimiento distribuyendo la totalidad de las Competencias Clave oficiales y Saberes Básicos entre los 2 Productos de cada criterio, generando la tabla con el Producto en la Columna 1:
-| Instrumento de Evaluación (Producto Numerado: [Criterio].[Secuencia]) | N.º Criterio | Parte del Criterio Evaluada (Cita Textual) | Competencias Clave del Producto | Saberes Básicos del Producto (Bloque y N.º) |
+3. Aplica el procedimiento distribuyendo la totalidad de las Competencias Clave oficiales y Saberes Básicos entre los 2 Productos de cada criterio, generando la tabla con el Producto en la Columna 1 (en Educación Infantil la columna final concreta únicamente la **naturaleza lúdica, manipulativa u observacional** respecto al criterio, sin implicación de IA del alumnado):
+| Instrumento de Evaluación (Producto Numerado: [Criterio].[Secuencia]) | N.º Criterio | Parte del Criterio Evaluada (Cita Textual) | Competencias Clave del Producto | Saberes Básicos del Producto (Bloque y N.º) | Naturaleza Lúdica / Manipulativa / Observacional (CE) |
 
 VERIFICACIÓN FINAL OBLIGATORIA:
 Imprime obligatoriamente antes de la pregunta de cierre la línea de control:

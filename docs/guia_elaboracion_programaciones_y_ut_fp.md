@@ -94,10 +94,10 @@ En OpenDidactia, el **Instrumento de Evaluación** abarca el **PRODUCTO TANGIBLE
    `✅ Control de Cobertura en FP: 100% cubierto (N de N RAs y M de M CEs oficiales asignados a productos | 0 omitidos)`.
 
 ### Matriz del Mapa de Relaciones Curriculares (Columna 1 = Producto; 1 Fila por Producto):
-| Instrumento de Evaluación (Producto Técnico Alfanumérico) | N.º RA | CEs Vinculados | Criterios de Evaluación (Texto Oficial) | Contenidos Básicos Implicados | Objetivos Generales (OG) | Competencias (CPPS) |
-| :--- | :---: | :---: | :--- | :--- | :---: | :--- |
-| **1.1. Albarán y registro de control térmico** | **RA 1** | **a), b)** | a) Controla la recepción de géneros según especificaciones.<br>b) Almacena productos respetando la cadena de frío. | Bloque 1: Materias primas y almacenamiento | OG 1, OG 4 | CPPS 2, CPPS 5 |
-| **1.2. Ficha técnica de mermas y auditoría presencial en almacén** | **RA 1** | **c)** | c) Clasifica mermas y gestiona su trazabilidad. | Bloque 2: Gestión de mermas | OG 3 | CPPS 8 |
+| Instrumento de Evaluación (Producto Técnico Alfanumérico) | N.º RA | CEs Vinculados | Criterios de Evaluación (Texto Oficial) | Contenidos Básicos Implicados | Objetivos Generales (OG) | Competencias (CPPS) | Naturaleza Técnica (CE/RA) e Implicación de la IA |
+| :--- | :---: | :---: | :--- | :--- | :---: | :--- | :--- |
+| **1.1. Albarán y registro de control térmico** | **RA 1** | **a), b)** | a) Controla la recepción de géneros según especificaciones.<br>b) Almacena productos respetando la cadena de frío. | Bloque 1: Materias primas y almacenamiento | OG 1, OG 4 | CPPS 2, CPPS 5 | Registro técnico documental. **IA:** copiloto admitido en plantilla/cálculo con validación en recepción real. |
+| **1.2. Ficha técnica de mermas y auditoría presencial en almacén** | **RA 1** | **c)** | c) Clasifica mermas y gestiona su trazabilidad. | Bloque 2: Gestión de mermas | OG 3 | CPPS 8 | Desempeño presencial en puesto con EPIs. **IA:** sin IA; ejecución y defensa técnica directa. |
 
 > **Pausa de Control Inter-Fase:** Al finalizar la Fase 1, consulta al docente si desea pasar a la siguiente fase o realizar ajustes.
 

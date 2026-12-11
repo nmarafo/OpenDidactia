@@ -44,10 +44,10 @@
 ### 3.2. Tabla de Asociación por Producto entre RA, CE y Productos Técnicos (Instrumentos)
 > **Regla de Oro:** **1 fila independiente por Producto Técnico (Columna 1 = Producto)**. Todos los Criterios de Evaluación oficiales vinculados a los RAs de la UT deben quedar asignados al menos a un Producto, aplicando la **Doble Evidencia Profesional** (entregable documentado + verificación presencial en taller) cuando proceda.
 
-| Instrumento de Evaluación (Producto Numerado: [RA].[CE].[Secuencia]) | N.º RA | CEs Vinculados | Criterios de Evaluación Oficiales | Contenidos Básicos / Orientaciones |
-| :--- | :---: | :---: | :--- | :--- |
-| **[X.a.1] [Nombre del Producto 1, ej: Hoja de ruta técnica]** | **RA [X]** | **[a], [b]** | a) *"[Texto literal del CE a]"*<br>b) *"[Texto literal del CE b]"* | *[Bloque de contenidos técnicos]* |
-| **[X.c.2] [Nombre del Producto 2, ej: Montaje verificado en puesto con EPIs]** | **RA [X]** | **[c]** | c) *"[Texto literal del CE c]"* | *[Bloque de contenidos técnicos]* |
+| Instrumento de Evaluación (Producto Numerado: [RA].[CE].[Secuencia]) | N.º RA | CEs Vinculados | Criterios de Evaluación Oficiales | Contenidos Básicos / Orientaciones | Naturaleza Técnica (CE/RA) e Implicación IA |
+| :--- | :---: | :---: | :--- | :--- | :--- |
+| **[X.a.1] [Nombre del Producto 1, ej: Hoja de ruta técnica]** | **RA [X]** | **[a], [b]** | a) *"[Texto literal del CE a]"*<br>b) *"[Texto literal del CE b]"* | *[Bloque de contenidos técnicos]* | Planificación técnica documentada. **IA:** copiloto admitido en análisis con auditoría de equipo. |
+| **[X.c.2] [Nombre del Producto 2, ej: Montaje verificado en puesto con EPIs]** | **RA [X]** | **[c]** | c) *"[Texto literal del CE c]"* | *[Bloque de contenidos técnicos]* | Desempeño presencial en taller con EPIs. **IA:** sin IA; ejecución y defensa directa. |
 
 ---
 
