@@ -75,13 +75,13 @@ Al concluir cada fase o unidad didáctica, el agente **se detiene obligatoriamen
 ## PASO 1: Deconstrucción de Criterios de Evaluación
 
 ### Definición Terminológica Esencial
-* **"Instrumento de Evaluación"**: En el modelo canario se refiere **exclusivamente al PRODUCTO, EVIDENCIA O TAREA TANGIBLE** que el alumnado elabora y entrega (ej. *Guía de Audición, Podcast, Mural, Informe de Laboratorio, Maqueta, Ponencia Oral*). No se refiere a la herramienta de calificación (la rúbrica o escala).
+* **"Instrumento de Evaluación"**: En el modelo canario se refiere al **PRODUCTO TANGIBLE o DESEMPEÑO PRESENCIAL observable** que el alumnado elabora o ejecuta (ej. *Guía de Audición, Podcast, Mural, Informe de Laboratorio, Maqueta, debate en La Pecera, defensa oral en Galería, interpretación en vivo o resolución en aula mediante 1-2-4 / Lápices al centro*). No se refiere a la herramienta de calificación (la rúbrica o escala).
 
 ### Reglas de Procesamiento para el Agente:
 1. **Inventario Previo Obligatorio (Paso 0):** Antes de generar la tabla de deconstrucción, el agente debe identificar y listar explícitamente en el encabezado todos los códigos oficiales de criterios que componen el currículo completo: `Criterios oficiales a evaluar (100% currículo): [ej: 1.1, 1.2, 2.1, 2.2, 3.1, 3.2... Total: N criterios]`.
 2. **Regla de Cobertura Criterial 100% (Prohibición de Muestreos):** Queda TERMINANTEMENTE PROHIBIDO omitir criterios, resumir, utilizar "etc." o presentar muestras parciales a modo de ejemplo. Todos y cada uno de los criterios oficiales deben figurar deconstruidos en la tabla (desde el primero hasta el último).
 3. **Inventario del Criterio:** Identificar el texto íntegro oficial del Criterio de Evaluación, la relación completa de sus Descriptores Operativos asociados (en Primaria, ESO y Bachillerato) o Competencias Clave (en Infantil) y los Saberes Básicos vinculados indicando su Bloque y número oficial.
-4. **Diseño de Productos (Regla por Defecto: 2 Productos):** Deconstruir por defecto cada Criterio de Evaluación en **EXACTAMENTE 2 Instrumentos de Evaluación** (Productos tangibles: ej. 1.1.1 y 1.1.2) que cubran armónicamente la totalidad de su redacción.
+4. **Diseño de Productos (Regla por Defecto: 2 Productos — Par Evaluativo Híbrido):** Deconstruir por defecto cada Criterio de Evaluación en **EXACTAMENTE 2 Instrumentos de Evaluación** (`1.1.1` y `1.1.2`) que cubran armónicamente la totalidad de su redacción. Siempre que el criterio lo permita, aplicar el **Par Evaluativo Híbrido**: combinar **1 producto de creación o análisis** (donde el alumnado pueda utilizar recursos digitales o IA como apoyo ético) + **1 desempeño presencial, oral, manipulativo o cooperativo en aula** que permita verificar de forma individual el dominio real del criterio.
 5. **Relación Curricular Obligatoria (Regla de Oro):**
    * A cada uno de los 2 Productos diseñados se le relacionan obligatoriamente sus **Descriptores Operativos específicos** (excepto en Educación Infantil, donde se asocian Competencias Clave al no haber descriptores operativos de salida) y los **Saberes Básicos (citando Bloque y número oficial según el currículo)**.
    * Repartir la **totalidad** de los descriptores oficiales del criterio entre los 2 productos diseñados (**no puede quedar ningún descriptor sin asignar**).
@@ -119,8 +119,9 @@ Basado en el *Informe Técnico: Uso de Graduadores en la Evaluación Competencia
    * **Profundidad y Complejidad:** Mide el nivel de procesamiento (**fragmentada**, **comprensiva**, **analítica**, **crítica y reflexiva**).
    * **Actitud y Frecuencia:** Regularidad y disposición.
 7. **Erradicar el "No":** En el nivel Insuficiente, no utilizar la fórmula negativa *"No lo hace"*, sino describir la naturaleza de la limitación (*"Lo realiza con errores graves..."*).
-8. **Ejemplo Tangible del Producto:** En cada nivel de logro, incluir un ejemplo descriptivo concreto de cómo luce ese producto específico elaborado por el estudiante.
-9. **Línea de Auditoría de Rúbricas por Producto:** Antes del menú de control inter-fase, imprimir obligatoriamente:  
+8. **Ejemplo Tangible y Evidencia Individual:** En cada nivel de logro, incluir un ejemplo descriptivo concreto de cómo luce ese producto o desempeño específico elaborado por el estudiante.
+9. **Frontera *Vehículo vs. Objeto Evaluable* y Calificación Individual en Dinámicas Grupales (Kit Básico Canarias):** Si el instrumento es una dinámica grupal o presencial, evaluar **exclusivamente** lo prescrito en el criterio y sus descriptores (sin calificar actitudes ni trabajo colaborativo ajenos al criterio) y redactar los 4 niveles en clave de **desempeño individual observable** (prohibida la nota grupal indistinta; auto/coevaluación son exclusivamente formativas).
+10. **Línea de Auditoría de Rúbricas por Producto:** Antes del menú de control inter-fase, imprimir obligatoriamente:  
    `✅ Control de Cobertura de Rúbricas por Producto: 100% cubierto (2N de 2N productos de los N criterios oficiales con rúbrica analítica individual | 0 omitidos)`.
 
 > **Pausa de Control Inter-Fase:** Al finalizar el Paso 2, pregunta al docente si desea pasar a la siguiente fase o realizar ajustes.
@@ -178,7 +179,7 @@ Al desarrollar cada Situación de Aprendizaje (ej. SA 1), el agente debe:
 1. **Cabecera Metodológica:** Declarar la **Metodología Activa Vertebradora** (ABP, ApS, Design Thinking, etc.) y justificar su idoneidad para el reto y el producto final.
 2. **Dinámicas de Grupo y Rutinas de Pensamiento OBLIGATORIAS:** En cada sesión se detallarán obligatoriamente Dinámicas de grupo o Rutinas de pensamiento de la base de conocimiento oficial, explicitando minuciosamente su dinamización en el aula.
 3. **Regla Estricta de Duración por Sesión (55 minutos):** Cada sesión lectiva tiene **SIEMPRE una duración exacta de 55 minutos** (ej. `Sesión 1 (55 minutos)`), y la suma de los minutos de las tareas de una misma sesión debe dar **exactamente 55 minutos** (ej. `Tarea 1.1: 25 min` + `Tarea 1.2: 30 min` = `55 min`). **Queda terminantemente prohibido asignar a una sola sesión la duración total acumulada de toda la SA** (prohibido cometer el error de poner p. ej. `Sesión 1 (240 minutos)`).
-4. **Estructura por Sesión:** Mínimo de 2 tareas por cada sesión de 55 minutos aplicando las Fases de Merrill.
+4. **Estructura por Sesión (Prioridad Interpersonal en Aula):** Mínimo de 2 tareas por cada sesión de 55 minutos aplicando las Fases de Merrill, priorizando el diálogo argumentado, la escucha activa, el modelado y la cooperación cara a cara frente al trabajo aislado ante pantalla.
 5. **Estructura Obligatoria por Tarea:** (relacionando en cada tarea los Saberes Básicos movilizados con su Bloque y número oficial)
    1. **Título y duración:** Duración exacta en minutos (sumando 55 minutos entre las tareas de la sesión).
    2. **Descripción pormenorizada:** Detallar con precisión el rol del docente (facilitador/modelador) y el rol activo del alumnado.
@@ -188,7 +189,7 @@ Al desarrollar cada Situación de Aprendizaje (ej. SA 1), el agente debe:
       * *Principio I (Representación):* Múltiples opciones de percepción, lenguaje y comprensión.
       * *Principio II (Acción y Expresión):* Opciones de respuesta física, herramientas expresivas y andamiaje de funciones ejecutivas.
       * *Principio III (Implicación):* Opciones para captar interés, mantener el esfuerzo y fomentar la autorregulación.
-   6. **Instrumentos de Evaluación / Productos Generados:** Indicar qué producto genera el alumnado y qué parte del criterio evalúa (si es tarea evaluable).
+   6. **Instrumentos de Evaluación / Productos y Evidencia Individual Observable:** Indicar qué producto o desempeño genera el alumnado, qué parte del criterio evalúa (si es tarea evaluable) y **qué evidencia individual observable registra el docente dentro de la dinámica grupal** (p. ej. fase 1 de `1-2-4`, redacción autónoma en *Lápices en mano*, defensa oral en *La Pecera* o lista de cotejo vinculada a la rúbrica).
    7. **Recursos y Materiales:** Espacios, herramientas digitales y materiales físicos necesarios.
 
 > **Consulta de Cierre y Detalle:** Al finalizar cada SA Docente, el agente plantea obligatoriamente el menú de 3 opciones: 1. Diseñar versión Alumnado; 2. Desarrollar siguiente SA Docente; 3. Desarrollar con más detalle la Sesión [indicar n.º de Sesión].

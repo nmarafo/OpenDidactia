@@ -86,6 +86,11 @@ En Canarias, las rúbricas son el instrumento de referencia institucional para l
 | **Nivel 3** | **Notable (7 - 8)** | Ejecución autónoma, correcta, rigurosa y adaptada al contexto de forma consistente. | De forma autónoma y eficaz; demuestra comprensión profunda; argumenta sólidamente. |
 | **Nivel 4** | **Sobresaliente (9 - 10)** | Ejecución sobresaliente, creativa, transferible a nuevos contextos y con liderazgo reflexivo. | Con excelencia, proactividad e iniciativa; transfiere saberes a escenarios novedosos; propone mejoras. |
 
+### Evaluación Auténtica en la Era de la IA: Par Evaluativo Híbrido y Dinámicas Interpersonales
+Cuando el alumnado tiene acceso a herramientas de IA capaces de generar datos o borradores digitales, OpenDidactia refuerza la autenticidad de la evaluación mediante dos principios recogidos en la [Guía de Dinámicas Interpersonales y Evaluación Auténtica ante la IA](guia_dinamicas_interpersonales_y_evaluacion_autentica_ia.md):
+* **Par Evaluativo Híbrido:** Combinar, siempre que el criterio lo permita, **1 producto de creación/análisis** (que admite apoyo ético y transparente de herramientas digitales/IA) con **1 desempeño presencial, oral o cooperativo en aula** (*La Pecera*, *1-2-4*, *Lápices al centro*, *Jigsaw*, defensa en *Galería*).
+* **Frontera *Vehículo vs. Objeto Evaluable* y Calificación Individual:** La dinámica grupal verifica en vivo lo aprendido, pero la rúbrica califica **exclusivamente** los aprendizajes prescritos en el criterio oficial y sus descriptores, registrando siempre el desempeño de forma **individual** (la autoevaluación y coevaluación conservan carácter formativo).
+
 ---
 
 ## 5. El Contexto Autonómico Canario en las SDAs

@@ -51,7 +51,7 @@ Las rutinas de pensamiento (Proyecto Cero de Harvard: Ron Ritchhart, David Perki
 
 ## 3. Dinámicas y Estructuras Cooperativas
 
-> 📖 **Base de Conocimiento Exhaustiva:** Consulta el procedimiento paso a paso, gestión de materiales y tiempos en el [Catálogo de Rutinas de Pensamiento y Dinámicas de Grupo](catalogo_rutinas_pensamiento_y_dinamicas_grupo.md).
+> 📖 **Base de Conocimiento Exhaustiva:** Consulta el procedimiento paso a paso, gestión de materiales y tiempos en el [Catálogo de Rutinas de Pensamiento y Dinámicas de Grupo](catalogo_rutinas_pensamiento_y_dinamicas_grupo.md) y el marco normativo de evaluación presencial ante la IA en la [Guía de Dinámicas Interpersonales y Evaluación Auténtica ante la IA](guia_dinamicas_interpersonales_y_evaluacion_autentica_ia.md).
 
 Estructuras de aprendizaje cooperativo formal (Spencer Kagan y Pere Pujolàs) que aseguran la participación equitativa y la interdependencia positiva:
 

@@ -63,7 +63,7 @@
 
 ## 4. Secuencia Didáctica Competencial (Fases de Merrill y DUA Granular)
 
-> Cada sesión lectiva tiene siempre una duración exacta de **55 minutos** (y las tareas de cada sesión suman exactamente **55 minutos**; nunca se asigna la duración total de toda la SA a una sola sesión). Cada sesión se estructura preferentemente en un mínimo de **2 tareas**, con indicación explícita del rol del docente y del alumnado, rutinas de pensamiento y las **3 redes del DUA**.
+> Cada sesión lectiva tiene siempre una duración exacta de **55 minutos** (y las tareas de cada sesión suman exactamente **55 minutos**; nunca se asigna la duración total de toda la SA a una sola sesión). El tiempo presencial prioriza las dinámicas de grupo, la escucha activa y las relaciones interpersonales. Cada sesión se estructura preferentemente en un mínimo de **2 tareas**, con indicación explícita del rol del docente y del alumnado, rutinas de pensamiento, evidencia individual observable y las **3 redes del DUA**.
 
 ### 🔹 Sesión 1: [Título de la Sesión] (Duración: 55 minutos | Fase de Merrill: Activación / Tarea Central)
 
@@ -77,7 +77,7 @@
   * *Representación (El Qué):* *[Apoyos visuales, muro de palabras con pictogramas, vídeo con subtítulos]*
   * *Acción y Expresión (El Cómo):* *[Opciones para responder de forma oral, gráfica o digital]*
   * *Implicación (El Por qué):* *[Conexión con su entorno cercano en Canarias, clima seguro sin juicios]*
-* **Instrumento / Producto Generado:** *[Evidencia intermedia generada por el alumno, ej: Ficha de hipótesis]*
+* **Instrumento / Producto Generado y Evidencia Individual:** *[Producto o desempeño evaluable y evidencia individual observable dentro de la dinámica grupal, ej: Registro individual de hipótesis / aportación en fase 1 de 1-2-4 / defensa oral en La Pecera]*
 * **Recursos:** *[Pizarra digital, mural analógico, proyector]*
 
 #### Tarea 1.2: [Título de la Tarea] (Duración: 30 minutos)
@@ -88,7 +88,7 @@
   * *Representación:* *[...]*
   * *Acción y Expresión:* *[...]*
   * *Implicación:* *[...]*
-* **Instrumento / Evidencia:** *[...]*
+* **Instrumento / Evidencia Individual:** *[Producto o desempeño y registro individual observable dentro de la dinámica]*
 * **Recursos:** *[...]*
 
 ---

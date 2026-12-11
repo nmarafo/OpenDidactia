@@ -19,7 +19,7 @@ DATOS DE ENTRADA:
 CRITERIOS METODOLÓGICOS OBLIGATORIOS:
 1. Principios de David Merrill y Metodología Vertebradora: Estructura la progresión didáctica de la SA a través de sus fases canónicas: 1. Problema/Reto central, 2. Activación, 3. Demostración/Modelado, 4. Aplicación guiada, y 5. Integración/Transferencia, articulándolas con la metodología activa seleccionada (ABP, ApS, Design Thinking...).
 2. Regla Estricta de Duración por Sesión (55 minutos): Cada sesión lectiva tiene SIEMPRE una duración exacta de **55 minutos** (ej: `Sesión 1 (55 minutos)`). La suma de los minutos de las tareas que integran una misma sesión debe dar exactamente **55 minutos** (ej: `Tarea 1.1: 25 min` + `Tarea 1.2: 30 min` = `55 min`). Queda TERMINANTEMENTE PROHIBIDO asignar a una sola sesión la duración total acumulada de toda la Situación de Aprendizaje (prohibido poner errores como `Sesión 1 (240 minutos)` o `Sesión 1 (330 minutos)`).
-3. Mínimo de 2 Tareas por Sesión: Cada sesión de 55 minutos debe dividirse preferentemente en al menos 2 tareas bien diferenciadas que utilicen dinámicas o técnicas activas.
+3. Mínimo de 2 Tareas por Sesión (Prioridad Interpersonal en Aula): Cada sesión de 55 minutos debe dividirse preferentemente en al menos 2 tareas bien diferenciadas que utilicen dinámicas o técnicas activas. El tiempo presencial prioriza la interacción interpersonal, el debate argumentado, el modelado y la cooperación cara a cara (evitando convertir el aula en trabajo individual aislado ante pantalla), reservando al menos una dinámica grupal estructurada por sesión.
 4. Estructura Obligatoria para CADA Tarea:
    - 1. Título y duración exacta en minutos (sumando 55 minutos entre las tareas de la sesión).
    - 2. Descripción detallada de las actividades: Detallar con claridad qué hace el docente (rol facilitador/modelador) y qué hace el alumnado (rol activo).
@@ -29,7 +29,7 @@ CRITERIOS METODOLÓGICOS OBLIGATORIOS:
         * Representación (Qué): Apoyos perceptivos, glosarios visuales con pictogramas, alternativas textuales y audiovisuales adaptadas al contexto canario.
         * Acción y Expresión (Cómo): Opciones de respuesta física, herramientas expresivas diversificadas y andamiaje de funciones ejecutivas (listas de cotejo, temporizadores).
         * Implicación (Por qué): Reclutar el interés, retos auténticos, opciones de elección y retroalimentación formativa de maestría.
-   - 6. Instrumentos de Evaluación / Productos: Especificar qué producto o evidencia tangible genera el alumnado y qué parte del Criterio de Evaluación evalúa (en caso de ser evaluable).
+   - 6. Instrumentos de Evaluación / Productos y Evidencia Individual Observable: Especificar qué producto o desempeño presencial genera el alumnado, qué parte del Criterio de Evaluación evalúa (en caso de ser evaluable) y, cuando se trabaje mediante dinámica grupal, qué evidencia individual observable recoge el docente (observación sistemática, fase individual de `1-2-4`, redacción en *Lápices en mano*, defensa oral o lista de cotejo vinculada al criterio).
    - 7. Recursos y materiales: Herramientas analógicas, tecnológicas, espacios y fuentes necesarias.
 
 ESTRUCTURA DE SALIDA:

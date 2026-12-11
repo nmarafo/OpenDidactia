@@ -18,7 +18,7 @@ DATOS DE ENTRADA:
 - Currículo Oficial: [DOCUMENTO CURRICULAR EXTERNO APORTADO / CÓDIGOS LITERALES]
 
 DEFINICIÓN TERMINOLÓGICA CLAVE:
-"Instrumento de Evaluación": Se refiere exclusivamente al PRODUCTO, EVIDENCIA O TAREA TANGIBLE que el alumnado elabora y entrega (ej: Guía de Audición, Podcast, Mural, Informe de Laboratorio, Ensayo, Ponencia, Maqueta).
+"Instrumento de Evaluación": Se refiere al PRODUCTO TANGIBLE o DESEMPEÑO PRESENCIAL observable que el alumnado elabora o ejecuta y que permite evidenciar el criterio (ej: Guía de Audición, Podcast, Mural, Informe, Maqueta, debate en La Pecera, defensa oral en Galería, entrevista, interpretación en vivo o resolución en aula mediante 1-2-4 / Lápices al centro).
 
 REGLA DE COBERTURA CRITERIAL 100% (PROHIBIDO MUESTREAR):
 Queda TERMINANTEMENTE PROHIBIDO omitir criterios, resumir, utilizar "etc." o presentar muestras parciales a modo de ejemplo. Todos y cada uno de los criterios oficiales de la materia deben figurar deconstruidos en la tabla.
@@ -35,8 +35,10 @@ Antes de generar la tabla, lista en una línea todos los códigos oficiales de c
 PASO 1: Inventario del Criterio
 Identifica el texto completo oficial del Criterio de Evaluación y la lista completa de sus Descriptores Operativos asociados en el currículo.
 
-PASO 2: Diseño de Productos (Por Defecto 2 Productos)
-Deconstruye por defecto cada Criterio de Evaluación en EXACTAMENTE 2 Instrumentos de Evaluación (Productos tangibles: ej. `1.1.1` y `1.1.2`) que cubran armónicamente la totalidad del texto del criterio.
+PASO 2: Diseño de Productos (Por Defecto 2 Productos — Par Evaluativo Híbrido)
+Deconstruye por defecto cada Criterio de Evaluación en EXACTAMENTE 2 Instrumentos de Evaluación (`1.1.1` y `1.1.2`) que cubran armónicamente la totalidad del texto del criterio. Siempre que la naturaleza del criterio lo permita, combina un **Par Evaluativo Híbrido**:
+- **1 producto de creación, investigación o análisis** (donde el alumnado pueda apoyarse éticamente en recursos digitales o IA).
+- **1 desempeño presencial, oral, manipulativo o cooperativo en aula** (debate en *La Pecera*, defensa en *Galería*, ejecución individual en *1-2-4* o *Lápices al centro*, interpretación o demostración en vivo) que permita verificar de forma individual el dominio real del criterio.
 
 PASO 3: Distribución OBLIGATORIA de Descriptores (Regla de Oro)
 Reparte la totalidad de los Descriptores Operativos de la lista oficial del criterio entre los 2 productos diseñados (en Infantil, las Competencias Clave).
@@ -83,7 +85,7 @@ DATOS DE ENTRADA:
 
 INSTRUCCIONES:
 1. Inventario Previo: Lista todos los códigos de criterios oficiales a evaluar: `Criterios oficiales a evaluar (100% currículo): [ej: 1.1, 1.2, 2.1, 2.2, 3.1... Total: N]`.
-2. Prohibido omitir criterios, resumir, mostrar muestras parciales o agrupar por criterio: cada criterio se deconstruye en 2 Productos o tareas de observación sistemática con **1 fila independiente por Producto** (2N filas en total; PROHIBIDO clasificar por Criterio).
+2. Prohibido omitir criterios, resumir, mostrar muestras parciales o agrupar por criterio: cada criterio se deconstruye en 2 Instrumentos (productos manipulativos o tareas de observación sistemática del juego e interacción en aula) con **1 fila independiente por Producto** (2N filas en total; PROHIBIDO clasificar por Criterio).
 3. Aplica el procedimiento distribuyendo la totalidad de las Competencias Clave oficiales y Saberes Básicos entre los 2 Productos de cada criterio, generando la tabla con el Producto en la Columna 1:
 | Instrumento de Evaluación (Producto Numerado: [Criterio].[Secuencia]) | N.º Criterio | Parte del Criterio Evaluada (Cita Textual) | Competencias Clave del Producto | Saberes Básicos del Producto (Bloque y N.º) |
 

@@ -23,6 +23,7 @@ Esta habilidad se activa cuando el usuario solicita diseñar, evaluar o supervis
 * ⛔ **PROHIBIDO** inventar códigos o enunciados de Competencias Específicas, Criterios de Evaluación, Saberes Básicos o Descriptores Operativos. Deben calcarse literalmente de la fuente normativa externa ([open-lex-edu](https://github.com/nmarafo/open-lex-edu) o boletines oficiales).
 * ⛔ **PROHIBIDO** calificar por agregación porcentual de instrumentos aislados (ej. *"Exámenes 60%, Cuaderno 20%, Actitud 20%"*). La calificación en Primaria, ESO y Bachillerato emana exclusivamente de los **Criterios de Evaluación**.
 * ⛔ **PROHIBIDO** utilizar calificaciones numéricas, exámenes clasificatorios o medias aritméticas en **Educación Infantil**, cuya evaluación es **100 % cualitativa, global, continua y formativa**.
+* ⛔ **PROHIBIDO** evaluar o calificar habilidades interpersonales, actitudes o expresión oral/escrita que no figuren en el criterio de evaluación ni en sus descriptores asociados, así como asignar calificaciones colectivas indistintas a todo un grupo (la calificación en dinámicas cooperativas es siempre individual; la autoevaluación y la coevaluación son exclusivamente formativas).
 
 ---
 
@@ -41,19 +42,20 @@ En la Comunidad Autónoma de Canarias, el **Plan Evalúa** del Servicio de Inspe
 
 1. **Fase 1 — Concreción Criterial y Deconstrucción por Producto (100 % Criterios, 1 fila = 1 Producto):**
    * Inventario previo obligatorio del 100 % de los criterios oficiales del curso/materia.
-   * Deconstrucción de cada criterio en **2 productos tangibles** (`[Criterio].[Secuencia]`, ej. `1.1.1` y `1.1.2`), **clasificando los elementos curriculares por Producto en filas independientes** (`2N` filas para `N` criterios, con el Producto en la Columna 1; prohibido agrupar los 2 productos de un criterio en una sola fila o asignar descriptores y saberes en bloque al criterio), repartiendo entre las 2 filas el 100 % de los Descriptores Operativos del Perfil de Salida (o Competencias Clave en Infantil) y vinculando los Saberes Básicos (Bloque y n.º) de cada producto.
+   * Deconstrucción de cada criterio en **2 instrumentos** (`[Criterio].[Secuencia]`, ej. `1.1.1` y `1.1.2`), aplicando cuando proceda el **Par Evaluativo Híbrido** (1 producto de creación/análisis que admite apoyo ético de IA + 1 desempeño presencial, oral o cooperativo en aula) y **clasificando los elementos curriculares por Producto en filas independientes** (`2N` filas para `N` criterios, con el Producto en la Columna 1; prohibido agrupar los 2 productos de un criterio en una sola fila o asignar descriptores y saberes en bloque al criterio), repartiendo entre las 2 filas el 100 % de los Descriptores Operativos del Perfil de Salida (o Competencias Clave en Infantil) y vinculando los Saberes Básicos (Bloque y n.º) de cada producto.
 2. **Fase 2 — Rúbricas Analíticas Oficiales por Producto con Graduadores (100 % Productos y Criterios):**
    * **Una rúbrica analítica independiente por cada Producto (`1.1.1`, `1.1.2`...)** generado en la Fase 1 (prohibido agrupar los 2 productos en una sola rúbrica por criterio).
    * **Verbo invariable** en los 4 niveles de desempeño.
    * Nivel **Suficiente/Bien (5-6 / AD en Infantil)** idéntico a la parte del criterio oficial evaluada en ese producto.
-   * **Graduadores cualitativos en negrita** y ejemplo tangible de ese producto en cada nivel.
+   * **Graduadores cualitativos en negrita** y ejemplo tangible de ese producto o desempeño individual en cada nivel.
+   * **Frontera *Vehículo vs. Objeto Evaluable*** y calificación siempre individual en dinámicas grupales (evaluando solo lo prescrito en el criterio y manteniendo auto/coevaluación como formativas).
    * Nivel **Insuficiente (1-4 / PA en Infantil)** redactado en positivo describiendo el grado de apoyo requerido o el error concreto (prohibido usar *"No realiza"*).
 3. **Fase 3 — Secuenciación Anual en 9 Situaciones de Aprendizaje:**
    * 3 SAs por evaluación trimestral (1.ª Eval: SA 1-3; 2.ª Eval: SA 4-6; 3.ª Eval: SA 7-9), con sesiones de **55 minutos**, articuladas con efemérides del calendario escolar autonómico, metodologías activas (ABP, ApS, Design Thinking...) y planes/programas de centro.
 4. **Fase 4 — Desarrollo de la SA para el Docente:**
-   * Secuencia instruccional de **David Merrill** (Problema central, Activación, Demostración/Modelado, Aplicación y Transferencia).
+   * Secuencia instruccional de **David Merrill** (Problema central, Activación, Demostración/Modelado, Aplicación y Transferencia), priorizando en el tiempo presencial la interacción interpersonal, el debate y la cooperación frente al trabajo aislado ante pantalla.
    * **Duración estricta de 55 minutos por sesión** (ej. `Sesión 1 (55 minutos)`), sumando las tareas de cada sesión exactamente 55 minutos (prohibido asignar a una sola sesión la duración total acumulada de toda la SA, como `Sesión 1 (240 minutos)`).
-   * Mínimo **2 tareas activas por cada sesión de 55 minutos** con roles docente/discente, rutinas de pensamiento visible o estructuras cooperativas procedimentadas y **DUA granular en sus 3 redes** (Representación, Acción y Expresión, Implicación).
+   * Mínimo **2 tareas activas por cada sesión de 55 minutos** con roles docente/discente, rutinas de pensamiento visible o estructuras cooperativas procedimentadas, **evidencia individual observable** dentro de las dinámicas evaluables y **DUA granular en sus 3 redes** (Representación, Acción y Expresión, Implicación).
 5. **Fase 5 — Versión de la SA para el Alumnado:**
    * Guion motivador en 2.ª persona (*"El Reto"* o *"La Misión"*), mapa de ruta en 3-4 etapas y claves del éxito sin jerga burocrática.
 6. **Fase 6 — Medidas de Apoyo, Refuerzo y Recuperación (Opcional):**

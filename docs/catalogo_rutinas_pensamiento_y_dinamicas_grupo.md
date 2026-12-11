@@ -225,7 +225,7 @@ Las estructuras cooperativas garantizan que todos los miembros del equipo piense
      * A la señal del docente (*"Lápices en mano"*), cada estudiante toma su bolígrafo.
      * Durante esta fase está totalmente prohibido hablar o mirar el cuaderno del compañero.
      * Cada alumno redacta en su propio cuaderno la respuesta acordada con sus propias palabras.
-  3. *Verificación:* El docente puede pedir al azar el cuaderno de cualquier miembro del equipo para evaluar el desempeño de todo el grupo.
+  3. *Verificación:* El docente puede revisar al azar el cuaderno de cualquier integrante para activar la responsabilidad compartida y ofrecer retroalimentación formativa al equipo; la calificación criterial, no obstante, se registra siempre de forma individual mediante la redacción autónoma de cada estudiante y la observación sistemática.
 * **Rol Docente:** Vigilar estrictamente que durante "lápices al centro" nadie escriba y que durante "lápices en mano" reine el silencio reflexivo.
 * **Rol del Alumnado:** Comunicador activo y negociador en la primera fase; redactor autónomo y responsable en la segunda.
 * **Ejemplo en una SA:** En Matemáticas o Física y Química, acordar el procedimiento para resolver un problema de balance hídrico antes de que cada uno opere en su hoja.
@@ -331,9 +331,9 @@ Las estructuras cooperativas garantizan que todos los miembros del equipo piense
 * **Procedimiento Operativo Paso a Paso:**
   1. En cada equipo de 4, los estudiantes se asignan un número del 1 al 4.
   2. El docente plantea una pregunta o reto conceptual.
-  3. Los miembros del equipo juntan sus cabezas literalmente (*"Juntad las cabezas"*): debaten, explican y se aseguran de que **el 100% de los cuatro integrantes comprende perfectamente la respuesta y los cálculos**. Si el número 4 tiene dudas, el 1, el 2 y el 3 se las resuelven pacientemente.
+  3. Los miembros del equipo juntan sus cabezas literalmente (*"Junten las cabezas"*): debaten, explican y se aseguran de que **el 100% de los cuatro integrantes comprende perfectamente la respuesta y los cálculos**. Si el número 4 tiene dudas, el 1, el 2 y el 3 se las resuelven pacientemente.
   4. El docente lanza un dado o genera un número aleatorio del 1 al 4 (ej. *el número 3*).
-  5. Todos los números 3 de la clase se ponen en pie. Solo ellos pueden responder a la pregunta. La calificación o valoración obtenida por el número 3 se asigna a todo su equipo.
+  5. Todos los números 3 de la clase se ponen en pie. Solo ellos pueden responder a la pregunta. La respuesta del número 3 sirve como chequeo formativo y punto de interdependencia del equipo (verificando que todos se han ayudado a comprender); cuando el desempeño se utilice con fines calificadores, la valoración criterial debe registrarse siempre de forma individual (rotando turnos o combinándola con registro individual de aula, conforme a la normativa de evaluación individual).
 * **Rol Docente:** Lanzador de retos y verificador aleatorio.
 * **Rol del Alumnado:** Corresponsable del éxito de todos sus compañeros.
 
@@ -373,3 +373,48 @@ Cuando un docente o un Agente de IA diseñe una sesión en OpenDidactia, **cada 
 1. **Nombre oficial de la rutina o dinámica elegida.**
 2. **Explicación procedimental de 2-3 líneas** describiendo cómo se gestiona en el aula (qué hacen docente y estudiantes paso a paso con los materiales y tiempos).
 3. **Evidencia o producto intermedio** que dicha dinámica genera como soporte formativo.
+
+---
+
+## 6. Dinámicas de Grupo y Relaciones Interpersonales en la Era de la IA (Evaluación Auténtica en Aula)
+
+Cuando la Inteligencia Artificial facilita al alumnado datos inmediatos, resúmenes y borradores de productos digitales, el tiempo presencial de aula potencia aquello que ninguna herramienta automatizada puede sustituir: la **deliberación cara a cara, la escucha activa, el contraste crítico entre iguales y la verificación auténtica en vivo**. Para orientar las sesiones de la **Fase 4** con amparo normativo (véase la [Guía de Dinámicas Interpersonales y Evaluación Auténtica ante la IA](guia_dinamicas_interpersonales_y_evaluacion_autentica_ia.md)), se incorporan cuatro protocolos operativos:
+
+### 6.1. LÁPICES Y PANTALLAS AL CENTRO (*Deliberación Humana antes del Dispositivo*)
+* **Propósito:** Separar físicamente la fase de pensamiento compartido y consenso interpersonal de la fase de consulta o producción asistida con IA/dispositivos digitales.
+* **Procedimiento Operativo:**
+  1. *Fase Sin Pantallas (8-10 min):* Se depositan bolígrafos, tabletas y portátiles boca abajo o en el centro de la mesa. El equipo dialoga, formula hipótesis previas y acuerda qué necesita investigar o contrastar.
+  2. *Fase Digital / IA Guiada (10-12 min):* Se desbloquean los dispositivos con un objetivo concreto formulado por el equipo, registrando qué se consulta y por qué.
+  3. *Fase Individual de Síntesis (5-8 min):* De nuevo sin dispositivos compartidos, cada estudiante redacta o resuelve en su soporte personal la conclusión argumentada.
+* **Rol Docente y Registro Individual:** Vigilar la alternancia estricta entre deliberación oral y uso instrumental de pantalla; registrar el desempeño individual en la fase de síntesis autónoma.
+
+### 6.2. AUDITORÍA COOPERATIVA DE IA (*Semáforo Crítico + ¿Qué te hace decir eso?*)
+* **Propósito:** Entrenar el pensamiento crítico y la alfabetización mediática convirtiendo una respuesta generada por IA en objeto de escrutinio colectivo, no en producto final acrítico.
+* **Procedimiento Operativo:**
+  1. *Entrega o Generación del Borrador (5 min):* Cada equipo de 4 analiza un texto, gráfico, fragmento o propuesta generada por IA vinculada al reto de la SA.
+  2. *Semáforo Crítico en Equipo (10 min):* Utilizando tarjetas o marcas de colores de *El Semáforo*, el equipo clasifica las afirmaciones en: 🟢 **Contrastado con fuentes curriculares**, 🟡 **Incompleto o descontextualizado** (ej. ignora la realidad de Canarias o cita fuentes vagas) y 🔴 **Error conceptual o alucinación**.
+  3. *Justificación Probatoria (8 min):* Aplicando *¿Qué te hace decir eso?*, cada miembro defiende oralmente una corrección aportando la fuente oficial o el saber básico que la sustenta.
+* **Rol Docente y Registro Individual:** Aportar fuentes de contraste; valorar mediante lista de cotejo o rúbrica si cada estudiante identifica errores y justifica con rigor según el criterio.
+
+### 6.3. DEFENSA EN LA PECERA O GALERÍA CON PREGUNTAS CRUZADAS
+* **Propósito:** Triangular presencialmente cualquier producto digital previo (póster, podcast, maqueta o informe curado o asistido éticamente con IA) mediante defensa interpersonal y escucha activa.
+* **Procedimiento Operativo:**
+  1. *Exposición Breve (3 min por equipo/turno):* Presentación de las decisiones de diseño y de los saberes aplicados en el producto elaborado.
+  2. *Ronda de Preguntas Cruzadas (10-12 min):* En formato *La Pecera* o *Paseo por el Museo*, los observadores formulan preguntas de verificación (*"¿Por qué eligieron ese enfoque y no otro?", "¿Qué dato respalda esa afirmación?"*).
+  3. *Réplica Individual:* Cada integrante del equipo responde obligatoriamente al menos una pregunta sin leer un guion literal.
+* **Rol Docente y Registro Individual:** Garantizar el respeto en el turno de palabra y calificar individualmente el dominio del criterio mostrado en la réplica oral.
+
+### 6.4. TRIANGULACIÓN INDIVIDUAL EN `1-2-4` Y `JIGSAW` (*Kit Oficial Canarias, Pregunta 2.30*)
+* **Propósito:** Extraer evidencias individuales fiables del criterio evaluado dentro de dinámicas de alta interdependencia positiva, sin penalizar ni diluir la responsabilidad de nadie en una nota grupal.
+* **Procedimiento Operativo:**
+  1. En **`1-2-4`**, conservar la huella de la **Fase 1 (individual)** antes del contraste en parejas y cuarteto, o incorporar un breve cierre individual de transferencia al terminar el consenso.
+  2. En **`Rompecabezas (Jigsaw)`**, recoger una evidencia breve de cómo cada especialista explica su bloque al grupo base y de la tarea de síntesis individual que integra los cuatro bloques.
+  3. Mantener la **frontera *Vehículo vs. Objeto Evaluable***: la rúbrica valora exclusivamente los aprendizajes prescritos en el criterio oficial (disciplinares y, solo si constan en el criterio, cooperativos/comunicativos).
+
+### 6.5. Tabla de Trazabilidad Rápida en Aula
+| Qué puede apoyar la IA (fuera o dentro con guía) | Qué potencia el aula presencial (Dinámica de grupo) | Evidencia individual evaluable (vinculada al criterio) |
+| :--- | :--- | :--- |
+| Búsqueda inicial de datos, lluvia de ideas o borradores | *Lápices y pantallas al centro* + *1-2-4* (contraste previo) | Hipótesis y síntesis escrita u oral individual |
+| Generación de textos, esquemas o prototipos digitales | *Auditoría cooperativa de IA* (*El Semáforo* + evidencias) | Detección argumentada de errores y mejora justificada |
+| Maquetación o soporte multimedia del producto final | *Defensa en La Pecera* o *Galería con preguntas cruzadas* | Réplica oral individual sin guion defendiendo los saberes |
+| Preparación de bloques informativos diferenciados | *Rompecabezas (Jigsaw)* + *Folio Giratorio* | Explicación individual al grupo base y síntesis final |

@@ -61,6 +61,7 @@ OpenDidactia/
 │   ├── Checklist_Supervision_FP_Propuesta.pdf       # Herramienta PDF (2 págs.): Formación Profesional (Propuesta Técnica CCP)
 │   ├── Checklist_Supervision_ERE_Propuesta.pdf      # Herramienta PDF (2 págs.): Régimen Especial (Propuesta Técnica CCP)
 │   ├── catalogo_rutinas_pensamiento_y_dinamicas_grupo.md # Pensamiento visible y cooperativo
+│   ├── guia_dinamicas_interpersonales_y_evaluacion_autentica_ia.md # Dinámicas interpersonales y evaluación auténtica ante la IA
 │   ├── catalogo_metodologias_aprendizaje.md # Metodologías activas (ABP, ApS, Design Thinking...)
 │   ├── catalogo_efemerides_calendario_escolar_ccaa.md # Efemérides escolares 17 CCAA y FP
 │   ├── guia_elaboracion_programaciones_y_ut_fp.md # Guía oficial para Formación Profesional

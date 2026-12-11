@@ -83,7 +83,21 @@ En el modelo competencial de Canarias, el **referente exclusivo de evaluación e
 
 ---
 
-## 5. Lista de Verificación para el Agente (Checklist)
+## 5. Evaluación Auténtica en Dinámicas Grupales y Presenciales (Frontera *Vehículo vs. Objeto Evaluable*)
+
+Conforme al *Kit básico para evaluar y calificar LOMLOE-Canarias* (DGOEII, Inspección de Educación y ACCUEE), las dinámicas cooperativas y los desempeños presenciales son plenamente válidos como instrumentos de evaluación siempre que se respeten tres reglas normativas:
+
+1. **Frontera *Vehículo vs. Objeto Evaluable* (Preguntas 2.8, 2.19, 2.28 y 2.36 del Kit):**
+   * **Criterio puramente disciplinar** (no menciona cooperación, diálogo ni se vincula a descriptores como `CPSAA3`, `CCL5` o `CC2`): la dinámica presencial o grupal actúa únicamente como **vehículo de verificación auténtica** para comprobar que el alumnado domina el verbo cognitivo del criterio sin delegarlo en una IA. La rúbrica califica **exclusivamente la capacidad disciplinar del criterio**, nunca actitudes o trabajo en equipo aparte.
+   * **Criterio con dimensión interpersonal o comunicativa explícita**: la dinámica actúa como **vehículo y objeto evaluable a la vez**, graduando tanto el desempeño disciplinar como la dimensión relacional o dialógica recogida en el criterio.
+2. **Calificación estrictamente individual en dinámicas cooperativas (Pregunta 2.30 del Kit):**
+   * Queda prohibido asignar una calificación grupal indiscriminada. Tanto la redacción de los 4 niveles como el ejemplo tangible del producto deben describir el **desempeño individual observable** dentro de la dinámica (p. ej., aportación individual en *1-2-4*, redacción en silencio en *Lápices en mano*, defensa individual en *La Pecera* o explicación en el grupo base en *Jigsaw*).
+3. **Heteroevaluación calificadora frente a auto/coevaluación formativa (Pregunta 2.37 del Kit):**
+   * La autoevaluación y la coevaluación entre iguales fortalecen la metacognición y las relaciones interpersonales, pero tienen finalidad **exclusivamente formativa**; la calificación corresponde únicamente al profesorado (*heteroevaluación*).
+
+---
+
+## 6. Lista de Verificación para el Agente (Checklist)
 
 Al generar una rúbrica en OpenDidactia, verifique que:
 - [ ] ¿El verbo del criterio se mantiene idéntico en los 4 niveles de desempeño?
@@ -92,3 +106,5 @@ Al generar una rúbrica en OpenDidactia, verifique que:
 - [ ] ¿Se ha evitado la redacción negativa en Insuficiente (*"No hace..."*) describiendo el tipo de error o asistencia requerida?
 - [ ] ¿Se incluye un ejemplo observable de producto en cada nivel?
 - [ ] ¿La rúbrica se asocia al código del Instrumento de Evaluación deconstruido (`[Criterio].[Secuencia]`)?
+- [ ] Si el instrumento es una dinámica grupal o desempeño presencial, ¿se respeta la frontera *Vehículo vs. Objeto Evaluable* (sin calificar actitudes ajenas al criterio)?
+- [ ] ¿Los niveles y ejemplos reflejan el **desempeño individual observable** del estudiante (sin nota grupal indiscriminada)?

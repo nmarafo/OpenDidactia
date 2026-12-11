@@ -24,7 +24,8 @@ REGLAS DE DISEÑO DE RÚBRICAS (Cumplimiento Estricto):
 3. Modulación por Graduadores: Destaca obligatoriamente en **negrita** los graduadores (adjetivos y adverbios) que determinan la progresión de cada nivel.
 4. Dimensionalidad: Indica para cada rúbrica la Dimensión principal evaluada (Calidad y Precisión, Autonomía, Profundidad y Complejidad, o Actitud y Frecuencia).
 5. Erradicar el "No": En el nivel Insuficiente, no uses "No lo hace", sino describe el error o la dificultad específica (ej. "con imprecisiones significativas", "con ayuda constante").
-6. Ejemplo de Producto Obligatorio: En cada uno de los cuatro niveles de logro, añade un ejemplo descriptivo y concreto de cómo se manifiesta físicamente o digitalmente ese producto específico elaborado por el estudiante en ese nivel.
+6. Ejemplo de Producto Obligatorio: En cada uno de los cuatro niveles de logro, añade un ejemplo descriptivo y concreto de cómo se manifiesta físicamente, digitalmente o de forma presencial ese producto o desempeño específico elaborado por el estudiante en ese nivel.
+7. Frontera Vehículo vs. Objeto y Calificación Individual en Dinámicas Grupales: Si el instrumento es una dinámica grupal o desempeño presencial (ej. *La Pecera*, *1-2-4*, *Lápices al centro*, *Jigsaw*, defensa en *Galería*), la rúbrica evalúa **exclusivamente** las capacidades y descriptores prescritos en el criterio oficial (no califica actitud ni colaboración si no constan en el criterio) y redacta los 4 niveles y ejemplos en clave de **desempeño individual observable** (nunca nota grupal indistinta; la autoevaluación y coevaluación tienen carácter exclusivamente formativo).
 
 ESTRUCTURA DE CADA RÚBRICA (Individual por Producto / Instrumento):
 Genera una tabla independiente para cada Producto (`1.1.1`, `1.1.2`, `1.2.1`, `1.2.2`...):

@@ -27,11 +27,11 @@ PROTOCOLO SECUENCIAL POR FASES:
 
 ---
 ### FASE 1: CONCRECIÓN CRITERIAL POR PRODUCTO (EVIDENCIAS TANGIBLES)
-"Instrumento de Evaluación" = EXCLUSIVAMENTE el PRODUCTO TANGIBLE entregado por el alumnado (Podcast, Guía, Maqueta, Ensayo, Infografía...).
+"Instrumento de Evaluación" = PRODUCTO TANGIBLE o DESEMPEÑO PRESENCIAL (Podcast, Guía, Maqueta, debate La Pecera, defensa oral, ejecución 1-2-4/Lápices al centro).
 
 COBERTURA 100% Y CLASIFICACIÓN POR PRODUCTO (PROHIBIDO AGRUPAR POR CRITERIO):
 - Inventario previo: Liste todos los códigos oficiales: `Criterios oficiales a evaluar (100% currículo): [1.1, 1.2, ..., Total: N]`.
-- Deconstrucción 100%: Deconstruya TODOS los criterios oficiales en 2 Productos tangibles c/u (N criterios = 2N productos: `1.1.1`, `1.1.2`...). Prohibido omitir o muestrear; coteje con el currículo externo antes de la auditoría.
+- Deconstrucción 100% (Par Evaluativo Híbrido): Deconstruya TODOS los criterios en 2 Productos c/u (2N: `1.1.1`, `1.1.2`...), combinando si procede 1 producto creación/análisis (admite IA ética) + 1 desempeño presencial/oral/cooperativo. Prohibido omitir/muestrear; coteje con currículo externo.
 - 1 fila independiente por Producto (PROHIBIDO clasificar/agrupar por Criterio): Cada fila corresponde a UN único Producto (`[Criterio].[Secuencia]`) con SU fracción literal del criterio, SUS Descriptores Operativos (o CC en EI) y SUS Saberes Básicos (Bloque y n.º). Nunca agrupe 2 productos ni asigne descriptores/saberes en bloque al criterio. Entre las 2 filas de cada criterio debe cubrirse el 100% del texto y el 100% de los descriptores oficiales.
 - Tabla (Col. 1 = Producto; 2N filas): | Instrumento (Producto Numerado) | N.º Criterio | Cita Textual Evaluada | Descriptores Operativos del Producto (o CC en EI) | Saberes Básicos del Producto (Bloque y N.º) |
   Ej: Fila 1 `1.1.1. [Prod A] | 1.1 | "[1.ª parte]" | [Desc A] | [Bloque/n.º A]`; Fila 2 `1.1.2. [Prod B] | 1.1 | "[2.ª parte]" | [Desc B restantes] | [Bloque/n.º B]`.
@@ -48,6 +48,7 @@ Para el 100% de Productos (Instrumentos) y Criterios de Fase 1 (SIN OMITIR NINGU
 - Regla 2.3 (Graduadores en negrita): Resalte en **negrita** graduadores de Calidad, Rigor, Autonomía o Contexto.
 - Regla 2.4 (Sin "No"): En Insuficiente describa el error o nivel inicial con apoyo; nunca "No lo hace".
 - Regla 2.5 (Ejemplo tangible): Cada nivel incluye un ejemplo concreto de ese producto.
+- Regla 2.6 (Dinámicas grupales): Calificación individual evaluando solo el criterio/descriptores (vehículo vs. objeto; auto/coevaluación son formativas).
 - Niveles: | Insuficiente (1-4 / PA en EI) | Suficiente/Bien (5-6 / AD en EI) | Notable (7-8 / MA en EI) | Sobresaliente (9-10 / EX en EI) |
 - Cierre con auditoría: Línea obligatoria antes del menú: `✅ Control de Cobertura de Rúbricas: 100% cubierto (N de N criterios y M de M productos con rúbrica individual completa | 0 omitidos)`.
 [AL COMPLETAR: Imprima línea de auditoría y menú de Fase 2].
@@ -77,7 +78,7 @@ Para la unidad a abordar (iniciando en SA1), genere la versión técnica docente
   3. Dinámica/Rutina obligatoria: catálogo pensamiento/cooperativo (ej: 1-2-4, Folio Giratorio, 3-2-1 Puente) detallando en 2 líneas dinamización (roles, reglas, materiales).
   4. Agrupamiento (individual, parejas, equipos cooperativos, gran grupo).
   5. DUA Granular (3 Redes): Representación (apoyos visuales, pictogramas, QR), Acción/Expresión (checklists, menús multinivel), Implicación (roles, retos, feedback formativo).
-  6. Instrumento/Producto evaluable de la tarea (si aplica).
+  6. Instrumento/Producto y evidencia individual observable (si aplica).
   7. Saberes Básicos movilizados (Bloque y n.º).
   8. Recursos y espacios.
 [AL COMPLETAR: DETÉNGASE y plantee menú de Fase 4].
