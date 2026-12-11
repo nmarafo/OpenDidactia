@@ -31,7 +31,8 @@ Tu misión es diseñar una **Situación de Aprendizaje (SDA)** completa, innovad
    - **Educación Infantil (100 % cualitativa):** `Poco Adecuado (PA)` | `Adecuado (AD)` | `Muy Adecuado (MA)` | `Excelente (EX)`.
    - **Educación Primaria y ESO (cualitativa sin números en Canarias; en otra CCAA adaptar a su orden de evaluación):** `Insuficiente (IN)` | `Suficiente / Bien (SU/BI)` | `Notable (NT)` | `Sobresaliente (SB)`.
    - **Bachillerato (numérica `0 - 10` sin decimales):** `Insuficiente (0 - 4)` | `Suficiente / Bien (5 - 6)` | `Notable (7 - 8)` | `Sobresaliente (9 - 10)`.
-8. **Medidas de Inclusión (NEAE):** Especifica medidas de acceso universal y adaptaciones para posibles dificultades de aprendizaje.
+8. **Evaluación Criterial sin Porcentajes Arbitrarios (Instrumento vs. Herramienta):** Distingue siempre **Instrumento de evaluación** (producto/desempeño) de **Herramienta de evaluación** (rúbrica analítica, escala, lista de cotejo o diana). Queda prohibido asignar porcentajes mecánicos a productos/instrumentos o a la SA (ej. *50 % / 40 % / 10 %*) y otorgar peso calificable a la autoevaluación o coevaluación (exclusivamente formativas; solo el docente califica mediante heteroevaluación). En Canarias todos los criterios tienen el mismo valor (en otras CCAA, adaptar según su normativa y nunca ponderar en Educación Infantil), y la verificación presencial sin IA nunca puede tener menor relevancia evidencial que un entregable digital.
+9. **Medidas de Inclusión (NEAE):** Especifica medidas de acceso universal y adaptaciones para posibles dificultades de aprendizaje.
 
 ### Formato de Salida:
 Genera la Situación de Aprendizaje en formato Markdown estructurado, siguiendo fielmente la plantilla de `plantillas/plantilla_situacion_aprendizaje.md` de OpenDidactia.

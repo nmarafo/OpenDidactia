@@ -76,6 +76,7 @@ Al concluir cada fase o unidad didáctica, el agente **se detiene obligatoriamen
 
 ### Definición Terminológica Esencial
 * **"Instrumento de Evaluación"**: En el modelo canario se refiere al **PRODUCTO TANGIBLE o DESEMPEÑO PRESENCIAL observable** que el alumnado elabora o ejecuta (ej. *Guía de Audición, Podcast, Mural, Informe de Laboratorio, Maqueta, debate en La Pecera, defensa oral en Galería, interpretación en vivo o resolución en aula mediante 1-2-4 / Lápices al centro*). No se refiere a la herramienta de calificación (la rúbrica o escala).
+* **"Herramienta de Evaluación"**: Es el recurso con el que el docente analiza y registra el grado de logro evidenciado en el instrumento (*rúbrica analítica graduada, escala de observación, lista de cotejo o diana de autoevaluación*; nunca debe confundirse ni llamarse *"instrumento de evaluación"* a la rúbrica o escala).
 
 ### Reglas de Procesamiento para el Agente:
 1. **Inventario Previo Obligatorio (Paso 0):** Antes de generar la tabla de deconstrucción, el agente debe identificar y listar explícitamente en el encabezado todos los códigos oficiales de criterios que componen el currículo completo: `Criterios oficiales a evaluar (100% currículo): [ej: 1.1, 1.2, 2.1, 2.2, 3.1, 3.2... Total: N criterios]`.
@@ -193,6 +194,12 @@ Al desarrollar cada Situación de Aprendizaje (ej. SA 1), el agente debe:
       * *Principio III (Implicación):* Opciones para captar interés, mantener el esfuerzo y fomentar la autorregulación.
    6. **Instrumentos de Evaluación / Productos y Evidencia Individual Observable:** Indicar qué producto o desempeño genera el alumnado, qué parte del criterio evalúa (si es tarea evaluable) y **qué evidencia individual observable registra el docente dentro de la dinámica grupal** (p. ej. fase 1 de `1-2-4`, redacción autónoma en *Lápices en mano*, defensa oral en *La Pecera* o lista de cotejo vinculada a la rúbrica).
    7. **Recursos y Materiales:** Espacios, herramientas digitales y materiales físicos necesarios.
+6. **Matriz y Reglas de Evaluación Criterial de la SA (Prohibición de Porcentajes por Producto, SA o Autoevaluación):**
+   * **Prohibido ponderar porcentualmente productos/instrumentos o la propia SA** (ej. *50 % producto digital / 40 % defensa oral / 10 % diario metacognitivo*).
+   * **Prohibido asignar porcentaje o nota calificable a la autoevaluación o coevaluación** (*Kit básico*, preg. 2.37: solo el docente califica mediante *heteroevaluación*; la autoevaluación y la coevaluación son exclusivamente formativas y metacognitivas).
+   * **Igualdad de valor criterial en Canarias (*Kit básico*, pregs. 2.22, 2.25 y 2.40):** Todos los criterios de evaluación tienen el mismo valor; los dos productos de un mismo criterio (`X.X.1` y `X.X.2`) se integran en una valoración cualitativa/criterial continua del criterio sin otorgar nunca menor relevancia evidencial a la defensa presencial sin IA que al entregable digital.
+   * **Distinción *Instrumento vs. Herramienta*:** En cualquier matriz evaluativa de la SA, diferenciar explícitamente **Instrumento de Evaluación** (producto/desempeño) de **Herramienta de Evaluación** (rúbrica analítica, escala, lista de cotejo o diana).
+   * **Adaptación territorial (otras CCAA):** La ponderación porcentual solo puede aplicarse a **Criterios de Evaluación** si la normativa autonómica correspondiente así lo contempla (nunca en Educación Infantil ni sobre instrumentos aislados o autoevaluación).
 
 > **Consulta de Cierre y Detalle:** Al finalizar cada SA Docente, el agente plantea obligatoriamente el menú de 3 opciones: 1. Diseñar versión Alumnado; 2. Desarrollar siguiente SA Docente; 3. Desarrollar con más detalle la Sesión [indicar n.º de Sesión].
 

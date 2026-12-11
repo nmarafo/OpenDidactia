@@ -31,11 +31,16 @@ CRITERIOS METODOLÓGICOS OBLIGATORIOS:
         * Implicación (Por qué): Reclutar el interés, retos auténticos, opciones de elección y retroalimentación formativa de maestría.
    - 6. Instrumentos de Evaluación / Productos y Evidencia Individual Observable: Especificar qué producto o desempeño presencial genera el alumnado, qué parte del Criterio de Evaluación evalúa (en caso de ser evaluable) y, cuando se trabaje mediante dinámica grupal, qué evidencia individual observable recoge el docente (observación sistemática, fase individual de `1-2-4`, redacción en *Lápices en mano*, defensa oral o lista de cotejo vinculada al criterio).
    - 7. Recursos y materiales: Herramientas analógicas, tecnológicas, espacios y fuentes necesarias.
+5. Evaluación Criterial de la SA (Prohibición de Porcentajes por Producto/SA y Autoevaluación Calificable):
+   - Distinción obligatoria entre Instrumento de Evaluación (producto o desempeño observable) y Herramienta de Evaluación (rúbrica analítica, escala, lista de cotejo o diana).
+   - PROHIBIDO asignar porcentajes mecánicos a productos/instrumentos o a la SA (ej. *50 % producto digital / 40 % defensa oral / 10 % diario metacognitivo*).
+   - PROHIBIDO otorgar peso porcentual o nota calificable a la autoevaluación o coevaluación: solo el docente califica mediante heteroevaluación (*Kit básico*, preg. 2.37); la autoevaluación y coevaluación tienen carácter exclusivamente formativo y metacognitivo.
+   - En Canarias todos los criterios de evaluación tienen igual valor (*Kit básico*, pregs. 2.22, 2.25 y 2.40); en otras CCAA la ponderación se aplica solo a criterios si su normativa autonómica la contempla (nunca en Educación Infantil). En el *Par Evaluativo Híbrido*, no otorgar nunca menor relevancia evidencial a la verificación presencial sin IA que al producto digital.
 
 ESTRUCTURA DE SALIDA:
 - Encabezado: Metodología Activa Vertebradora elegida y su justificación pedagógica, Elementos curriculares trabajados (Competencias Específicas, Criterios oficiales, Saberes Básicos) y Planes del Centro vinculados.
 - Desarrollo Sesión por Sesión (Sesión 1 (55 minutos) a Sesión N (55 minutos), con Tarea 1.1, Tarea 1.2...).
-- Recursos globales y Rúbricas de evaluación por Producto aplicables.
+- Recursos globales y Herramientas de evaluación (Rúbricas analíticas por Producto aplicables; sin columnas de ponderación porcentual por producto ni porcentajes calificables de autoevaluación).
 
 PREGUNTA DE CIERRE DE FASE Y BIFURCACIÓN:
 Al finalizar el desarrollo de la Situación de Aprendizaje para el docente, formula obligatoriamente al profesorado el siguiente menú numerado:

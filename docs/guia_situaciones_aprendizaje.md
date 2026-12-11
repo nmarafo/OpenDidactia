@@ -77,7 +77,7 @@ Lejos de ser una simple "unidad didáctica clásica", una SDA se caracteriza por
 
 ## 4. Diseño de Rúbricas Analíticas Oficiales por Producto
 
-En Canarias, las rúbricas son el instrumento de referencia institucional para la valoración objetiva de los productos o evidencias vinculados a los criterios de evaluación. Cada Producto (Instrumento de Evaluación: `1.1.1`, `1.1.2`...) debe contar con su propia rúbrica analítica independiente graduada en **4 niveles de desempeño**:
+En Canarias, las rúbricas son la herramienta de referencia institucional para la valoración objetiva de los productos o evidencias (instrumentos de evaluación) vinculados a los criterios de evaluación. Cada Producto (Instrumento de Evaluación: `1.1.1`, `1.1.2`...) debe contar con su propia rúbrica analítica independiente graduada en **4 niveles de desempeño**:
 
 | Nivel | Escala Oficial por Etapa (Ref. Canarias) | Descriptor de Desempeño | Indicadores Típicos |
 | :---: | :---: | :--- | :--- |
@@ -92,6 +92,7 @@ En Canarias, las rúbricas son el instrumento de referencia institucional para l
 Cuando el alumnado tiene acceso a herramientas de IA capaces de generar datos o borradores digitales, OpenDidactia refuerza la autenticidad de la evaluación mediante dos principios recogidos en la [Guía de Dinámicas Interpersonales y Evaluación Auténtica ante la IA](guia_dinamicas_interpersonales_y_evaluacion_autentica_ia.md):
 * **Par Evaluativo Híbrido:** Combinar, siempre que el criterio lo permita, **1 producto de creación/análisis** (que admite apoyo ético y transparente de herramientas digitales/IA) con **1 desempeño presencial, oral o cooperativo en aula** (*La Pecera*, *1-2-4*, *Lápices al centro*, *Jigsaw*, defensa en *Galería*).
 * **Frontera *Vehículo vs. Objeto Evaluable* y Calificación Individual:** La dinámica grupal verifica en vivo lo aprendido, pero la rúbrica califica **exclusivamente** los aprendizajes prescritos en el criterio oficial y sus descriptores, registrando siempre el desempeño de forma **individual** (la autoevaluación y coevaluación conservan carácter formativo).
+* **Sin porcentajes por producto, SA ni autoevaluación (*Kit básico*, pregs. 2.22, 2.25, 2.37 y 2.40):** En Canarias todos los criterios tienen el mismo valor y queda prohibido repartir porcentajes mecánicos entre productos/instrumentos, SAs o asignar peso calificable a la autoevaluación/coevaluación (solo califica el docente mediante *heteroevaluación*; en otras CCAA solo se ponderan criterios si su normativa autonómica lo contempla, nunca en Infantil ni sobre instrumentos). En el *Par Evaluativo Híbrido*, la verificación presencial sin IA nunca puede tener menor relevancia evidencial que el producto digital, diferenciando siempre **Instrumento** (producto/desempeño) de **Herramienta** (rúbrica, escala, lista de cotejo).
 
 ---
 

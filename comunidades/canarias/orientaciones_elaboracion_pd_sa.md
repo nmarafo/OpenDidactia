@@ -36,6 +36,7 @@ En el diseño de cualquier PD o SDA en Canarias, debe referenciarse preceptivame
 
 ### 2.4. Evaluación Criterial y Rúbricas Analíticas
 * **Marco de Calificación:** Rúbricas oficiales de la Consejería con graduadores en negrita y 4 niveles: calificación cualitativa sin números en Infantil (PA, AD, MA, EX) y en Primaria/ESO (IN, SU/BI, NT, SB), y numérica 0-10 sin decimales únicamente en Bachillerato (0-4 IN, 5-6 SU/BI, 7-8 NT, 9-10 SB).
+* **Igualdad de Valor Criterial y Prohibición de Ponderar Instrumentos, SAs o Autoevaluación (*Kit básico*, pregs. 2.22, 2.25, 2.37 y 2.40):** En Canarias todos los criterios de evaluación tienen exactamente el mismo valor; queda prohibido asignar porcentajes a productos/instrumentos o a SAs, así como otorgar peso calificable a la autoevaluación o coevaluación (que son exclusivamente formativas; solo el docente califica mediante heteroevaluación). Asimismo, se distingue **Instrumento de evaluación** (producto/desempeño) de **Herramienta de evaluación** (rúbrica, escala, lista de cotejo).
 * **Directriz Metodológica:**
   1. Mantener invariable el verbo de acción del criterio en todos los niveles de logro.
   2. Redactar el nivel aprobatorio de referencia tomando como base el estándar oficial fijado en el decreto de Canarias.

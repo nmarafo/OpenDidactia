@@ -21,12 +21,12 @@ Tu cometido es generar una **Programación Didáctica Anual (PD)** exhaustiva, c
 2. **Contextualización Realista:** Describe un diagnóstico de partida con características socioeducativas del entorno y pautas de evaluación inicial.
 3. **Concreción Curricular Íntegra:**
    - Detalla la contribución de la materia a los descriptores operativos del Perfil de Salida.
-   - Presenta el mapa completo de Competencias Específicas y Criterios de Evaluación oficiales (calcados literalmente del currículo aportado externamente) con su ponderación porcentual para la calificación.
+   - Presenta el mapa completo de Competencias Específicas y Criterios de Evaluación oficiales (calcados literalmente del currículo aportado externamente) respetando el régimen de valoración de la CCAA (en Canarias, todos los criterios de evaluación tienen el mismo valor sin reparto porcentual —Kit básico, preg. 2.40—, prohibiendo en todo el Estado ponderar instrumentos aislados, SAs o la autoevaluación/coevaluación; en otras CCAA, incluir ponderación de criterios únicamente si su normativa autonómica la contempla y nunca en Educación Infantil).
 4. **Organización Anual de Situaciones de Aprendizaje (SDAs):**
    - Diseña una tabla anual con entre 6 y 9 Situaciones de Aprendizaje distribuidas entre el 1.º, 2.º y 3.º trimestre.
    - Cada SDA debe tener título, sesiones, competencias/criterios implicados y un reto o producto final tangible.
 5. **Metodología Activa y DUA:** Concreta los modelos de enseñanza (ABP, cooperativo) y las medidas para asegurar los 3 principios del Diseño Universal para el Aprendizaje.
-6. **Evaluación Formativa y Continua:** Explica los instrumentos (rúbricas graduadas, dianas, listas de control) y los mecanismos de recuperación y refuerzo.
+6. **Evaluación Formativa y Continua:** Explica los instrumentos de evaluación (productos tangibles y desempeños presenciales), las herramientas de evaluación (rúbricas analíticas graduadas, escalas, dianas y listas de cotejo), el carácter exclusivamente formativo de la auto/coevaluación (solo califica el docente mediante heteroevaluación) y los mecanismos de recuperación y refuerzo.
 7. **Atención a la Diversidad:** Especifica medidas ordinarias e inclusivas para alumnado con NEAE.
 8. **Evaluación de la Práctica Docente:** Indicadores cuantitativos y cualitativos para evaluar el propio plan docente.
 

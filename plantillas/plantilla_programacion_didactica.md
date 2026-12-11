@@ -38,15 +38,15 @@
 
 ## 4. Concreción Curricular y Deconstrucción por Producto (Fase 1)
 
-> **Regla Estricta:** Cada Producto (Instrumento de Evaluación) ocupa **su propia fila independiente** (N criterios = 2N filas). Queda **prohibido** agrupar los 2 productos de un criterio en una misma fila o asignar descriptores y saberes en bloque al criterio.
+> **Regla Estricta:** Cada Producto (Instrumento de Evaluación) ocupa **su propia fila independiente** (N criterios = 2N filas). Queda **prohibido** agrupar los 2 productos de un criterio en una misma fila o asignar descriptores y saberes en bloque al criterio. En **Canarias**, todos los criterios de evaluación tienen el **mismo valor** (*Kit básico*, preg. 2.40), quedando prohibido ponderar porcentualmente criterios, instrumentos/productos, SAs o la autoevaluación/coevaluación (exclusivamente formativas; solo califica el docente mediante heteroevaluación). *(Nota territorial: en otras CCAA cuya normativa contemple ponderación de criterios —nunca en Educación Infantil— podrá añadirse una columna exclusiva de ponderación criterial).*
 
-| Instrumento (Producto Numerado) | N.º Criterio y CE | Parte del Criterio Evaluada (Cita Textual) | Descriptores Operativos del Producto (o CC en EI) | Saberes Básicos del Producto (Bloque y N.º) | Naturaleza (CE) e Implicación IA | Ponderación Criterial (%) |
-| :--- | :---: | :--- | :--- | :--- | :--- | :---: |
-| **1.1.1.** *[Producto A]* | **Crit. 1.1** (CE1) | *"[Primera parte literal del criterio 1.1]"* | *[Subconjunto A de descriptores]* | *[Bloque y n.º específicos de 1.1.1]* | Creación/análisis (IA apoyo ético contrastado; en EI lúdico/manipulativo) | **15%** *(Crit. 1.1)* |
-| **1.1.2.** *[Producto B]* | **Crit. 1.1** (CE1) | *"[Segunda parte literal del criterio 1.1]"* | *[Subconjunto B restante — 100% cubierto]* | *[Bloque y n.º específicos de 1.1.2]* | Desempeño presencial/oral (sin IA; defensa/observación en aula) | *(incluido en 1.1)* |
-| **2.1.1.** *[Producto C]* | **Crit. 2.1** (CE2) | *"[Primera parte literal del criterio 2.1]"* | *[Subconjunto A de descriptores]* | *[Bloque y n.º específicos de 2.1.1]* | Creación/análisis (IA apoyo ético contrastado; en EI lúdico/manipulativo) | **20%** *(Crit. 2.1)* |
-| **2.1.2.** *[Producto D]* | **Crit. 2.1** (CE2) | *"[Segunda parte literal del criterio 2.1]"* | *[Subconjunto B restante — 100% cubierto]* | *[Bloque y n.º específicos de 2.1.2]* | Desempeño presencial/oral (sin IA; defensa/observación en aula) | *(incluido en 2.1)* |
-| *[...] | *[...] | *[...] | *[...] | *[...] | *[...] | *[...] |
+| Instrumento (Producto Numerado) | N.º Criterio y CE | Parte del Criterio Evaluada (Cita Textual) | Descriptores Operativos del Producto (o CC en EI) | Saberes Básicos del Producto (Bloque y N.º) | Naturaleza (CE) e Implicación IA |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| **1.1.1.** *[Producto A]* | **Crit. 1.1** (CE1) | *"[Primera parte literal del criterio 1.1]"* | *[Subconjunto A de descriptores]* | *[Bloque y n.º específicos de 1.1.1]* | Creación/análisis (IA apoyo ético contrastado; en EI lúdico/manipulativo) |
+| **1.1.2.** *[Producto B]* | **Crit. 1.1** (CE1) | *"[Segunda parte literal del criterio 1.1]"* | *[Subconjunto B restante — 100% cubierto]* | *[Bloque y n.º específicos de 1.1.2]* | Desempeño presencial/oral (sin IA; defensa/observación en aula) |
+| **2.1.1.** *[Producto C]* | **Crit. 2.1** (CE2) | *"[Primera parte literal del criterio 2.1]"* | *[Subconjunto A de descriptores]* | *[Bloque y n.º específicos de 2.1.1]* | Creación/análisis (IA apoyo ético contrastado; en EI lúdico/manipulativo) |
+| **2.1.2.** *[Producto D]* | **Crit. 2.1** (CE2) | *"[Segunda parte literal del criterio 2.1]"* | *[Subconjunto B restante — 100% cubierto]* | *[Bloque y n.º específicos de 2.1.2]* | Desempeño presencial/oral (sin IA; defensa/observación en aula) |
+| *[...] | *[...] | *[...] | *[...] | *[...] | *[...] |
 
 ---
 
@@ -91,7 +91,7 @@
 
 ## 7. Evaluación Criterial y Calificación
 
-* **Evaluación Continua y Formativa:** La nota trimestral y final se basa en la media ponderada de los Criterios de Evaluación a través de las rúbricas analíticas propias de Canarias.
+* **Evaluación Continua y Formativa:** La valoración trimestral y final se fundamenta exclusivamente en el grado de logro de los Criterios de Evaluación (todos con el mismo valor en Canarias —*Kit básico*, preg. 2.40—; sin ponderar instrumentos/productos, SAs ni autoevaluación/coevaluación, que son exclusivamente formativas; calificación cualitativa sin números en Infantil y Primaria/ESO, y numérica 0-10 en Bachillerato) mediante las herramientas de evaluación oficiales (rúbricas analíticas propias de Canarias).
 * **Trazabilidad con Competencias Clave:** Proyección de las calificaciones sobre los Descriptores Operativos del Perfil de Salida.
 
 ---

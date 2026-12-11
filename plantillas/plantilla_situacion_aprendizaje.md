@@ -99,7 +99,7 @@
 
 ## 5. Rúbricas Oficiales con Graduadores y Ejemplos de Producto
 
-> **Reglas Técnicas:** Verbo principal idéntico en todos los niveles; nivel SU/BI idéntico al criterio; graduadores en **negrita**; inclusión de ejemplos tangibles de producto. **Escala oficial (Referencia Canarias — Orden 31/05/2023):** cualitativa sin números en Educación Infantil (`PA | AD | MA | EX`) y en Primaria/ESO (`IN | SU/BI | NT | SB`); numérica `0 - 10` sin decimales en Bachillerato (`0-4 | 5-6 | 7-8 | 9-10`). *En otras Comunidades Autónomas, adaptar los niveles a su normativa autonómica vigente.*
+> **Reglas Técnicas:** Verbo principal idéntico en todos los niveles; nivel SU/BI idéntico al criterio; graduadores en **negrita**; inclusión de ejemplos tangibles de producto. **Escala oficial (Referencia Canarias — Orden 31/05/2023):** cualitativa sin números en Educación Infantil (`PA | AD | MA | EX`) y en Primaria/ESO (`IN | SU/BI | NT | SB`); numérica `0 - 10` sin decimales en Bachillerato (`0-4 | 5-6 | 7-8 | 9-10`). *En otras Comunidades Autónomas, adaptar los niveles a su normativa autonómica vigente.* **Prohibición de porcentajes arbitrarios y distinción terminológica:** diferenciar **Instrumento de Evaluación** (producto/desempeño) de **Herramienta de Evaluación** (rúbrica, escala, lista de cotejo, diana); prohibido asignar porcentajes por producto/SA o peso calificable a la autoevaluación/coevaluación (solo califica el docente mediante heteroevaluación; en Canarias todos los criterios tienen igual valor).
 
 ### Rúbrica del Instrumento: [Código, ej. 1.1.1. Guía de Audición]
 * **Criterio de Evaluación Vinculado:** *[Criterio 1.1]*

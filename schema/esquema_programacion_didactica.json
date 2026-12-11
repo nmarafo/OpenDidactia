@@ -108,7 +108,7 @@
               "enunciado": { "type": "string" },
               "ponderacion_porcentual": {
                 "type": "number",
-                "description": "Ponderación numérica para Primaria, ESO y Bachillerato. Omitir en Educación Infantil (evaluación 100% cualitativa)."
+                "description": "Ponderación porcentual opcional del criterio únicamente en Comunidades Autónomas cuya normativa la contemple (Primaria, ESO o Bachillerato). Omitir en Educación Infantil y en Canarias (donde todos los criterios tienen el mismo valor —Kit básico, preg. 2.40—). Prohibido ponderar instrumentos aislados, SAs o la autoevaluación/coevaluación."
               },
               "valoracion_cualitativa_infantil": {
                 "type": "boolean",

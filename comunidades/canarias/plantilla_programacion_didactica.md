@@ -42,15 +42,15 @@
 
 ## 4. Matriz Curricular y Deconstrucción por Producto (Fase 1)
 
-> **Regla Estricta:** Cada Producto (Instrumento de Evaluación) ocupa **su propia fila independiente** (N criterios = 2N filas). Queda **prohibido** agrupar los 2 productos de un criterio en una misma fila o asignar descriptores y saberes en bloque al criterio.
+> **Regla Estricta:** Cada Producto (Instrumento de Evaluación) ocupa **su propia fila independiente** (N criterios = 2N filas). Queda **prohibido** agrupar los 2 productos de un criterio en una misma fila o asignar descriptores y saberes en bloque al criterio. En **Canarias**, todos los criterios de evaluación tienen el **mismo valor** (*Kit básico*, preg. 2.40), quedando prohibido ponderar porcentualmente criterios, instrumentos/productos, SAs o la autoevaluación/coevaluación (exclusivamente formativas; solo califica el docente mediante heteroevaluación).
 
-| Instrumento (Producto Numerado) | N.º Criterio y CE | Parte del Criterio Evaluada (Cita Textual) | Descriptores Operativos del Producto (o CC en EI) | Saberes Básicos del Producto (Bloque y N.º) | Naturaleza (CE) e Implicación IA | Ponderación (%) |
-| :--- | :---: | :--- | :--- | :--- | :--- | :---: |
-| **1.1.1.** *[Producto 1]* | **Crit. 1.1** (CE1) | *"[Primera parte literal del criterio 1.1]"* | *[Subconjunto A de descriptores]* | *[Bloque y n.º específicos de 1.1.1]* | Creación/análisis (IA apoyo ético contrastado; en EI lúdico/manipulativo) | **15%** *(Crit. 1.1)* |
-| **1.1.2.** *[Producto 2]* | **Crit. 1.1** (CE1) | *"[Segunda parte literal del criterio 1.1]"* | *[Subconjunto B restante — 100% cubierto]* | *[Bloque y n.º específicos de 1.1.2]* | Desempeño presencial/oral (sin IA; defensa/observación en aula) | *(incluido en 1.1)* |
-| **2.1.1.** *[Producto 3]* | **Crit. 2.1** (CE2) | *"[Primera parte literal del criterio 2.1]"* | *[Subconjunto A de descriptores]* | *[Bloque y n.º específicos de 2.1.1]* | Creación/análisis (IA apoyo ético contrastado; en EI lúdico/manipulativo) | **20%** *(Crit. 2.1)* |
-| **2.1.2.** *[Producto 4]* | **Crit. 2.1** (CE2) | *"[Segunda parte literal del criterio 2.1]"* | *[Subconjunto B restante — 100% cubierto]* | *[Bloque y n.º específicos de 2.1.2]* | Desempeño presencial/oral (sin IA; defensa/observación en aula) | *(incluido en 2.1)* |
-| *[...] | *[...] | *[...] | *[...] | *[...] | *[...] | *[...] |
+| Instrumento (Producto Numerado) | N.º Criterio y CE | Parte del Criterio Evaluada (Cita Textual) | Descriptores Operativos del Producto (o CC en EI) | Saberes Básicos del Producto (Bloque y N.º) | Naturaleza (CE) e Implicación IA |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| **1.1.1.** *[Producto 1]* | **Crit. 1.1** (CE1) | *"[Primera parte literal del criterio 1.1]"* | *[Subconjunto A de descriptores]* | *[Bloque y n.º específicos de 1.1.1]* | Creación/análisis (IA apoyo ético contrastado; en EI lúdico/manipulativo) |
+| **1.1.2.** *[Producto 2]* | **Crit. 1.1** (CE1) | *"[Segunda parte literal del criterio 1.1]"* | *[Subconjunto B restante — 100% cubierto]* | *[Bloque y n.º específicos de 1.1.2]* | Desempeño presencial/oral (sin IA; defensa/observación en aula) |
+| **2.1.1.** *[Producto 3]* | **Crit. 2.1** (CE2) | *"[Primera parte literal del criterio 2.1]"* | *[Subconjunto A de descriptores]* | *[Bloque y n.º específicos de 2.1.1]* | Creación/análisis (IA apoyo ético contrastado; en EI lúdico/manipulativo) |
+| **2.1.2.** *[Producto 4]* | **Crit. 2.1** (CE2) | *"[Segunda parte literal del criterio 2.1]"* | *[Subconjunto B restante — 100% cubierto]* | *[Bloque y n.º específicos de 2.1.2]* | Desempeño presencial/oral (sin IA; defensa/observación en aula) |
+| *[...] | *[...] | *[...] | *[...] | *[...] | *[...] |
 
 ---
 

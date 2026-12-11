@@ -79,7 +79,7 @@
 ## 5. Rúbricas Analíticas con Graduadores de Desempeño (Una Rúbrica Independiente por cada Producto)
 *(REGLA ESTRICTA: Se elaborará una rúbrica individualizada por cada Producto [X.X.1], [X.X.2], prohibiendo agrupar varios productos en una única rúbrica por Criterio)*
 
-*(ESCALA OFICIAL CANARIAS — Orden 31/05/2023: Cualitativa sin números en Infantil [PA, AD, MA, EX] y en Primaria/ESO [IN, SU/BI, NT, SB]; numérica 0-10 sin decimales únicamente en Bachillerato [0-4 IN, 5-6 SU/BI, 7-8 NT, 9-10 SB])*
+*(ESCALA OFICIAL CANARIAS — Orden 31/05/2023: Cualitativa sin números en Infantil [PA, AD, MA, EX] y en Primaria/ESO [IN, SU/BI, NT, SB]; numérica 0-10 sin decimales únicamente en Bachillerato [0-4 IN, 5-6 SU/BI, 7-8 NT, 9-10 SB]. Distinguir **Instrumento** [producto/desempeño] de **Herramienta** [rúbrica/escala]; en Canarias todos los criterios tienen igual valor y queda prohibido ponderar porcentualmente productos/SAs o asignar peso calificable a la autoevaluación/coevaluación, pues solo califica el docente mediante heteroevaluación).*
 
 | Insuficiente (IN) | Suficiente / Bien (SU/BI) | Notable (NT) | Sobresaliente (SB) |
 | :--- | :--- | :--- | :--- |

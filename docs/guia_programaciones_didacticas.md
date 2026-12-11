@@ -29,7 +29,7 @@ Toda Programación Didáctica en el marco OpenDidactia se estructura en 8 seccio
 ### 3. Concreción Curricular
 * Vinculación de la materia con el Perfil de Salida (descriptores operativos de etapa).
 * Mapa de Competencias Específicas de la materia.
-* Criterios de evaluación oficiales con su correspondiente ponderación.
+* Criterios de evaluación oficiales y su régimen de valoración según la normativa autonómica (en Canarias todos los criterios tienen el mismo valor —*Kit básico*, preg. 2.40—; en otras CCAA, ponderación criterial únicamente si la norma autonómica la regula y nunca en Educación Infantil).
 * Bloques de Saberes Básicos secuenciados.
 
 ### 4. Organización y Temporalización de Situaciones de Aprendizaje
@@ -46,8 +46,8 @@ Toda Programación Didáctica en el marco OpenDidactia se estructura en 8 seccio
 
 ### 6. Procedimientos, Instrumentos y Criterios de Evaluación
 * Carácter continuo, formativo e integrador de la evaluación.
-* Variedad de instrumentos: rúbricas analíticas, listas de cotejo, escalas de valoración, diarios de aprendizaje, porfolios.
-* Ponderación de los criterios de evaluación para la calificación final.
+* Variedad de instrumentos de evaluación (productos tangibles y desempeños presenciales) y herramientas de evaluación (rúbricas analíticas, listas de cotejo, escalas de valoración, dianas de autoevaluación).
+* Valoración exclusiva desde los criterios de evaluación según el marco autonómico (en Canarias todos los criterios tienen igual valor; en el resto del Estado, prohibición de ponderar instrumentos aislados, SAs o la autoevaluación/coevaluación, pues solo el docente califica mediante heteroevaluación).
 * Planes de recuperación, refuerzo y profundización para evaluaciones sucesivas.
 
 ### 7. Medidas de Atención a la Diversidad e Inclusión (NEAE)
