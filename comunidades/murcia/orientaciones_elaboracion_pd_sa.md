@@ -35,7 +35,7 @@ En el diseño de cualquier PD o SDA en Región de Murcia, debe referenciarse pre
 * **Directriz para la Secuenciación Anual:** Las 9 SDAs anuales deben vincularse estratégicamente con los hitos del calendario escolar propio y con los programas de innovación educativa desarrollados en los centros de Región de Murcia.
 
 ### 2.4. Evaluación Criterial y Rúbricas Analíticas
-* **Marco de Calificación:** Evaluación formativa criterial cuantitativa (1-10) y cualitativa con rúbricas de 4 niveles.
+* **Marco de Calificación:** Evaluación formativa criterial cualitativa en Infantil y conforme a la escala autonómica vigente de la Región de Murcia en Primaria, ESO y Bachillerato (rúbricas de 4 niveles).
 * **Directriz Metodológica:**
   1. Mantener invariable el verbo de acción del criterio en todos los niveles de logro.
   2. Redactar el nivel aprobatorio de referencia tomando como base el estándar oficial fijado en el decreto de Región de Murcia.

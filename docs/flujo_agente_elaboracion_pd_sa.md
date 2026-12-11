@@ -121,7 +121,8 @@ Basado en el *Informe Técnico: Uso de Graduadores en la Evaluación Competencia
 7. **Erradicar el "No":** En el nivel Insuficiente, no utilizar la fórmula negativa *"No lo hace"*, sino describir la naturaleza de la limitación (*"Lo realiza con errores graves..."*).
 8. **Ejemplo Tangible y Evidencia Individual:** En cada nivel de logro, incluir un ejemplo descriptivo concreto de cómo luce ese producto o desempeño específico elaborado por el estudiante.
 9. **Frontera *Vehículo vs. Objeto Evaluable* y Calificación Individual en Dinámicas Grupales (Kit Básico Canarias):** Si el instrumento es una dinámica grupal o presencial, evaluar **exclusivamente** lo prescrito en el criterio y sus descriptores (sin calificar actitudes ni trabajo colaborativo ajenos al criterio) y redactar los 4 niveles en clave de **desempeño individual observable** (prohibida la nota grupal indistinta; auto/coevaluación son exclusivamente formativas).
-10. **Línea de Auditoría de Rúbricas por Producto:** Antes del menú de control inter-fase, imprimir obligatoriamente:  
+10. **Escala Oficial por Etapa y Adaptación Autonómica:** Por defecto en **Canarias (Orden 31 de mayo de 2023)**, la calificación es **100 % cualitativa sin números** en Educación Infantil (`PA | AD | MA | EX`) y en Educación Primaria y ESO (`Insuficiente [IN] | Suficiente/Bien [SU/BI] | Notable [NT] | Sobresaliente [SB]`), y **numérica `0 a 10` sin decimales** únicamente en Bachillerato (`0-4 | 5-6 | 7-8 | 9-10`). Si se utiliza OpenDidactia en **otra Comunidad Autónoma**, adaptar obligatoriamente las etiquetas y, en su caso, el acompañamiento numérico a la orden de evaluación vigente en dicha comunidad.
+11. **Línea de Auditoría de Rúbricas por Producto:** Antes del menú de control inter-fase, imprimir obligatoriamente:  
    `✅ Control de Cobertura de Rúbricas por Producto: 100% cubierto (2N de 2N productos de los N criterios oficiales con rúbrica analítica individual | 0 omitidos)`.
 
 > **Pausa de Control Inter-Fase:** Al finalizar el Paso 2, pregunta al docente si desea pasar a la siguiente fase o realizar ajustes.
@@ -247,15 +248,17 @@ El agente genera el código completo de una **aplicación web interactiva, moder
    * **Historial de progresión visual interactivo:** Matriz o gráfico visual con la evolución cualitativa de cada niño/a a lo largo de las 9 SAs y los 3 trimestres, priorizando logros tras planes de refuerzo para fundamentar el juicio docente global.
    * **Informe Final de Etapa:** Módulo para asignar el grado de adquisición de las Competencias Clave al término del ciclo.
 
-2. **Educación Primaria, ESO y Bachillerato (Calificación Criterial y Competencial):**
-   * **Calificación criterial numérica (1 a 10):** Registro por Criterio de Evaluación según el Instrumento (Producto) asociado en la deconstrucción curricular.
-   * **Equivalencia competencial oficial:** PA (1 - 4), AD (5 - 6), MA (7 - 8) y EX (9 - 10) reflejada en las Competencias Clave mediante los Descriptores Operativos trabajados.
-   * **Organización por Evaluaciones:** Distribución en las 9 Situaciones de Aprendizaje (1.ª Eval: SA 1-3; 2.ª Eval: SA 4-6; 3.ª Eval: SA 7-9).
-   * **Gestión dinámica de alumnado:** Botones para agregar, editar alias, eliminar alumnos y campo de observaciones cualitativas individuales.
-   * **Tipología del estudiante:** Selector con 3 estados: 1. "Sin Apoyo y Refuerzo", 2. "Siguiendo Plan de Apoyo y Refuerzo", 3. "Siguiendo Plan de Recuperación".
-   * **Planes de Refuerzo y Recuperación integrados:** Funcionalidad para asociar planes con nuevos instrumentos; en las medias del 2.º y 3.er trimestre, la calificación del plan actualiza automáticamente la nota del criterio trabajado.
+2. **Educación Primaria y ESO (en Canarias, Calificación Criterial Cualitativa; adaptable a otra CCAA):**
+   * **Calificación conforme a la orden autonómica:** En **Canarias** se registra en términos cualitativos sin notas numéricas oficiales (`Insuficiente [IN]`, `Suficiente [SU]`, `Bien [BI]`, `Notable [NT]`, `Sobresaliente [SB]`) por Criterio de Evaluación según el Instrumento (Producto) asociado; en **otras CCAA**, se adapta a su normativa vigente (términos cualitativos propios como `NA/AS/AN/AE` o acompañamiento numérico `1-10` si así se regula).
+   * **Equivalencia competencial oficial:** En Canarias, proyección cualitativa sobre las Competencias Clave mediante los Descriptores Operativos trabajados: `IN -> PA (Poco adecuado)`, `SU/BI -> AD (Adecuado)`, `NT -> MA (Muy adecuado)`, `SB -> EX (Excelente)`.
+   * **Organización y gestión:** Distribución en las 9 Situaciones de Aprendizaje (1.ª Eval: SA 1-3; 2.ª Eval: SA 4-6; 3.ª Eval: SA 7-9); botones para agregar, editar alias y eliminar alumnos; observaciones cualitativas; tipología (*Sin Apoyo y Refuerzo*, *Siguiendo Plan de Apoyo y Refuerzo*, *Siguiendo Plan de Recuperación*) y actualización automática del logro del criterio tras Planes de Refuerzo/Recuperación en el 2.º y 3.er trimestre.
 
-3. **Formación Profesional (FP):**
+3. **Bachillerato (Calificación Criterial Numérica `0 a 10` sin decimales):**
+   * **Calificación criterial numérica entera (`0 a 10`, negativas `< 5`):** Registro por Criterio de Evaluación según el Instrumento (Producto) asociado.
+   * **Equivalencia competencial oficial:** `PA (0 - 4 / IN)`, `AD (5 - 6 / SU-BI)`, `MA (7 - 8 / NT)` y `EX (9 - 10 / SB)` reflejada en las Competencias Clave mediante los Descriptores Operativos trabajados.
+   * **Organización por Evaluaciones y Planes:** Misma estructura de 9 SAs (1.ª Eval: SA 1-3; 2.ª Eval: SA 4-6; 3.ª Eval: SA 7-9), gestión dinámica de alumnado, tipología de estudiante y recálculo automático al superar planes de refuerzo o recuperación.
+
+4. **Formación Profesional (FP):**
    * **Calificación numérica entera (1 a 10):** Registro por Criterio de Evaluación (CE) y producto de taller/laboratorio.
    * **Consecución de Resultados de Aprendizaje (RA):** Cálculo automático en tiempo real (media de los CEs de cada RA), determinando visualmente si el RA está superado (>= 5) o no superado (< 5).
    * **Organización por 9 Unidades de Trabajo (UTs):** Distribuidas en 3 evaluaciones trimestrales.

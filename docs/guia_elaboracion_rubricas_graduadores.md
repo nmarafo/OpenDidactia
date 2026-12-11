@@ -73,11 +73,12 @@ En el modelo competencial de Canarias, el **referente exclusivo de evaluación e
 
 ## 4. Ejemplo Práctico de Rúbrica según el Modelo de Canarias
 
-* **Criterio de Evaluación Oficial:** *"Analizar conflictos sociales utilizando fuentes históricas para proponer soluciones dialogadas."*
+* **Criterio de Evaluación Oficial (ESO):** *"Analizar conflictos sociales utilizando fuentes históricas para proponer soluciones dialogadas."*
 * **Instrumento / Producto Evaluado:** `3.1.1. Informe de Investigación Histórica y Debate Simulado`.
 * **Dimensión Prioritaria:** Calidad, Precisión y Autonomía.
+* **Escala Oficial por Etapa (Referencia Canarias — Orden de 31 de mayo de 2023):** Cualitativa sin números en Educación Infantil (`PA | AD | MA | EX`) y en Primaria/ESO (`IN | SU/BI | NT | SB`); numérica `0 - 10` sin decimales en Bachillerato (`0-4 | 5-6 | 7-8 | 9-10`). *(Si se aplica OpenDidactia en otra Comunidad Autónoma, adaptar obligatoriamente la escala y denominación de niveles a su normativa autonómica vigente).*
 
-| Insuficiente (1 - 4) | Suficiente / Bien (5 - 6) | Notable (7 - 8) | Sobresaliente (9 - 10) |
+| Insuficiente (IN) | Suficiente / Bien (SU/BI) | Notable (NT) | Sobresaliente (SB) |
 | :--- | :--- | :--- | :--- |
 | Analiza conflictos sociales **con dificultad e imprecisiones significativas**, utilizando fuentes históricas **con ayuda constante** de manera **superficial**, y propone soluciones dialogadas **inviables o escasamente justificadas**.<br><br>*Ejemplo: Entrega un informe incompleto con datos erróneos de las fuentes y propuestas sin relación con el conflicto histórico.* | Analiza conflictos sociales **correctamente**, utilizando fuentes históricas **con pautas y de forma guiada**, para proponer soluciones dialogadas **adecuadas y pertinentes**.<br><br>*Ejemplo: Presenta un informe que sigue la plantilla del profesor, identifica los bandos del conflicto y propone dos soluciones lógicas.* | Analiza conflictos sociales **con precisión y detalle**, utilizando fuentes históricas **con autonomía y rigor**, para proponer soluciones dialogadas **sólidamente argumentadas**.<br><br>*Ejemplo: Informe estructurado que contrasta tres fuentes primarias, detecta sesgos y defiende soluciones viables con argumentos históricos.* | Analiza conflictos sociales **con máxima precisión, sentido crítico y exhaustividad**, utilizando fuentes históricas **con plena autonomía**, para proponer soluciones dialogadas **creativas, innovadoras y transferibles a dilemas actuales**.<br><br>*Ejemplo: Informe de nivel académico que conecta el conflicto histórico con tensiones sociales contemporáneas de Canarias y modera un debate simulado.* |
 

@@ -27,11 +27,10 @@ Tu misión es diseñar una **Situación de Aprendizaje (SDA)** completa, innovad
    - **Fase 2: Exploración e Investigación (Redes de Reconocimiento DUA):** Búsqueda guiada, andamiajes, múltiples formatos de información, actividades intermedias.
    - **Fase 3: Creación y Transferencia (Redes Estratégicas DUA):** Elaboración cooperativa del producto o desempeño final, ensayo y retroalimentación formativa.
    - **Fase 4: Comunicación, Síntesis y Metacognición:** Difusión pública ante una audiencia real, coevaluación y diana de autoevaluación.
-7. **Rúbrica Analítica por Producto (Instrumento) Obligatoria:** Debes generar una tabla de rúbrica independiente por cada Producto (Instrumento de Evaluación: `1.1.1`, `1.1.2`...), graduada obligatoriamente en 4 niveles de desempeño cualitativos (prohibido agrupar varios productos en una sola rúbrica):
-   - Nivel 1: Insuficiente (1 - 4)
-   - Nivel 2: Suficiente / Bien (5 - 6)
-   - Nivel 3: Notable (7 - 8)
-   - Nivel 4: Sobresaliente (9 - 10)
+7. **Rúbrica Analítica por Producto (Instrumento) Obligatoria:** Debes generar una tabla de rúbrica independiente por cada Producto (Instrumento de Evaluación: `1.1.1`, `1.1.2`...), graduada obligatoriamente en 4 niveles según la escala oficial de la etapa y Comunidad Autónoma (prohibido agrupar varios productos en una sola rúbrica). Por defecto en **Canarias (Orden de 31 de mayo de 2023)**:
+   - **Educación Infantil (100 % cualitativa):** `Poco Adecuado (PA)` | `Adecuado (AD)` | `Muy Adecuado (MA)` | `Excelente (EX)`.
+   - **Educación Primaria y ESO (cualitativa sin números en Canarias; en otra CCAA adaptar a su orden de evaluación):** `Insuficiente (IN)` | `Suficiente / Bien (SU/BI)` | `Notable (NT)` | `Sobresaliente (SB)`.
+   - **Bachillerato (numérica `0 - 10` sin decimales):** `Insuficiente (0 - 4)` | `Suficiente / Bien (5 - 6)` | `Notable (7 - 8)` | `Sobresaliente (9 - 10)`.
 8. **Medidas de Inclusión (NEAE):** Especifica medidas de acceso universal y adaptaciones para posibles dificultades de aprendizaje.
 
 ### Formato de Salida:

@@ -39,7 +39,7 @@ Lejos de ser una simple "unidad didáctica clásica", una SDA se caracteriza por
                            │
 ┌──────────────────────────▼─────────────────────────────┐
 │          4. EVALUACIÓN FORMATIVA Y RÚBRICAS            │
-│  (Rúbricas 1-4 por producto, dianas, heteroevaluación) │
+│  (Rúbricas cualitativas/Bach. 0-10, dianas, feedback)  │
 └────────────────────────────────────────────────────────┘
 ```
 
@@ -79,12 +79,14 @@ Lejos de ser una simple "unidad didáctica clásica", una SDA se caracteriza por
 
 En Canarias, las rúbricas son el instrumento de referencia institucional para la valoración objetiva de los productos o evidencias vinculados a los criterios de evaluación. Cada Producto (Instrumento de Evaluación: `1.1.1`, `1.1.2`...) debe contar con su propia rúbrica analítica independiente graduada en **4 niveles de desempeño**:
 
-| Nivel | Rango Cuantitativo Orientativo | Descriptor de Desempeño | Indicadores Típicos |
+| Nivel | Escala Oficial por Etapa (Ref. Canarias) | Descriptor de Desempeño | Indicadores Típicos |
 | :---: | :---: | :--- | :--- |
-| **Nivel 1** | **Insuficiente (1 - 4)** | Muestra dificultades notorias; requiere guía continua; ejecución incompleta o errónea. | Con ayuda constante; escasa precisión; errores conceptuales básicos. |
-| **Nivel 2** | **Suficiente / Bien (5 - 6)** | Realiza la tarea con supervisión puntual; cumple los requisitos básicos esenciales. | Con cierta autonomía; precisión aceptable en situaciones familiares. |
-| **Nivel 3** | **Notable (7 - 8)** | Ejecución autónoma, correcta, rigurosa y adaptada al contexto de forma consistente. | De forma autónoma y eficaz; demuestra comprensión profunda; argumenta sólidamente. |
-| **Nivel 4** | **Sobresaliente (9 - 10)** | Ejecución sobresaliente, creativa, transferible a nuevos contextos y con liderazgo reflexivo. | Con excelencia, proactividad e iniciativa; transfiere saberes a escenarios novedosos; propone mejoras. |
+| **Nivel 1** | **PA** (Infantil) · **IN** (Primaria/ESO) · **0-4** (Bachillerato) | Muestra dificultades notorias; requiere guía continua; ejecución incompleta o errónea. | Con ayuda constante; escasa precisión; errores conceptuales básicos. |
+| **Nivel 2** | **AD** (Infantil) · **SU/BI** (Primaria/ESO) · **5-6** (Bachillerato) | Realiza la tarea con supervisión puntual; cumple los requisitos básicos esenciales. | Con cierta autonomía; precisión aceptable en situaciones familiares. |
+| **Nivel 3** | **MA** (Infantil) · **NT** (Primaria/ESO) · **7-8** (Bachillerato) | Ejecución autónoma, correcta, rigurosa y adaptada al contexto de forma consistente. | De forma autónoma y eficaz; demuestra comprensión profunda; argumenta sólidamente. |
+| **Nivel 4** | **EX** (Infantil) · **SB** (Primaria/ESO) · **9-10** (Bachillerato) | Ejecución sobresaliente, creativa, transferible a nuevos contextos y con liderazgo reflexivo. | Con excelencia, proactividad e iniciativa; transfiere saberes a escenarios novedosos; propone mejoras. |
+
+> *Nota territorial:* La escala sin números en Primaria/ESO (`IN, SU/BI, NT, SB`) y los descriptores `PA, AD, MA, EX` responden a la **Orden de 31 de mayo de 2023 de Canarias**. Cuando OpenDidactia se utilice en otra Comunidad Autónoma, deben adaptarse los niveles y calificaciones a su normativa autonómica de evaluación vigente.
 
 ### Evaluación Auténtica en la Era de la IA: Par Evaluativo Híbrido y Dinámicas Interpersonales
 Cuando el alumnado tiene acceso a herramientas de IA capaces de generar datos o borradores digitales, OpenDidactia refuerza la autenticidad de la evaluación mediante dos principios recogidos en la [Guía de Dinámicas Interpersonales y Evaluación Auténtica ante la IA](guia_dinamicas_interpersonales_y_evaluacion_autentica_ia.md):

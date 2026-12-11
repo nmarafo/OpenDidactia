@@ -4,7 +4,7 @@ Este prompt permite a un modelo de IA avanzado (ej. Gemini Pro en Canvas o Claud
 
 ---
 
-## Variante para Primaria, ESO y Bachillerato
+## Variante para Educación Primaria, ESO y Bachillerato
 
 ```markdown
 Actúa como un Desarrollador Full-Stack Senior y experto en evaluación educativa LOMLOE de Canarias.
@@ -16,13 +16,14 @@ REGLA DE PRIVACIDAD:
 No inventar ni solicitar ningún dato personal. Utilizar nombres de prueba como "Alumno 01", "Alumna 02".
 
 REQUISITOS FUNCIONALES OBLIGATORIOS:
-1. Calificación Criterial por Instrumentos:
-   - Permite calificar cada Criterio de Evaluación en función del Instrumento de Evaluación (Producto) asociado de la deconstrucción curricular.
-   - Determina el grado de adquisición de las Competencias Clave a través de los Descriptores Operativos trabajados, mostrando la equivalencia oficial:
-     * "Poco adecuado (PA)" [1 - 4]
-     * "Adecuado (AD)" [5 - 6]
-     * "Muy adecuado (MA)" [7 - 8]
-     * "Excelente (EX)" [9 - 10]
+1. Calificación Criterial por Instrumentos (adaptada a la CCAA y etapa; referencia Canarias):
+   - Permite registrar cada Criterio de Evaluación en función del Instrumento de Evaluación (Producto) asociado de la deconstrucción curricular, adaptando siempre la escala y equivalencias a la orden de evaluación vigente en la Comunidad Autónoma correspondiente (por defecto **Canarias**):
+   - **En Educación Primaria y ESO (en Canarias, Calificación Criterial Cualitativa):** El registro y la calificación oficial de los criterios y de la materia se expresan estrictamente en términos cualitativos (`Insuficiente [IN]`, `Suficiente [SU]`, `Bien [BI]`, `Notable [NT]`, `Sobresaliente [SB]`, sin emitir notas numéricas en documentos oficiales), proyectando cualitativamente su equivalencia sobre las Competencias Clave mediante los Descriptores Operativos: `IN -> Poco adecuado (PA)`, `SU/BI -> Adecuado (AD)`, `NT -> Muy adecuado (MA)`, `SB -> Excelente (EX)`. *(En otras CCAA, adaptar a su escala oficial: términos propios como `NA/AS/AN/AE` o acompañamiento numérico `1-10` si su normativa autonómica lo establece).*
+   - **En Bachillerato (Calificación Criterial Numérica 0–10 sin decimales):** Permite calificar cada criterio con valores enteros de `0` a `10` (negativas `< 5`), mostrando automáticamente las equivalencias oficiales sobre las Competencias Clave (en Canarias `PA/AD/MA/EX`; o las propias de la CCAA):
+     * `0 - 4` (IN) -> `"Poco adecuado (PA)"`
+     * `5 - 6` (SU/BI) -> `"Adecuado (AD)"`
+     * `7 - 8` (NT) -> `"Muy adecuado (MA)"`
+     * `9 - 10` (SB) -> `"Excelente (EX)"`
 2. Organización por Evaluaciones y SAs:
    - Distribuye las secciones de calificación entre las 9 Situaciones de Aprendizaje del curso agrupadas por trimestres:
      * 1.ª Evaluación: SA 1, SA 2, SA 3.
@@ -34,7 +35,7 @@ REQUISITOS FUNCIONALES OBLIGATORIOS:
    - Tipología del alumno: 1. "Sin Apoyo y Refuerzo", 2. "Siguiendo Plan de Apoyo y Refuerzo", 3. "Siguiendo Plan de Recuperación".
 4. Planes de Refuerzo y Recuperación Integrados:
    - Funcionalidad para asociar manualmente Planes de Refuerzo y Recuperación con nuevos instrumentos de calificación.
-   - En la media del 2.º y 3.er Trimestre, si un alumno ha seguido un Plan de Apoyo y Refuerzo donde se ha vuelto a trabajar un criterio previo, el cálculo actualiza la calificación con la nota del Plan.
+   - En el seguimiento del 2.º y 3.er Trimestre, si un alumno ha seguido un Plan de Apoyo y Refuerzo donde se ha vuelto a trabajar un criterio previo, la aplicación actualiza la valoración del criterio con el logro obtenido en el Plan.
 5. Exportación de Datos:
    - Botón para exportar todos los registros y calificaciones a formato `.csv` (con encabezado UTF-8 BOM `\uFEFF` y delimitador `;` para apertura directa en Excel sin errores de tildes).
 

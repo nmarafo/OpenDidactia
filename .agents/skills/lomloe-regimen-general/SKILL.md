@@ -22,7 +22,7 @@ Esta habilidad se activa cuando el usuario solicita diseñar, evaluar o supervis
 * ⛔ **PROHIBIDO** mezclar terminología de Formación Profesional (Resultados de Aprendizaje, Criterios de Evaluación por letras `a), b), c)`, CPPS o módulos profesionales) ni de Enseñanzas de Régimen Especial (ERE).
 * ⛔ **PROHIBIDO** inventar códigos o enunciados de Competencias Específicas, Criterios de Evaluación, Saberes Básicos o Descriptores Operativos. Deben calcarse literalmente de la fuente normativa externa ([open-lex-edu](https://github.com/nmarafo/open-lex-edu) o boletines oficiales).
 * ⛔ **PROHIBIDO** calificar por agregación porcentual de instrumentos aislados (ej. *"Exámenes 60%, Cuaderno 20%, Actitud 20%"*). La calificación en Primaria, ESO y Bachillerato emana exclusivamente de los **Criterios de Evaluación**.
-* ⛔ **PROHIBIDO** utilizar calificaciones numéricas, exámenes clasificatorios o medias aritméticas en **Educación Infantil**, cuya evaluación es **100 % cualitativa, global, continua y formativa**.
+* ⛔ **PROHIBIDO** utilizar calificaciones numéricas, exámenes clasificatorios o medias aritméticas en **Educación Infantil** (en Canarias: `PA, AD, MA, EX`), cuya evaluación es **100 % cualitativa, global, continua y formativa** en todo el Estado. En **Canarias (Orden de 31 de mayo de 2023)**, tampoco se asignan rangos ni calificaciones numéricas oficiales en **Educación Primaria y ESO** (escala cualitativa `IN, SU, BI, NT, SB`; Competencias Clave `PA, AD, MA, EX`), reservando la calificación numérica entera (`0 a 10`, negativas `< 5`) a **Bachillerato**; cuando OpenDidactia se utilice en **otra Comunidad Autónoma**, se aplicará siempre la escala oficial regulada por la normativa autonómica correspondiente.
 * ⛔ **PROHIBIDO** evaluar o calificar habilidades interpersonales, actitudes o expresión oral/escrita que no figuren en el criterio de evaluación ni en sus descriptores asociados, así como asignar calificaciones colectivas indistintas a todo un grupo (la calificación en dinámicas cooperativas es siempre individual; la autoevaluación y la coevaluación son exclusivamente formativas).
 
 ---
@@ -46,10 +46,10 @@ En la Comunidad Autónoma de Canarias, el **Plan Evalúa** del Servicio de Inspe
 2. **Fase 2 — Rúbricas Analíticas Oficiales por Producto con Graduadores (100 % Productos y Criterios):**
    * **Una rúbrica analítica independiente por cada Producto (`1.1.1`, `1.1.2`...)** generado en la Fase 1 (prohibido agrupar los 2 productos en una sola rúbrica por criterio).
    * **Verbo invariable** en los 4 niveles de desempeño.
-   * Nivel **Suficiente/Bien (5-6 / AD en Infantil)** idéntico a la parte del criterio oficial evaluada en ese producto.
+   * Nivel **Suficiente/Bien (`SU/BI`)** (referencia Canarias: `AD` en Infantil; `SU/BI` sin nota numérica en Primaria y ESO; `5 - 6` en Bachillerato; adaptado a la escala autonómica en otras CCAA) idéntico a la parte del criterio oficial evaluada en ese producto.
    * **Graduadores cualitativos en negrita** y ejemplo tangible de ese producto o desempeño individual en cada nivel.
    * **Frontera *Vehículo vs. Objeto Evaluable*** y calificación siempre individual en dinámicas grupales (evaluando solo lo prescrito en el criterio y manteniendo auto/coevaluación como formativas).
-   * Nivel **Insuficiente (1-4 / PA en Infantil)** redactado en positivo describiendo el grado de apoyo requerido o el error concreto (prohibido usar *"No realiza"*).
+   * Nivel **Insuficiente (`IN`)** (referencia Canarias: `PA` en Infantil; `IN` sin nota numérica en Primaria y ESO; `0 - 4` en Bachillerato; adaptado a la CCAA correspondiente) redactado en positivo describiendo el grado de apoyo requerido o el error concreto (prohibido usar *"No realiza"*).
 3. **Fase 3 — Secuenciación Anual en 9 Situaciones de Aprendizaje:**
    * 3 SAs por evaluación trimestral (1.ª Eval: SA 1-3; 2.ª Eval: SA 4-6; 3.ª Eval: SA 7-9), con sesiones de **55 minutos**, articuladas con efemérides del calendario escolar autonómico, metodologías activas (ABP, ApS, Design Thinking...) y planes/programas de centro.
 4. **Fase 4 — Desarrollo de la SA para el Docente:**
@@ -61,4 +61,4 @@ En la Comunidad Autónoma de Canarias, el **Plan Evalúa** del Servicio de Inspe
 6. **Fase 6 — Medidas de Apoyo, Refuerzo y Recuperación (Opcional):**
    * Refuerzo inclusivo ordinario en las siguientes 3 SAs y Plan de Recuperación de materias pendientes con ajustes DUA y datos estrictamente anonimizados.
 7. **Fase 7 — Herramienta Interactiva Canvas en HTML Autocontenido:**
-   * Aplicación en un único archivo HTML con alumnado anonimizado (`Alumno 01`), evaluación cualitativa (Infantil) o criterial ponderada (Primaria/ESO/Bachillerato), recálculo por recuperación y exportación a `.csv` con encabezado **UTF-8 BOM (`\uFEFF`)** y separador `;`.
+   * Aplicación en un único archivo HTML con alumnado anonimizado (`Alumno 01`), adaptada a la orden de evaluación de la CCAA (referencia Canarias: cualitativa 100 % en Infantil [`PA-EX`] y Primaria/ESO [`IN-SB` proyectado a `PA-EX`]; numérica `0-10` entera en Bachillerato), recálculo por recuperación y exportación a `.csv` con encabezado **UTF-8 BOM (`\uFEFF`)** y separador `;`.

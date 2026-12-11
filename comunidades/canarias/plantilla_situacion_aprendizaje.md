@@ -79,7 +79,9 @@
 ## 5. Rúbricas Analíticas con Graduadores de Desempeño (Una Rúbrica Independiente por cada Producto)
 *(REGLA ESTRICTA: Se elaborará una rúbrica individualizada por cada Producto [X.X.1], [X.X.2], prohibiendo agrupar varios productos en una única rúbrica por Criterio)*
 
-| Nivel Insuficiente (1-4) | Nivel Suficiente / Bien (5-6) | Nivel Notable (7-8) | Nivel Sobresaliente (9-10) |
+*(ESCALA OFICIAL CANARIAS — Orden 31/05/2023: Cualitativa sin números en Infantil [PA, AD, MA, EX] y en Primaria/ESO [IN, SU/BI, NT, SB]; numérica 0-10 sin decimales únicamente en Bachillerato [0-4 IN, 5-6 SU/BI, 7-8 NT, 9-10 SB])*
+
+| Insuficiente (IN) | Suficiente / Bien (SU/BI) | Notable (NT) | Sobresaliente (SB) |
 | :--- | :--- | :--- | :--- |
 | *[Descripción con error o limitación específica]* | *[Estándar literal del criterio de Canarias]* | *[Nivel con graduadores de **calidad/autonomía** en negrita]* | *[Máxima excelencia, **transferencia** e iniciativa]* |
 | *Ejemplo de producto:* [...] | *Ejemplo de producto:* [...] | *Ejemplo de producto:* [...] | *Ejemplo de producto:* [...] |

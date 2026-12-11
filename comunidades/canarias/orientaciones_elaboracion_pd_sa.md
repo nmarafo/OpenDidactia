@@ -35,7 +35,7 @@ En el diseño de cualquier PD o SDA en Canarias, debe referenciarse preceptivame
 * **Directriz para la Secuenciación Anual:** Las 9 SDAs anuales deben vincularse estratégicamente con los hitos del calendario escolar propio y con los programas de innovación educativa desarrollados en los centros de Canarias.
 
 ### 2.4. Evaluación Criterial y Rúbricas Analíticas
-* **Marco de Calificación:** Rúbricas oficiales de la Consejería con graduadores en negrita y 4 niveles (Insuficiente 1-4, Suficiente/Bien 5-6, Notable 7-8, Sobresaliente 9-10 / PA, AD, MA, EX en Infantil).
+* **Marco de Calificación:** Rúbricas oficiales de la Consejería con graduadores en negrita y 4 niveles: calificación cualitativa sin números en Infantil (PA, AD, MA, EX) y en Primaria/ESO (IN, SU/BI, NT, SB), y numérica 0-10 sin decimales únicamente en Bachillerato (0-4 IN, 5-6 SU/BI, 7-8 NT, 9-10 SB).
 * **Directriz Metodológica:**
   1. Mantener invariable el verbo de acción del criterio en todos los niveles de logro.
   2. Redactar el nivel aprobatorio de referencia tomando como base el estándar oficial fijado en el decreto de Canarias.

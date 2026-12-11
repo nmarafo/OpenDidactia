@@ -99,13 +99,13 @@
 
 ## 5. Rúbricas Oficiales con Graduadores y Ejemplos de Producto
 
-> **Reglas Técnicas:** Verbo principal idéntico en todos los niveles; nivel SU/BI idéntico al criterio; graduadores en **negrita**; inclusión de ejemplos tangibles de producto.
+> **Reglas Técnicas:** Verbo principal idéntico en todos los niveles; nivel SU/BI idéntico al criterio; graduadores en **negrita**; inclusión de ejemplos tangibles de producto. **Escala oficial (Referencia Canarias — Orden 31/05/2023):** cualitativa sin números en Educación Infantil (`PA | AD | MA | EX`) y en Primaria/ESO (`IN | SU/BI | NT | SB`); numérica `0 - 10` sin decimales en Bachillerato (`0-4 | 5-6 | 7-8 | 9-10`). *En otras Comunidades Autónomas, adaptar los niveles a su normativa autonómica vigente.*
 
 ### Rúbrica del Instrumento: [Código, ej. 1.1.1. Guía de Audición]
 * **Criterio de Evaluación Vinculado:** *[Criterio 1.1]*
 * **Dimensión Evaluada:** *[Calidad y Precisión / Autonomía / Complejidad]*
 
-| Insuficiente (1 - 4) | Suficiente / Bien (5 - 6) | Notable (7 - 8) | Sobresaliente (9 - 10) |
+| Insuficiente (IN) | Suficiente / Bien (SU/BI) | Notable (NT) | Sobresaliente (SB) |
 | :--- | :--- | :--- | :--- |
 | [Verbo] **con imprecisiones significativas**, utilizando fuentes **con ayuda constante** y de forma **superficial**.<br><br>*Ejemplo del Producto:*<br>[Descripción concreta del producto insuficiente] | [Verbo] **correctamente**, utilizando fuentes **de forma guiada y siguiendo el modelo dado**.<br><br>*Ejemplo del Producto:*<br>[Descripción concreta del producto suficiente] | [Verbo] **con precisión y detalle**, utilizando fuentes **con autonomía y rigor**.<br><br>*Ejemplo del Producto:*<br>[Descripción concreta del producto notable] | [Verbo] **con máxima precisión, sentido crítico y exhaustividad**, **con plena autonomía**.<br><br>*Ejemplo del Producto:*<br>[Descripción concreta del producto sobresaliente] |
 

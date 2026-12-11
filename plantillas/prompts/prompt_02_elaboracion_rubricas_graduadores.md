@@ -20,7 +20,7 @@ Queda TERMINANTEMENTE PROHIBIDO omitir productos o criterios, resumir, redactar 
 
 REGLAS DE DISEÑO DE RÚBRICAS (Cumplimiento Estricto):
 1. Invariabilidad del Verbo: Mantén el verbo principal de la parte del Criterio de Evaluación evaluada idéntico en los 4 niveles de desempeño (NO cambies el verbo entre niveles).
-2. Nivel Suficiente/Bien (SU/BI): Debe reproducir fielmente la redacción literal de la parte del criterio de evaluación oficial asociada a ese producto. Es el estándar de logro aprobatorio.
+2. Nivel Suficiente/Bien (SU/BI): Debe reproducir fielmente la redacción literal de la parte del criterio de evaluación oficial asociada a ese producto. Es el estándar de logro aprobatorio (`AD` en Educación Infantil; `SU/BI` sin nota numérica en Primaria y ESO en Canarias; `5 - 6` en Bachillerato, adaptando siempre los términos a la orden de evaluación de la Comunidad Autónoma correspondiente).
 3. Modulación por Graduadores: Destaca obligatoriamente en **negrita** los graduadores (adjetivos y adverbios) que determinan la progresión de cada nivel.
 4. Dimensionalidad: Indica para cada rúbrica la Dimensión principal evaluada (Calidad y Precisión, Autonomía, Profundidad y Complejidad, o Actitud y Frecuencia).
 5. Erradicar el "No": En el nivel Insuficiente, no uses "No lo hace", sino describe el error o la dificultad específica (ej. "con imprecisiones significativas", "con ayuda constante").
@@ -33,12 +33,14 @@ Genera una tabla independiente para cada Producto (`1.1.1`, `1.1.2`, `1.2.1`, `1
 - **Criterio de Evaluación y Parte Evaluada:** [Código del criterio y cita textual de la parte evaluada por este producto].
 - **Descriptores Operativos / Comp. Clave vinculados:** [Ej: CCL1, CCEC1, CD1].
 - **Dimensión Principal:** [Calidad y Precisión / Autonomía / Profundidad y Complejidad].
-- **Tabla de Rúbrica del Producto:**
-  | Insuficiente (1 - 4) | Suficiente / Bien (5 - 6) | Notable (7 - 8) | Sobresaliente (9 - 10) |
+- **Tabla de Rúbrica del Producto** (adapta siempre la escala a la orden de evaluación oficial de la Comunidad Autónoma; por defecto en **Canarias, Orden de 31 de mayo de 2023**, es **cualitativa sin números** en Infantil, Primaria y ESO, y numérica `0 - 10` sin decimales en Bachillerato; en otras CCAA utiliza su escala oficial, ej. `NA/AS/AN/AE` en Cataluña o acompañamiento numérico `1 - 10` si su normativa lo regula):
+  * **Educación Infantil (100 % cualitativa):** `| Poco Adecuado (PA) | Adecuado (AD) | Muy Adecuado (MA) | Excelente (EX) |` (o términos equivalentes de la CCAA).
+  * **Educación Primaria y ESO (en Canarias, cualitativa sin rangos numéricos):** `| Insuficiente (IN) | Suficiente / Bien (SU/BI) | Notable (NT) | Sobresaliente (SB) |` (en otras CCAA, adaptar a su escala oficial vigente).
+  * **Bachillerato (numérica `0 - 10` sin decimales):** `| Insuficiente (0 - 4) | Suficiente / Bien (5 - 6) | Notable (7 - 8) | Sobresaliente (9 - 10) |`
+
+  | Insuficiente (IN) | Suficiente / Bien (SU/BI) | Notable (NT) | Sobresaliente (SB) |
   | :--- | :--- | :--- | :--- |
   | [Texto con graduadores en **negrita**]<br><br>*Ejemplo del producto:* [Descripción de este producto en INS] | [Texto con graduadores en **negrita**]<br><br>*Ejemplo del producto:* [Descripción de este producto en SUF] | [Texto con graduadores en **negrita**]<br><br>*Ejemplo del producto:* [Descripción de este producto en NOT] | [Texto con graduadores en **negrita**]<br><br>*Ejemplo del producto:* [Descripción de este producto en SOB] |
-
-(En Educación Infantil, utilizar los niveles cualitativos oficiales: Poco Adecuado [PA], Adecuado [AD], Muy Adecuado [MA] y Excelente [EX]).
 
 VERIFICACIÓN FINAL OBLIGATORIA:
 Revisa que figuren las rúbricas analíticas individuales del 100% de los Productos (Instrumentos) y Criterios de la materia.

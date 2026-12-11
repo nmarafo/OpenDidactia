@@ -35,7 +35,7 @@ En el diseño de cualquier PD o SDA en Andalucía, debe referenciarse preceptiva
 * **Directriz para la Secuenciación Anual:** Las 9 SDAs anuales deben vincularse estratégicamente con los hitos del calendario escolar propio y con los programas de innovación educativa desarrollados en los centros de Andalucía.
 
 ### 2.4. Evaluación Criterial y Rúbricas Analíticas
-* **Marco de Calificación:** Calificación criterial numérica (1 a 10) en Primaria, ESO y Bachillerato, y cualitativa en Infantil. Rúbricas analíticas de 4 niveles de desempeño.
+* **Marco de Calificación:** Calificación cualitativa en Infantil y conforme a la normativa autonómica andaluza en Primaria, ESO y Bachillerato (términos oficiales con correspondencia numérica según orden de evaluación vigente). Rúbricas analíticas de 4 niveles de desempeño.
 * **Directriz Metodológica:**
   1. Mantener invariable el verbo de acción del criterio en todos los niveles de logro.
   2. Redactar el nivel aprobatorio de referencia tomando como base el estándar oficial fijado en el decreto de Andalucía.

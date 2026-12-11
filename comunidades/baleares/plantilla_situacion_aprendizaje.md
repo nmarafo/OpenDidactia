@@ -79,7 +79,9 @@
 ## 5. Rúbricas Analíticas con Graduadores de Desempeño (Una Rúbrica Independiente por cada Producto)
 *(REGLA ESTRICTA: Se elaborará una rúbrica individualizada por cada Producto [X.X.1], [X.X.2], prohibiendo agrupar varios productos en una única rúbrica por Criterio)*
 
-| Nivel Insuficiente (1-4) | Nivel Suficiente / Bien (5-6) | Nivel Notable (7-8) | Nivel Sobresaliente (9-10) |
+*(ESCALA OFICIAL AUTONÓMICA: Adaptar los niveles a la orden de evaluación vigente en esta Comunidad Autónoma — 100 % cualitativa en Infantil; términos oficiales de Primaria/ESO según normativa territorial [cualitativa pura, escala propia como NA/AS/AN/AE o con acompañamiento numérico si la norma autonómica lo establece]; numérica 0-10 sin decimales en Bachillerato)*
+
+| Insuficiente (IN) | Suficiente / Bien (SU/BI) | Notable (NT) | Sobresaliente (SB) |
 | :--- | :--- | :--- | :--- |
 | *[Descripción con error o limitación específica]* | *[Estándar literal del criterio de Illes Balears]* | *[Nivel con graduadores de **calidad/autonomía** en negrita]* | *[Máxima excelencia, **transferencia** e iniciativa]* |
 | *Ejemplo de producto:* [...] | *Ejemplo de producto:* [...] | *Ejemplo de producto:* [...] | *Ejemplo de producto:* [...] |

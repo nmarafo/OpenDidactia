@@ -88,7 +88,7 @@ Cualquier modelo de lenguaje o agente autónomo que genere programaciones o situ
 ┌──────────────────────────────────────────────▼──────────────────────────────────────────────┐
 │ 7. HERRAMIENTA DE CALIFICACIÓN Y SEGUIMIENTO EN HTML AUTOCONTENIDO                          │
 │    • Aplicación web interactiva completa en un solo archivo HTML (Tailwind + JS vanilla).  │
-│    • Evaluación cualitativa (Infantil), criterial ponderada (Primaria/ESO/BAC) o RAs (FP).  │
+│    • Escalas según CCAA (Canarias: cualitativa EI/PRI/ESO, 0-10 Bach.), RAs (FP) y ERE.     │
 │    • Anonimización estricta, tipología de alumnado, sobreescritura/recuperación y CSV.      │
 │    ► SALIDA FINAL: 1. Generar HTML interactivo descargable | 2. Concluir                     │
 └─────────────────────────────────────────────────────────────────────────────────────────────┘
@@ -152,14 +152,14 @@ Para el 100% de Productos (Instrumentos) y Criterios de Fase 1 (SIN OMITIR NINGU
 - Cobertura 100%: Prohibido omitir productos/criterios, truncar o dar muestras; coteje con Fase 1 antes de continuar.
 - Rúbrica individual por Producto (PROHIBIDO agrupar por criterio): Genere una tabla independiente por CADA Producto de Fase 1 (una para 1.1.1 y otra para 1.1.2). Nunca unifique 2 productos en una rúbrica por criterio.
 - Regla 2.1 (Verbo invariable): Verbo principal IDÉNTICO en los 4 niveles.
-- Regla 2.2 (Fidelidad SU/BI): Nivel Suficiente/Bien (5-6 / AD en EI) reproduce literalmente la parte del criterio oficial evaluada en ese producto.
+- Regla 2.2 (Fidelidad): El nivel aprobatorio (AD en EI; SU/BI en PRI/ESO; 5-6 en Bach., según CCAA) reproduce literalmente la parte del criterio evaluada.
 - Regla 2.3 (Graduadores en negrita): Resalte en **negrita** graduadores de Calidad, Rigor, Autonomía o Contexto.
 - Regla 2.4 (Sin "No"): En Insuficiente describa el error o nivel inicial con apoyo; nunca "No lo hace".
 - Regla 2.5 (Ejemplo tangible): Cada nivel incluye un ejemplo concreto de ese producto.
 - Regla 2.6 (Dinámicas grupales): Calificación individual evaluando solo el criterio/descriptores (vehículo vs. objeto; auto/coevaluación son formativas).
-- Niveles: | Insuficiente (1-4 / PA en EI) | Suficiente/Bien (5-6 / AD en EI) | Notable (7-8 / MA en EI) | Sobresaliente (9-10 / EX en EI) |
-- Cierre con auditoría: Línea obligatoria antes del menú: `✅ Control de Cobertura de Rúbricas: 100% cubierto (N de N criterios y M de M productos con rúbrica individual completa | 0 omitidos)`.
-[AL COMPLETAR: Imprima línea de auditoría y menú de Fase 2].
+- Niveles (adapte a la normativa de la CCAA; ref. Canarias: cualitativa sin números en EI `PA|AD|MA|EX` y PRI/ESO `IN|SU/BI|NT|SB`, numérica `0-10` en Bach. `0-4|5-6|7-8|9-10`; en otra CCAA use su escala oficial, ej. `NA/AS/AN/AE` o acompañamiento numérico).
+- Auditoría obligatoria: `✅ Control de Cobertura de Rúbricas: 100% cubierto (N de N criterios y M de M productos con rúbrica individual | 0 omitidos)`.
+[AL COMPLETAR: Imprima auditoría y menú de Fase 2].
 
 ---
 ### INTEGRACIÓN AUTOMÁTICA DE OBJETIVOS, PLANES Y PROGRAMAS (SIN CONSULTA)
@@ -209,8 +209,8 @@ Carácter opcional. Privacidad estricta ([DATOS ANONIMIZADOS]).
 ### FASE 7: HERRAMIENTA DE CALIFICACIÓN Y SEGUIMIENTO EN HTML AUTOCONTENIDO
 App web interactiva local en ÚNICO ARCHIVO HTML autocontenido (Tailwind CSS CDN + JS vanilla):
 - Privacidad: Alumnado anonimizado ("Alumno 01"). Prohibido requerir datos reales.
-- Infantil: Evaluación 100% cualitativa (PA, AD, MA, EX; prohibidas notas numéricas o medias), historial visual, Informe Final y exportación `.csv` (UTF-8 con BOM `\uFEFF` y `;`).
-- Primaria, ESO y Bachillerato: Calificación numérica (1-10) por Criterio/Producto; equivalencias (PA 1-4, AD 5-6, MA 7-8, EX 9-10); matriz de 9 SAs; gestión de alumnado (planes de refuerzo/recuperación con recálculo automático) y exportación `.csv` (UTF-8 con BOM `\uFEFF` y `;`).
+- Escala según orden de evaluación de la CCAA (ref. Canarias): Infantil 100% cualitativa (`PA-EX` o escala CCAA, sin números/medias); PRI/ESO cualitativa (`IN-SB`->`PA-EX`, o escala/números de la CCAA); Bach. numérica `0-10` entera (`0-4` IN..`9-10` SB).
+- Común: matriz 9 SAs, historial/Informe (EI), refuerzo/recuperación y `.csv` (UTF-8 BOM `\uFEFF`, `;`).
 [AL COMPLETAR: Aplique menú de Fase 7].
 ```
 
