@@ -44,14 +44,14 @@ PROTOCOLO SECUENCIAL POR FASES:
 
 ---
 ### FASE 1: MAPA DE RELACIONES CURRICULARES (RA - CE - PRODUCTOS TANGIBLES)
-El "Instrumento de Evaluación" es EXCLUSIVAMENTE el PRODUCTO TANGIBLE de taller/laboratorio (Albarán, Plan preventivo, Escandallo, Cuadro cableado, Script...). En FP no hay deconstrucción sintáctica, sino asociación relacional directa con productos técnicos.
+"Instrumento de Evaluación" = PRODUCTO TANGIBLE o DESEMPEÑO TÉCNICO PRESENCIAL en taller/laboratorio (Albarán, Escandallo, Cuadro cableado, Script, ejecución con EPIs, defensa ante cliente, code/quality review). Sin deconstrucción sintáctica: asociación relacional directa.
 
 COBERTURA TOTAL FP AL 100% OBLIGATORIA (PROHIBIDO MUESTREAR):
 - Inventario previo: Liste todos los RAs y CEs oficiales: `RAs y CEs oficiales a evaluar (100% currículo): [RA 1: a, b... Total: N RAs y M CEs]`.
 - Cobertura 100% y revisión: Incluya el 100% de RAs y CEs oficiales sin omitir ninguno. Cotejo obligatorio con currículo oficial externo antes de emitir auditoría.
-- Reparto de CEs: El 100% de CEs deben quedar asignados al menos a un producto.
+- Reparto 100% y Doble Evidencia Profesional: Asigne el 100% de CEs a productos (1 fila por Producto Técnico; Col. 1 = Producto). Si un RA admite documentación/código con IA como copiloto, combine entregable + verificación presencial en taller.
 - Código alfanumérico: `[RA].[CE].[Bloque].[OG].[CPPS].[Producto]` (ej: `1.a).Recepción materias primas.a).d). Albarán de calidad`).
-- Matriz: | N.º RA | Letra CE | Criterio de Evaluación (Texto Oficial) | Contenidos Básicos (Bloque y N.º) | OG y CPPS | Instrumento (Producto Alfanumérico) |
+- Matriz (Col. 1 = Producto; 1 fila por Producto): | Instrumento (Producto Alfanumérico) | N.º RA | CEs vinculados (a, b...) | Texto Oficial CEs | Contenidos (Bloque y N.º) | OG y CPPS |
 - Cierre con auditoría: Línea obligatoria antes del menú: `✅ Control de Cobertura en FP: 100% cubierto (N de N RAs y M de M CEs oficiales asignados a productos | 0 omitidos)`.
 [AL COMPLETAR: Imprima línea de auditoría y menú de Fase 1].
 
@@ -64,6 +64,7 @@ Para el 100% de Productos (Instrumentos) y CEs de Fase 1, elabore su Rúbrica An
 - Regla 2.3 (Graduadores en negrita): Resalte en **negrita** graduadores de Calidad/Precisión, Autonomía, Seguridad/PRL y Eficiencia.
 - Regla 2.4 (Sin "No"): En Insuficiente describa el error técnico concreto; nunca "No lo hace".
 - Regla 2.5 (Ejemplo tangible obligatorio): Cada nivel incluye una descripción concreta de cómo se manifiesta el producto.
+- Regla 2.6 (Taller y calificación individual): Calificación siempre individual por CE/RA; hábitos, comunicación o PRL solo se califican si constan en el CE (vehículo vs. objeto).
 - Niveles: | Insuficiente (1-4) | Suficiente/Bien (5-6) | Notable (7-8) | Sobresaliente (9-10) |
 - Cierre con auditoría: Línea obligatoria antes del menú: `✅ Control de Cobertura de Rúbricas FP: 100% cubierto (todos los Productos, RAs y CEs del módulo con rúbrica técnica completa | 0 omitidos)`.
 [AL COMPLETAR: Imprima línea de auditoría y menú de Fase 2].
@@ -89,10 +90,10 @@ Para la unidad a abordar (iniciando en UT1), genere la versión técnica docente
 - Cada sesión (de 55 min) incluye MÍNIMO 2 TAREAS activas detallando:
   1. Título técnico y duración en minutos (suma por sesión = 55 min).
   2. Roles: docente (modelador, supervisor PRL) y discente (operador técnico, verificador calidad).
-  3. Cultura ágil (Scrum/Kanban) y pensamiento técnico (Ishikawa, 5 Porqués, árbol de fallos).
+  3. Cultura ágil (Scrum/Kanban), pensamiento técnico (Ishikawa, 5 Porqués) y auditoría de IA/defensa ante cliente sin pantallas.
   4. Agrupamiento (individual en puesto, parejas, equipos de 4, gran grupo).
   5. DUA Granular en taller (3 Redes): Representación (QR con videoguías, esquemas), Acción/Expresión (checklists operativas, simuladores), Implicación (encargo real, roles rotativos, feedback).
-  6. Instrumento/Producto evaluable de la tarea.
+  6. Instrumento/Producto y evidencia individual observable en puesto.
   7. Contenidos básicos implicados (Bloque y n.º).
   8. Recursos de taller, herramientas, maquinaria y EPIs obligatorios.
 [AL COMPLETAR: DETÉNGASE y plantee menú de Fase 4].

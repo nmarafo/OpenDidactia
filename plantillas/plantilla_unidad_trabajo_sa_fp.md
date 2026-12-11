@@ -41,14 +41,13 @@
 ### 3.1. Resultados de Aprendizaje (RA) Implicados
 * **RA [N]:** *[Texto oficial del Resultado de Aprendizaje].*
 
-### 3.2. Tabla de Asociación entre RA, CE y Productos Técnicos (Instrumentos)
-> **Regla de Oro:** Todos los Criterios de Evaluación oficiales vinculados a los RAs de la UT deben quedar asignados al menos a un Producto. No puede omitirse ningún CE.
+### 3.2. Tabla de Asociación por Producto entre RA, CE y Productos Técnicos (Instrumentos)
+> **Regla de Oro:** **1 fila independiente por Producto Técnico (Columna 1 = Producto)**. Todos los Criterios de Evaluación oficiales vinculados a los RAs de la UT deben quedar asignados al menos a un Producto, aplicando la **Doble Evidencia Profesional** (entregable documentado + verificación presencial en taller) cuando proceda.
 
-| N.º RA | Letra CE | Criterio de Evaluación Oficial | Contenidos Básicos / Orientaciones | Instrumento de Evaluación (Producto Numerado: [RA].[CE].[Secuencia]) |
-| :---: | :---: | :--- | :--- | :--- |
-| **RA [X]** | **[a]** | *"[Texto literal del Criterio de Evaluación]"* | *[Bloque de contenidos técnicos]* | **[X.a.1] [Nombre del Producto 1, ej: Hoja de ruta técnica]** |
-| **RA [X]** | **[b]** | *"[Texto literal del Criterio de Evaluación]"* | *[Bloque de contenidos técnicos]* | **[X.a.1] [Nombre del Producto 1]** |
-| **RA [X]** | **[c]** | *"[Texto literal del Criterio de Evaluación]"* | *[Bloque de contenidos técnicos]* | **[X.c.2] [Nombre del Producto 2, ej: Montaje verificado]** |
+| Instrumento de Evaluación (Producto Numerado: [RA].[CE].[Secuencia]) | N.º RA | CEs Vinculados | Criterios de Evaluación Oficiales | Contenidos Básicos / Orientaciones |
+| :--- | :---: | :---: | :--- | :--- |
+| **[X.a.1] [Nombre del Producto 1, ej: Hoja de ruta técnica]** | **RA [X]** | **[a], [b]** | a) *"[Texto literal del CE a]"*<br>b) *"[Texto literal del CE b]"* | *[Bloque de contenidos técnicos]* |
+| **[X.c.2] [Nombre del Producto 2, ej: Montaje verificado en puesto con EPIs]** | **RA [X]** | **[c]** | c) *"[Texto literal del CE c]"* | *[Bloque de contenidos técnicos]* |
 
 ---
 
@@ -74,13 +73,13 @@
 * **Rol del Alumnado:** *[Operador técnico / Analista de tolerancias / Inspector de calidad]*
 * **Cultura Organizacional y Pensamiento Técnico:**
   - *Metodología Ágil:* [Gestión en panel Kanban / Daily standup de 5 min / Roles de equipo: Responsable de Taller, Oficial de Calidad, Técnico de PRL].
-  - *Pensamiento Técnico:* [Rutina de diagnóstico de averías / Análisis de causa-raíz Ishikawa].
+  - *Pensamiento Técnico y Protocolos ante la IA:* [Rutina de diagnóstico de averías / Análisis de causa-raíz Ishikawa / Auditoría Técnica de IA (*Quality / Code Review*) contrastando tolerancias y PRL / Defensa ante cliente sin pantallas].
 * **Tipo de Agrupamiento:** *[Individual en puesto / Parejas de taller / Equipos de proyecto]*
 * **Aplicación Granular de las 3 Redes DUA:**
   - *Representación (El Qué):* [Ficha técnica plastificada en puesto, videoguía QR de demostración, planos acotados a color].
   - *Acción y Expresión (El Cómo):* [Lista de control de calibración, menú de herramientas alternativas, simulador digital previo].
   - *Implicación (El Por qué):* [Elección de técnica de acabado, relevancia del encargo para un cliente real, feedback formativo de tolerancias].
-* **Instrumento de Evaluación / Evidencia:** *[Producto generado en la tarea, si es evaluable].*
+* **Instrumento de Evaluación / Evidencia Individual Observable:** *[Producto o desempeño generado en la tarea y evidencia individual observable en puesto de taller, si es evaluable].*
 * **Recursos de Taller y EPIs Obligatorios:** *[Maquinaria, herramientas específicas, gafas de seguridad, guantes técnicos, calzado de seguridad].*
 
 #### Tarea [N.2]: [Nombre de la Tarea Técnica] (Duración: XX min)

@@ -31,7 +31,7 @@ Cualquier modelo de lenguaje o agente autónomo que genere programaciones o situ
 │    • Inventario Previo: Lista obligatoria de todos los criterios oficiales (sin omitir).    │
 │    • Primaria, ESO y Bach.: 2 productos por criterio en 2N filas (Col. 1 = Producto;        │
 │      PROHIBIDO agrupar por Criterio) combinando producto + desempeño presencial/cooperativo.│
-│    • FP: Asociación del 100% de CEs de todos los RAs a productos (Mapa Alfanumérico).       │
+│    • FP: 100% de CEs/RAs en filas por Producto (Col. 1 = Producto; doble evidencia taller). │
 │    • Línea de auditoría obligatoria por Producto antes del control de fase.                 │
 │    ► CONTROL DE FASE: ¿Deseas pasar a la siguiente fase o realizar ajustes?                 │
 └──────────────────────────────────────────────┬──────────────────────────────────────────────┘
@@ -257,14 +257,14 @@ PROTOCOLO SECUENCIAL POR FASES:
 
 ---
 ### FASE 1: MAPA DE RELACIONES CURRICULARES (RA - CE - PRODUCTOS TANGIBLES)
-El "Instrumento de Evaluación" es EXCLUSIVAMENTE el PRODUCTO TANGIBLE de taller/laboratorio (Albarán, Plan preventivo, Escandallo, Cuadro cableado, Script...). En FP no hay deconstrucción sintáctica, sino asociación relacional directa con productos técnicos.
+"Instrumento de Evaluación" = PRODUCTO TANGIBLE o DESEMPEÑO TÉCNICO PRESENCIAL en taller/laboratorio (Albarán, Escandallo, Cuadro cableado, Script, ejecución con EPIs, defensa ante cliente, code/quality review). Sin deconstrucción sintáctica: asociación relacional directa.
 
 COBERTURA TOTAL FP AL 100% OBLIGATORIA (PROHIBIDO MUESTREAR):
 - Inventario previo: Liste todos los RAs y CEs oficiales: `RAs y CEs oficiales a evaluar (100% currículo): [RA 1: a, b... Total: N RAs y M CEs]`.
 - Cobertura 100% y revisión: Incluya el 100% de RAs y CEs oficiales sin omitir ninguno. Cotejo obligatorio con currículo oficial externo antes de emitir auditoría.
-- Reparto de CEs: El 100% de CEs deben quedar asignados al menos a un producto.
+- Reparto 100% y Doble Evidencia Profesional: Asigne el 100% de CEs a productos (1 fila por Producto Técnico; Col. 1 = Producto). Si un RA admite documentación/código con IA como copiloto, combine entregable + verificación presencial en taller.
 - Código alfanumérico: `[RA].[CE].[Bloque].[OG].[CPPS].[Producto]` (ej: `1.a).Recepción materias primas.a).d). Albarán de calidad`).
-- Matriz: | N.º RA | Letra CE | Criterio de Evaluación (Texto Oficial) | Contenidos Básicos (Bloque y N.º) | OG y CPPS | Instrumento (Producto Alfanumérico) |
+- Matriz (Col. 1 = Producto; 1 fila por Producto): | Instrumento (Producto Alfanumérico) | N.º RA | CEs vinculados (a, b...) | Texto Oficial CEs | Contenidos (Bloque y N.º) | OG y CPPS |
 - Cierre con auditoría: Línea obligatoria antes del menú: `✅ Control de Cobertura en FP: 100% cubierto (N de N RAs y M de M CEs oficiales asignados a productos | 0 omitidos)`.
 [AL COMPLETAR: Imprima línea de auditoría y menú de Fase 1].
 
@@ -277,6 +277,7 @@ Para el 100% de Productos (Instrumentos) y CEs de Fase 1, elabore su Rúbrica An
 - Regla 2.3 (Graduadores en negrita): Resalte en **negrita** graduadores de Calidad/Precisión, Autonomía, Seguridad/PRL y Eficiencia.
 - Regla 2.4 (Sin "No"): En Insuficiente describa el error técnico concreto; nunca "No lo hace".
 - Regla 2.5 (Ejemplo tangible obligatorio): Cada nivel incluye una descripción concreta de cómo se manifiesta el producto.
+- Regla 2.6 (Taller y calificación individual): Calificación siempre individual por CE/RA; hábitos, comunicación o PRL solo se califican si constan en el CE (vehículo vs. objeto).
 - Niveles: | Insuficiente (1-4) | Suficiente/Bien (5-6) | Notable (7-8) | Sobresaliente (9-10) |
 - Cierre con auditoría: Línea obligatoria antes del menú: `✅ Control de Cobertura de Rúbricas FP: 100% cubierto (todos los Productos, RAs y CEs del módulo con rúbrica técnica completa | 0 omitidos)`.
 [AL COMPLETAR: Imprima línea de auditoría y menú de Fase 2].
@@ -302,10 +303,10 @@ Para la unidad a abordar (iniciando en UT1), genere la versión técnica docente
 - Cada sesión (de 55 min) incluye MÍNIMO 2 TAREAS activas detallando:
   1. Título técnico y duración en minutos (suma por sesión = 55 min).
   2. Roles: docente (modelador, supervisor PRL) y discente (operador técnico, verificador calidad).
-  3. Cultura ágil (Scrum/Kanban) y pensamiento técnico (Ishikawa, 5 Porqués, árbol de fallos).
+  3. Cultura ágil (Scrum/Kanban), pensamiento técnico (Ishikawa, 5 Porqués) y auditoría de IA/defensa ante cliente sin pantallas.
   4. Agrupamiento (individual en puesto, parejas, equipos de 4, gran grupo).
   5. DUA Granular en taller (3 Redes): Representación (QR con videoguías, esquemas), Acción/Expresión (checklists operativas, simuladores), Implicación (encargo real, roles rotativos, feedback).
-  6. Instrumento/Producto evaluable de la tarea.
+  6. Instrumento/Producto y evidencia individual observable en puesto.
   7. Contenidos básicos implicados (Bloque y n.º).
   8. Recursos de taller, herramientas, maquinaria y EPIs obligatorios.
 [AL COMPLETAR: DETÉNGASE y plantee menú de Fase 4].
@@ -373,13 +374,15 @@ Al concluir cada fase, DETÉNGASE y plantee el menú numerado (responder solo co
 PROTOCOLO SECUENCIAL POR FASES:
 
 ---
-### FASE 1: CONCRECIÓN CRITERIAL Y ASOCIACIÓN CON EVIDENCIAS TANGIBLES (COBERTURA 100%)
-Liste obligatoriamente el 100% de los criterios oficiales del currículo antes de asociar evidencias:
-- Rama A (Idiomas - EOI): Organice en las 5 Actividades de Lengua (CTE, CTO, PCTE, PCTO y Mediación). Asocie cada criterio/descriptor de nivel a tareas comunicativas auténticas (ej: artículo de opinión, mediación intralingüística de un folleto, interacción en debate).
-- Rama B (Deportivas - EDRE): Organice por Módulos y Bloques (Común, Específico, Complementario). Asocie criterios a pruebas de ejecución técnica en pista/campo, diseño de sesiones de entrenamiento y protocolos de seguridad.
-- Rama C (Artes Plásticas y Diseño): Organice por Módulos de Taller o Teóricos. Asocie criterios a proyectos formales, prototipos, memorias técnicas y la Obra Final / Proyecto Integrado.
-- Rama D (Música y Danza): Organice por Asignaturas (individuales y grupales). Asocie criterios a obras del repertorio, ejercicios técnicos, lectura a primera vista y audiciones públicas.
-- Rama E (Artísticas Superiores - EEAASS): Organice en créditos ECTS y Guías Docentes. Asocie resultados de aprendizaje a investigaciones artísticas, proyectos de diseño, ensayos escénicos y el TFE.
+### FASE 1: CONCRECIÓN CRITERIAL POR PRODUCTO / EVIDENCIA TANGIBLE (COBERTURA 100%)
+Liste el 100% de criterios/RAs oficiales y clasifique en **1 fila independiente por Evidencia/Producto (Col. 1 = Evidencia Numerada; PROHIBIDO agrupar por criterio)**. Ante producciones escritas/teóricas susceptibles de IA, combine entregable + desempeño presencial verificable:
+- Rama A (Idiomas - EOI): 5 Actividades de Lengua estancas (CTE, CTO, PCTE, PCTO, Mediación). Potencie coproducción oral (PCTO), mediación interactiva en vivo y escritura/revisión presencial sin dispositivos.
+- Rama B (Deportivas - EDRE): Módulos y Bloques (Común, Específico, Complementario). Doble evidencia: diseño técnico + dirección real en pista/campo, corrección in situ y seguridad.
+- Rama C (Artes Plásticas y Diseño): Módulos de Taller y Teóricos. Cuaderno de proceso presencial, críticas colectivas de taller, prototipos físicos y defensa oral individual de Obra Final/Proyecto Integrado.
+- Rama D (Música y Danza): Asignaturas individuales y colectivas. Repertorio, lectura a vista, improvisación, escucha interactiva en cámara/coro y audición pública comentada.
+- Rama E (Artísticas Superiores - EEAASS): Créditos ECTS y Guías Docentes. Seminarios críticos presenciales, peer-critique formativo, cuadernos contrastados y defensa pública de proyectos/TFE.
+- Tabla obligatoria (Col. 1 = Evidencia; 1 fila por Evidencia): | Evidencia / Producto Numerado | Bloque / Destreza / Módulo | Criterios o RAs Oficiales | Contenidos / Repertorio | Verificación Presencial |
+- Auditoría obligatoria: `✅ Control de Cobertura ERE por Evidencia: 100% cubierto (N de N criterios/RAs en M evidencias en filas individuales | 0 omitidos)`.
 [AL COMPLETAR: Imprima auditoría de cobertura 100% y menú de Fase 1].
 
 ---
@@ -389,6 +392,7 @@ Elabore una Rúbrica Analítica independiente para el 100% de los Productos o Ev
 - Regla 2.2 (Fidelidad normativa): El nivel de referencia aprobatorio reproduce con exactitud el estándar oficial evaluado en ese producto.
 - Regla 2.3 (Graduadores en negrita): Resalte en **negrita** graduadores de Calidad, Precisión, Fluidez, Autonomía o Seguridad/PRL.
 - Regla 2.4 (Sin negaciones simples): Describa el error técnico, lingüístico o interpretativo concreto; nunca emplee "No lo hace".
+- Regla 2.5 (Calificación individual y rigor sectorial): Calificación siempre individual evaluando solo lo prescrito en la normativa sectorial (sin porcentajes arbitrarios a actitud/asistencia; críticas entre pares/coevaluación son solo formativas).
 - Escalas oficiales: 
   * EOI: 4 niveles cualitativos o baremo oficial de certificación de la comunidad.
   * Deportivas y Artes Plásticas: 1-10 en módulos y Apto/No Apto en formación práctica y proyecto.
@@ -408,7 +412,7 @@ Genere el diseño operativo para el docente:
 - Contexto de aplicación: taller técnico, pista/piscina, aula de idiomas, aula de coro o cabina de estudio.
 - Regla estricta de duración por sesión (55 minutos): Cada sesión lectiva tiene SIEMPRE una duración de **55 minutos** (ej: `Sesión 1 (55 minutos)`), sumando sus tareas exactamente 55 minutos. Queda TERMINANTEMENTE PROHIBIDO asignar a una sola sesión la duración total acumulada de toda la unidad (prohibido poner p. ej. `Sesión 1 (240 minutos)`).
 - Fases de instrucción y modelado técnico: activación, demostración/ejecución docente, práctica guiada y ejecución autónoma.
-- Detalle de cada sesión: rol docente, rol del alumnado, protocolos de seguridad/PRL o higiene vocal/ergonomía, y recursos especializados.
+- Detalle de cada sesión: rol docente, rol del alumnado, dinámica interactiva/crítica presencial, evidencia individual observable, protocolos PRL/higiene vocal/ergonomía y recursos especializados.
 [AL COMPLETAR: DETÉNGASE y plantee menú de Fase 4].
 
 ---

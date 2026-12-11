@@ -25,6 +25,7 @@ La habilidad se activa cuando el usuario solicita programar, diseñar o evaluar 
 * ⛔ **PROHIBIDO** atribuir a las Enseñanzas de Régimen Especial el marco del **Plan Evalúa** de Canarias (que aplica exclusivamente a Educación Infantil, Primaria, ESO y Bachillerato). Las ERE se rigen y supervisan conforme a su normativa sectorial específica.
 * ⛔ **PROHIBIDO** forzar el esquema de 9 Situaciones de Aprendizaje escolares con las 3 redes DUA por sesión cuando la enseñanza responde a módulos técnicos, audiciones o guías docentes ECTS.
 * ⛔ **PROHIBIDO** inventar códigos o enunciados curriculares. Todo criterio, RA o saber debe ser calcado literalmente de la normativa externa de referencia ([open-lex-edu](https://github.com/nmarafo/open-lex-edu) o boletines oficiales).
+* ⛔ **PROHIBIDO** asignar porcentajes arbitrarios a actitud o simple presencialidad ajenos a la normativa sectorial, o emitir notas colectivas indistintas (la calificación es siempre individual y el feedback entre pares en críticas de taller o audiciones es exclusivamente formativo).
 
 ---
 
@@ -69,3 +70,4 @@ Toda rúbrica generada bajo esta habilidad debe satisfacer los estándares de ca
 2. **Referencia Aprobatoria Oficial:** El nivel Suficiente o Aprobado debe describir con total fidelidad el nivel umbral fijado en la normativa.
 3. **Graduadores Cualitativos en Negrita:** Utilizar graduadores que expresen calidad, precisión, autonomía, fluidez o rigor técnico resaltados en **negrita**.
 4. **Prohibición de Negaciones Simples:** El nivel inferior (Insuficiente / No Apto) debe tipificar y describir el error técnico o interpretativo concreto, evitando expresiones como *"No realiza..."* o *"No sabe..."*.
+5. **Clasificación por Evidencia y Verificación Presencial ante la IA:** En Fase 1, estructurar la tabla en **1 fila independiente por Evidencia/Producto (Columna 1 = Evidencia)**. Ante producciones escritas o proyectuales susceptibles de asistencia por IA, exigir verificación presencial e interpersonal adaptada a la rama: EOI (`PCTO`, mediación interactiva en vivo y escritura presencial), EDRE (dirección real en pista/campo), Artes Plásticas y Diseño (cuaderno de taller, crítica colectiva formativa y defensa oral ante comisión), Música y Danza (cámara/coro, lectura a vista y audición comentada) y EEAASS (seminario crítico, *peer-critique* y defensa ante tribunal).

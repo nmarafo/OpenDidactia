@@ -65,7 +65,24 @@ Cualquier agente de IA que trabaje en el marco ERE debe aplicar rigurosamente lo
 
 ---
 
-## 4. Trazabilidad con el Estándar OKF
+## 4. Evaluación Auténtica, Dimensión Interpersonal y Verificación Presencial ante la IA por Rama ERE
+
+Cuando el alumnado dispone de IA capaz de redactar ensayos, memorias técnicas, análisis armónicos o guiones escritos, la planificación ERE refuerza la verificación presencial e interpersonal sin alterar la normativa sectorial de cada enseñanza:
+
+1. **Fase 1 clasificada por Evidencia / Producto (Columna 1 = Evidencia):** Cada prueba, audición, proyecto o tarea comunicativa ocupa su propia fila independiente (prohibido agrupar por criterio), combinando entregables escritos/proyectuales con desempeño presencial verificable.
+2. **Fase 2 con calificación estrictamente individual y rigor sectorial:** Queda prohibido asignar porcentajes arbitrarios a la «actitud» o a la simple presencialidad (salvo el porcentaje legal de pérdida de evaluación continua previsto en la norma) y emitir calificaciones grupales indistintas. Las dinámicas entre iguales (críticas de taller, *peer-critique* en EEAASS o *feedback* tras audiciones) son **exclusivamente formativas**.
+
+| Rama ERE | Riesgo principal con IA | Respuesta presencial e interpersonal | Regla sectorial preservada |
+| :--- | :--- | :--- | :--- |
+| **A. Idiomas (EOI)** | Redacciones (`PCTE`) o guiones de monólogos generados por IA. | Potenciar **coproducción oral (`PCTO`)**, **mediación interactiva en vivo (`MED`)** en parejas/tríos y escritura o revisión crítica presencial sin dispositivos. | **5 actividades de lengua estancas** sin compensaciones indebidas. |
+| **B. Deportivas (EDRE)** | Programaciones de sesiones o informes tácticos redactados por IA. | **Doble evidencia:** diseño técnico + **dirección real en pista/campo con el grupo**, corrección *in situ* y protocolos de seguridad. | **1–10** en módulos; **Apto/No Apto** en Formación Práctica y Proyecto. |
+| **C. Artes Plásticas y Diseño** | Bocetos generativos y memorias técnicas automatizadas. | Cuaderno de proceso presencial en taller, **críticas colectivas de proyecto** (*Gallery Walk* formativo) y **defensa oral individual** del Proyecto/Obra Final ante comisión. | **1–10** en módulos; **Apto/No Apto** en FCT y Obra Final colegiada. |
+| **D. Música y Danza (Conservatorios)** | Análisis formal, armonía escrita o reseñas históricas con IA. | Escucha interactiva en **música de cámara/coro/conjunto**, lectura a vista, improvisación guiada y **audición pública comentada** en vivo. | Escala **1–10 entera sin decimales** y bloqueo por instrumento troncal. |
+| **E. Artísticas Superiores (EEAASS)** | Ensayos académicos, investigaciones artísticas y TFE asistidos acríticamente. | Seminarios críticos presenciales, *peer-critique* formativo de taller/escena, cuaderno de investigación contrastado y **defensa ante tribunal**. | Escala **0–10 con un decimal** y **créditos ECTS**. |
+
+---
+
+## 5. Trazabilidad con el Estándar OKF
 
 Las ERE se integran en OpenDidactia compartiendo los pilares esenciales del estándar:
 * **Currículo Externo Literal:** Los decretos y reales decretos de cada título o nivel se proporcionan de forma externa (a través de `open-lex-edu` o boletines oficiales) y se calcan literalmente.

@@ -25,13 +25,15 @@ Al concluir cada fase, DETÉNGASE y plantee el menú numerado (responder solo co
 PROTOCOLO SECUENCIAL POR FASES:
 
 ---
-### FASE 1: CONCRECIÓN CRITERIAL Y ASOCIACIÓN CON EVIDENCIAS TANGIBLES (COBERTURA 100%)
-Liste obligatoriamente el 100% de los criterios oficiales del currículo antes de asociar evidencias:
-- Rama A (Idiomas - EOI): Organice en las 5 Actividades de Lengua (CTE, CTO, PCTE, PCTO y Mediación). Asocie cada criterio/descriptor de nivel a tareas comunicativas auténticas (ej: artículo de opinión, mediación intralingüística de un folleto, interacción en debate).
-- Rama B (Deportivas - EDRE): Organice por Módulos y Bloques (Común, Específico, Complementario). Asocie criterios a pruebas de ejecución técnica en pista/campo, diseño de sesiones de entrenamiento y protocolos de seguridad.
-- Rama C (Artes Plásticas y Diseño): Organice por Módulos de Taller o Teóricos. Asocie criterios a proyectos formales, prototipos, memorias técnicas y la Obra Final / Proyecto Integrado.
-- Rama D (Música y Danza): Organice por Asignaturas (individuales y grupales). Asocie criterios a obras del repertorio, ejercicios técnicos, lectura a primera vista y audiciones públicas.
-- Rama E (Artísticas Superiores - EEAASS): Organice en créditos ECTS y Guías Docentes. Asocie resultados de aprendizaje a investigaciones artísticas, proyectos de diseño, ensayos escénicos y el TFE.
+### FASE 1: CONCRECIÓN CRITERIAL POR PRODUCTO / EVIDENCIA TANGIBLE (COBERTURA 100%)
+Liste el 100% de criterios/RAs oficiales y clasifique en **1 fila independiente por Evidencia/Producto (Col. 1 = Evidencia Numerada; PROHIBIDO agrupar por criterio)**. Ante producciones escritas/teóricas susceptibles de IA, combine entregable + desempeño presencial verificable:
+- Rama A (Idiomas - EOI): 5 Actividades de Lengua estancas (CTE, CTO, PCTE, PCTO, Mediación). Potencie coproducción oral (PCTO), mediación interactiva en vivo y escritura/revisión presencial sin dispositivos.
+- Rama B (Deportivas - EDRE): Módulos y Bloques (Común, Específico, Complementario). Doble evidencia: diseño técnico + dirección real en pista/campo, corrección in situ y seguridad.
+- Rama C (Artes Plásticas y Diseño): Módulos de Taller y Teóricos. Cuaderno de proceso presencial, críticas colectivas de taller, prototipos físicos y defensa oral individual de Obra Final/Proyecto Integrado.
+- Rama D (Música y Danza): Asignaturas individuales y colectivas. Repertorio, lectura a vista, improvisación, escucha interactiva en cámara/coro y audición pública comentada.
+- Rama E (Artísticas Superiores - EEAASS): Créditos ECTS y Guías Docentes. Seminarios críticos presenciales, peer-critique formativo, cuadernos contrastados y defensa pública de proyectos/TFE.
+- Tabla obligatoria (Col. 1 = Evidencia; 1 fila por Evidencia): | Evidencia / Producto Numerado | Bloque / Destreza / Módulo | Criterios o RAs Oficiales | Contenidos / Repertorio | Verificación Presencial |
+- Auditoría obligatoria: `✅ Control de Cobertura ERE por Evidencia: 100% cubierto (N de N criterios/RAs en M evidencias en filas individuales | 0 omitidos)`.
 [AL COMPLETAR: Imprima auditoría de cobertura 100% y menú de Fase 1].
 
 ---
@@ -41,6 +43,7 @@ Elabore una Rúbrica Analítica independiente para el 100% de los Productos o Ev
 - Regla 2.2 (Fidelidad normativa): El nivel de referencia aprobatorio reproduce con exactitud el estándar oficial evaluado en ese producto.
 - Regla 2.3 (Graduadores en negrita): Resalte en **negrita** graduadores de Calidad, Precisión, Fluidez, Autonomía o Seguridad/PRL.
 - Regla 2.4 (Sin negaciones simples): Describa el error técnico, lingüístico o interpretativo concreto; nunca emplee "No lo hace".
+- Regla 2.5 (Calificación individual y rigor sectorial): Calificación siempre individual evaluando solo lo prescrito en la normativa sectorial (sin porcentajes arbitrarios a actitud/asistencia; críticas entre pares/coevaluación son solo formativas).
 - Escalas oficiales: 
   * EOI: 4 niveles cualitativos o baremo oficial de certificación de la comunidad.
   * Deportivas y Artes Plásticas: 1-10 en módulos y Apto/No Apto en formación práctica y proyecto.
@@ -60,7 +63,7 @@ Genere el diseño operativo para el docente:
 - Contexto de aplicación: taller técnico, pista/piscina, aula de idiomas, aula de coro o cabina de estudio.
 - Regla estricta de duración por sesión (55 minutos): Cada sesión lectiva tiene SIEMPRE una duración de **55 minutos** (ej: `Sesión 1 (55 minutos)`), sumando sus tareas exactamente 55 minutos. Queda TERMINANTEMENTE PROHIBIDO asignar a una sola sesión la duración total acumulada de toda la unidad (prohibido poner p. ej. `Sesión 1 (240 minutos)`).
 - Fases de instrucción y modelado técnico: activación, demostración/ejecución docente, práctica guiada y ejecución autónoma.
-- Detalle de cada sesión: rol docente, rol del alumnado, protocolos de seguridad/PRL o higiene vocal/ergonomía, y recursos especializados.
+- Detalle de cada sesión: rol docente, rol del alumnado, dinámica interactiva/crítica presencial, evidencia individual observable, protocolos PRL/higiene vocal/ergonomía y recursos especializados.
 [AL COMPLETAR: DETÉNGASE y plantee menú de Fase 4].
 
 ---

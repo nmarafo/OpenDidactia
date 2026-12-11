@@ -34,13 +34,13 @@ Desarrolla la totalidad de las sesiones de la UT. Cada sesión lectiva tiene SIE
    - Rol del Alumnado: Operador activo, técnico de verificación y registrador de calidad.
 3. Cultura Organizacional y Pensamiento Técnico:
    - Metodología Ágil: Asignación de roles en el equipo (Scrum Master, Responsable de Calidad, Técnico de PRL) y uso del tablero Kanban de taller.
-   - Pensamiento Técnico: Rutina de diagnóstico aplicada (ej. Árbol de fallos, Diagrama causa-raíz Ishikawa, 5 Porqués).
+   - Pensamiento Técnico y Protocolos ante la IA: Rutina de diagnóstico aplicada (ej. Árbol de fallos, Diagrama causa-raíz Ishikawa, 5 Porqués), **Auditoría Técnica de IA (*Quality / Code Review* en equipo)** contrastando tolerancias, normativa técnica y PRL antes de ejecutar o desplegar, y **Briefing y Defensa Técnica ante Cliente sin pantallas** ante incidencias imprevistas (preparando la estancia en **FP Dual**).
 4. Tipo de agrupamiento (Individual en puesto de trabajo, parejas de taller, equipos cooperativos de 4, gran grupo de briefing).
 5. Aplicación Granular y Obligatoria de las 3 Redes DUA en el Taller:
    - *Principio I. Representación (El Qué):* Fichas plastificadas en banco de trabajo, videoguías de demostración paso a paso accesibles por código QR, planos y diagramas unifilares en color de alto contraste, glosario técnico con pictogramas.
    - *Principio II. Acción y Expresión (El Cómo):* Menús alternativos de herramientas, listas de verificación de secuencias mecánicas/operativas (checklists), simuladores software de prueba previa antes de la manipulación física.
    - *Principio III. Implicación (El Por qué):* Conexión con un encargo de cliente real, autonomía en la elección de roles técnicos, retroalimentación formativa inmediata basada en estándares de tolerancia profesional.
-6. Instrumento de Evaluación / Evidencia: Producto técnico generado en la tarea y parte del Criterio de Evaluación / RA que evalúa (indicando si es evaluable mediante rúbrica).
+6. Instrumento de Evaluación / Evidencia: Producto técnico o desempeño presencial generado en la tarea, parte del CE / RA que evalúa (indicando si aplica rúbrica) y, cuando se trabaje en equipos ágiles, **evidencia individual observable en puesto de taller** registrada por el docente.
 7. Recursos de Taller, Herramientas, Maquinaria y EPIs Obligatorios (gafas de protección, guantes de nitrilo/mecánicos, calzado de seguridad, mascarilla o extractores).
 
 PREGUNTA DE CIERRE DE FASE Y BIFURCACIÓN:

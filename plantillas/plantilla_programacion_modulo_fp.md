@@ -55,17 +55,16 @@
 
 ---
 
-## 5. Matriz Curricular: Mapa de Relaciones (RA - CE - Productos) y Ponderación
+## 5. Matriz Curricular: Mapa de Relaciones por Producto (RA - CE - Productos) y Ponderación
 
-> **Regla de Oro en FP:** No se deconstruye sintácticamente; se asocian armónicamente los Criterios de Evaluación a los Productos técnicos. **Todos los CE oficiales deben quedar vinculados al menos a algún Producto**.
+> **Regla de Oro en FP:** No se deconstruye sintácticamente; se asocian armónicamente los Criterios de Evaluación a los Productos técnicos (**1 fila independiente por Producto**, Columna 1 = Producto). **Todos los CE oficiales deben quedar vinculados al menos a algún Producto**, aplicando la **Doble Evidencia Profesional** (entregable técnico + verificación presencial en taller) y calificación estrictamente individual por CE/RA.
 
-| N.º RA | Enunciado del Resultado de Aprendizaje | Ponderación RA (%) | Letra CE | Criterio de Evaluación Oficial | Instrumentos de Evaluación (Productos Técnicos Alfanuméricos) |
-| :---: | :--- | :---: | :---: | :--- | :--- |
-| **RA 1** | *[Enunciado oficial del RA 1]* | **20%** | **a)** | *[Texto literal del CE 1.a]* | **1.a.1. [Producto Técnico 1, ej: Albarán de recepción]** |
-|  |  |  | **b)** | *[Texto literal del CE 1.b]* | **1.a.1. [Producto Técnico 1]** |
-|  |  |  | **c)** | *[Texto literal del CE 1.c]* | **1.c.2. [Producto Técnico 2, ej: Ficha de trazabilidad]** |
-| **RA 2** | *[Enunciado oficial del RA 2]* | **25%** | **a)** | *[Texto literal del CE 2.a]* | **2.a.1. [Producto Técnico 3, ej: Plan de servicio]** |
-|  |  |  | **b)** | *[Texto literal del CE 2.b]* | **2.b.2. [Producto Técnico 4, ej: Simulación práctica]** |
+| Instrumento de Evaluación (Producto Técnico Alfanumérico) | N.º RA | Enunciado del Resultado de Aprendizaje | Ponderación RA (%) | CEs Vinculados | Criterios de Evaluación Oficiales |
+| :--- | :---: | :--- | :---: | :---: | :--- |
+| **1.a.1. [Producto Técnico 1, ej: Albarán de recepción]** | **RA 1** | *[Enunciado oficial del RA 1]* | **20%** | **a), b)** | a) *[Texto literal del CE 1.a]*<br>b) *[Texto literal del CE 1.b]* |
+| **1.c.2. [Producto Técnico 2, ej: Auditoría presencial de trazabilidad]** | **RA 1** | *(ver arriba)* | *(en RA 1)* | **c)** | c) *[Texto literal del CE 1.c]* |
+| **2.a.1. [Producto Técnico 3, ej: Plan de servicio]** | **RA 2** | *[Enunciado oficial del RA 2]* | **25%** | **a)** | a) *[Texto literal del CE 2.a]* |
+| **2.b.2. [Producto Técnico 4, ej: Simulación práctica y defensa ante cliente]** | **RA 2** | *(ver arriba)* | *(en RA 2)* | **b)** | b) *[Texto literal del CE 2.b]* |
 | *[...] | *[...] | *[...] | *[...] | *[...] | *[...] |
 
 ---

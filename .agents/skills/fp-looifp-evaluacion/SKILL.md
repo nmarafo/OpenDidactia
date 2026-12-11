@@ -19,26 +19,28 @@ Esta habilidad se activa cuando el usuario solicita programar, diseñar o evalua
 * ⛔ **PROHIBIDO** atribuir a la Formación Profesional el sello del **Plan Evalúa** de Canarias (que es exclusivo de Infantil, Primaria, ESO y Bachillerato). La supervisión en FP se rige por la **Ley Orgánica 3/2022**, el **Real Decreto 659/2023** y, en Canarias, la **Resolución de 30 de octubre de 2024** (BOC n.º 226) junto con los reales decretos y decretos autonómicos de cada título.
 * ⛔ **PROHIBIDO** calificar el módulo por agregación de instrumentos aislados (ej. *"Exámenes teóricos 60%, Taller 40%"*). La calificación del módulo se obtiene exclusivamente del grado de consecución de sus **Resultados de Aprendizaje (RA)** a través de sus **Criterios de Evaluación (CE)**.
 * ⛔ **PROHIBIDO** realizar deconstrucción sintáctica escolar de los CEs. En FP se realiza una **asociación relacional directa** del 100 % de los CEs de todos los RAs con productos tangibles de taller o laboratorio.
+* ⛔ **PROHIBIDO** asignar calificaciones colectivas indistintas a todo un equipo de taller o calificar hábitos/actitudes que no figuren expresamente en los CEs del módulo (la superación de RAs $\ge 5$ es siempre individual; las revisiones entre pares son exclusivamente formativas).
 
 ---
 
 ## 2. Protocolo Técnico de Diseño en Formación Profesional (7 Fases)
 
-1. **Fase 1 — Mapa de Relaciones Curriculares (100 % RAs y CEs):**
+1. **Fase 1 — Mapa de Relaciones Curriculares por Producto (100 % RAs y CEs):**
    * Inventario previo obligatorio del 100 % de los RAs y CEs oficiales del módulo (calcados literalmente del BOE/TodoFP y decreto autonómico).
-   * Asociación relacional de todos los CEs a productos técnicos tangibles de taller/laboratorio con codificación alfanumérica unificada: `[RA].[CE].[Bloque Contenidos].[OG].[CPPS].[Producto]`.
+   * Asociación relacional de todos los CEs a productos técnicos tangibles o desempeños presenciales en taller/laboratorio en **1 fila independiente por Producto (Columna 1 = Producto)** con codificación alfanumérica unificada (`[RA].[CE].[Bloque Contenidos].[OG].[CPPS].[Producto]`), aplicando la **Doble Evidencia Profesional** (entregable documentado/digital + verificación presencial en taller) cuando el RA admita IA como copiloto.
 2. **Fase 2 — Rúbricas Analíticas por Producto con Graduadores Técnicos (100 % Productos y CEs):**
    * **Una rúbrica analítica independiente por cada Producto tangible** de la Fase 1 (prohibido agrupar varios productos en una sola rúbrica).
    * **Verbo técnico invariable** en los 4 niveles (Insuficiente 1-4, Suficiente/Bien 5-6, Notable 7-8, Sobresaliente 9-10).
    * Nivel **Suficiente/Bien (5-6)** fiel al umbral oficial del CE.
    * **Graduadores en negrita** de precisión/tolerancia técnica, autonomía operativa, **Prevención de Riesgos Laborales (PRL)** y eficiencia/sostenibilidad, describiendo el fallo técnico concreto en el nivel Insuficiente (sin usar *"No realiza"*).
+   * **Calificación estrictamente individual por CE/RA** y frontera *Vehículo vs. Objeto* (hábitos, comunicación y PRL solo califican si constan expresamente en el CE).
 3. **Fase 3 — Secuenciación Anual en 9 Unidades de Trabajo (SA-UT):**
    * Distribución en 9 UTs anuales (UT 1-3, UT 4-6, UT 7-9) armonizadas con el calendario sectorial y el periodo de estancia en empresa (**FP Dual** Régimen General o Intensivo).
 4. **Fase 4 — Desarrollo de la SA-UT para el Docente en Taller:**
    * Metodología activa vertebradora: **Aprendizaje Basado en Retos (ABR)** o **Aprendizaje-Servicio Colaborativo (ASC)**.
    * **5 Principios de David Merrill en taller** (Reto central, Activación diagnóstica, Demostración y modelaje docente con PRL, Aplicación guiada y Transferencia dual).
    * **Duración estricta de 55 minutos por sesión** (ej. `Sesión 1 (55 minutos)`), sumando las tareas de cada sesión exactamente 55 minutos (prohibido asignar a una sola sesión la duración total acumulada de toda la UT, como `Sesión 1 (240 minutos)`).
-   * Mínimo **2 tareas activas por cada sesión de 55 minutos** con roles ágiles (Scrum/Kanban), rutinas de diagnóstico técnico (Ishikawa, 5 Porqués), **DUA granular en taller** y especificación de maquinaria, herramientas y **EPIs obligatorios**.
+   * Mínimo **2 tareas activas por cada sesión de 55 minutos** con roles ágiles (Scrum/Kanban), rutinas de diagnóstico técnico (Ishikawa, 5 Porqués), **Auditoría Técnica de IA (*Quality / Code Review*) y defensa ante cliente sin pantallas**, **evidencia individual observable en puesto**, **DUA granular en taller** y especificación de maquinaria, herramientas y **EPIs obligatorios**.
 5. **Fase 5 — Versión de la SA-UT para el Alumnado (*"El Encargo del Cliente"*):**
    * Documento profesional motivador estructurado en: 1. El Encargo del Cliente; 2. Especificaciones y tolerancias del Producto Final; 3. Mapa de Ruta en Taller (4 etapas con EPIs); 4. Claves del Éxito Profesional.
 6. **Fase 6 — Medidas de Apoyo y Recuperación de RAs (Opcional):**

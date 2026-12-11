@@ -28,7 +28,8 @@ REGLAS DE DISEÑO DE RÚBRICAS TÉCNICAS (Cumplimiento Estricto):
    - *Eficiencia, Tiempos y Sostenibilidad:* (ej. **optimizando tiempos de ciclo y mermas / dentro de la jornada estándar / excediendo los tiempos previstos**).
 4. Declaración de la Dimensión Técnica: Indica explícitamente para cada rúbrica la Dimensión principal evaluada.
 5. Erradicación del "No": En el nivel Insuficiente, no utilices "No lo hace", sino describe el fallo procedimental, la falta de destreza o el error técnico cometido.
-6. Ejemplo de Producto Obligatorio en Cada Nivel: En cada uno de los cuatro niveles de logro, añade obligatoriamente una descripción concreta y realista de cómo se manifiesta físicamente o digitalmente el producto elaborado por el estudiante en ese grado de calidad.
+6. Ejemplo de Producto Obligatorio en Cada Nivel: En cada uno de los cuatro niveles de logro, añade obligatoriamente una descripción concreta y realista de cómo se manifiesta físicamente, digitalmente o de forma presencial el producto o desempeño elaborado por el estudiante en ese grado de calidad.
+7. Frontera Vehículo vs. Objeto y Calificación Individual en Taller (LOOIFP / RD 659/2023): La calificación por CE y la superación del RA (>= 5) son siempre estrictamente individuales aunque la UT se ejecute en equipos ágiles (ABR/ASC). Los hábitos de taller, trabajo en equipo, comunicación o PRL solo se califican cuando forman parte expresa de los CEs del módulo; en caso contrario, las dinámicas de taller y defensa sirven como vehículo de verificación auténtica del estándar técnico del CE (la revisión por pares técnicos tiene carácter exclusivamente formativo).
 
 FORMATO DE SALIDA (Genera la tabla estructurada para cada Producto):
 

@@ -33,6 +33,9 @@ Este enfoque está plenamente amparado por la **LOMLOE**, la **Orden de 31 de ma
 | **Pregunta 2.22 (pág. 10)** | No se califica el instrumento en sí, sino los **aprendizajes del criterio** que el instrumento evidencia. | No se califica «el debate» ni «el podcast», sino el logro del verbo cognitivo del criterio. |
 | **Pregunta 2.37 (págs. 16-17)** | La **autoevaluación y coevaluación** son valiosas para la evaluación formativa y la metacognición, pero solo el docente califica (**heteroevaluación**). | Las dinámicas entre pares alimentan el clima y la mejora continua sin sustituir la calificación docente. |
 
+> [!NOTE]
+> **Delimitación por régimen educativo:** El marco del *Kit básico* y del *Plan Evalúa* es de aplicación **exclusiva al Régimen General** (Educación Infantil, Primaria, ESO y Bachillerato). Para la **Formación Profesional** (LOOIFP, RD 659/2023 y doble evidencia en taller con cultura ágil), véase la [Guía Oficial de FP](guia_elaboracion_programaciones_y_ut_fp.md); para las **Enseñanzas de Régimen Especial** (5 ramas sectoriales: EOI, EDRE, Artes Plásticas y Diseño, Conservatorios y EEAASS), véase la [Guía Oficial de ERE](guia_ensenanzas_regimen_especial_ere.md).
+
 ---
 
 ## 3. La Frontera Normativa Clave: *Vehículo vs. Objeto Evaluable*

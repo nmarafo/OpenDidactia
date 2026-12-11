@@ -79,13 +79,13 @@ Al concluir cada fase técnica o Unidad de Trabajo (UT), el agente **se detiene 
 En FP, dado que la redacción de los Resultados de Aprendizaje (RA) y Criterios de Evaluación (CE) es concisa y de perfil técnico, **no se realiza fragmentación sintáctica (deconstrucción)**, sino una **asociación relacional exhaustiva** entre los elementos curriculares y los productos de aprendizaje.
 
 ### Concepto Clave de "Instrumento de Evaluación"
-En OpenDidactia, el **Instrumento de Evaluación** es exclusivamente el **PRODUCTO, EVIDENCIA O TAREA TANGIBLE** que el alumnado elabora y entrega en el taller o laboratorio (ej. *Albarán de recepción, Plan de mantenimiento preventivo, Servicio simulado de coctelería, Despiece mecánico 3D, Código fuente de microservicio, Cuadro eléctrico cableado*).
+En OpenDidactia, el **Instrumento de Evaluación** abarca el **PRODUCTO TANGIBLE o DESEMPEÑO TÉCNICO PRESENCIAL** que el alumnado elabora, ejecuta o defiende en el taller o laboratorio (ej. *Albarán de recepción, Plan de mantenimiento preventivo, Servicio simulado de coctelería, Despiece mecánico 3D, Código fuente de microservicio, Cuadro eléctrico cableado, ejecución con EPIs, defensa ante cliente o code/quality review*).
 
 ### Protocolo de Asociación y Regla de Cobertura 100%:
 1. **Inventario Previo Obligatorio (Paso 0):** Antes de confeccionar la matriz, el agente debe enumerar y listar en el encabezado la totalidad de los Resultados de Aprendizaje y sus Criterios de Evaluación oficiales: `RAs y CEs oficiales a evaluar (100% currículo): [RA 1: a, b, c... | RA 2: a, b... Total: N RAs y M CEs]`.
 2. **Prohibición Taxativa de Muestreo:** Queda TERMINANTEMENTE PROHIBIDO omitir RAs o CEs, resumir o presentar únicamente una selección parcial a modo de ejemplo. El 100% de los CEs oficiales de la norma deben quedar asociados a productos técnicos.
-3. **Diseño de Productos Técnicos:** Diseñar productos que cubran de forma armónica e integral la totalidad de los Criterios de Evaluación del RA.
-4. **Distribución Obligatoria (Regla de Oro en FP):** Todos los Criterios de Evaluación oficiales deben quedar vinculados al menos a algún Producto. No puede quedar ningún CE sin asignar.
+3. **Diseño de Productos Técnicos (Doble Evidencia Profesional):** Diseñar productos que cubran de forma armónica e integral la totalidad de los Criterios de Evaluación del RA. Cuando un RA admita documentación técnica, software o diseño donde el alumnado pueda apoyarse en IA como copiloto profesional, combinar el entregable documentado con una **verificación presencial en taller/laboratorio** (ejecución práctica con EPIs, *code/quality review* oral, resolución de avería o defensa ante cliente).
+4. **Distribución Obligatoria y Columna 1 = Producto (Regla de Oro en FP):** Todos los Criterios de Evaluación oficiales deben quedar vinculados al menos a algún Producto, organizando la matriz con **1 fila independiente por cada Producto Técnico** (Columna 1 = Producto). No puede quedar ningún CE sin asignar.
 5. **Codificación Alfanumérica Unificada:**
    Cada fila del Mapa de Relaciones adopta el formato:
    `[RA].[Criterio].[Contenidos básicos].[Objetivos generales].[Competencias].[Producto]`  
@@ -93,12 +93,11 @@ En OpenDidactia, el **Instrumento de Evaluación** es exclusivamente el **PRODUC
 6. **Línea de Auditoría de Cierre de Fase 1:** Antes del menú de control inter-fase, imprimir obligatoriamente:  
    `✅ Control de Cobertura en FP: 100% cubierto (N de N RAs y M de M CEs oficiales asignados a productos | 0 omitidos)`.
 
-### Matriz del Mapa de Relaciones Curriculares:
-| N.º RA | Letra CE | Criterio de Evaluación (Texto Oficial) | Contenidos Básicos Implicados | Objetivos Generales (OG) | Competencias (CPPS) | Instrumento de Evaluación (Producto Numerado) |
-| :---: | :---: | :--- | :--- | :---: | :---: | :--- |
-| **RA 1** | **a)** | Controla la recepción de géneros según especificaciones | Bloque 1: Materias primas | OG 1, OG 4 | CPPS 2, CPPS 5 | **1.1. Albarán y registro de control térmico** |
-| **RA 1** | **b)** | Almacena productos respetando la cadena de frío | Bloque 1: Almacenamiento | OG 1 | CPPS 2 | **1.1. Albarán y registro de control térmico** |
-| **RA 1** | **c)** | Clasifica mermas y gestiona su trazabilidad | Bloque 2: Gestión de mermas | OG 3 | CPPS 8 | **1.2. Ficha técnica de mermas y reciclaje** |
+### Matriz del Mapa de Relaciones Curriculares (Columna 1 = Producto; 1 Fila por Producto):
+| Instrumento de Evaluación (Producto Técnico Alfanumérico) | N.º RA | CEs Vinculados | Criterios de Evaluación (Texto Oficial) | Contenidos Básicos Implicados | Objetivos Generales (OG) | Competencias (CPPS) |
+| :--- | :---: | :---: | :--- | :--- | :---: | :--- |
+| **1.1. Albarán y registro de control térmico** | **RA 1** | **a), b)** | a) Controla la recepción de géneros según especificaciones.<br>b) Almacena productos respetando la cadena de frío. | Bloque 1: Materias primas y almacenamiento | OG 1, OG 4 | CPPS 2, CPPS 5 |
+| **1.2. Ficha técnica de mermas y auditoría presencial en almacén** | **RA 1** | **c)** | c) Clasifica mermas y gestiona su trazabilidad. | Bloque 2: Gestión de mermas | OG 3 | CPPS 8 |
 
 > **Pausa de Control Inter-Fase:** Al finalizar la Fase 1, consulta al docente si desea pasar a la siguiente fase o realizar ajustes.
 
@@ -118,8 +117,9 @@ Para cada Producto obtenido en la Fase 1, se construye su rúbrica analítica cr
    - *Seguridad y PRL:* cumpliendo escrupulosamente los EPIs y protocolos / con advertencias menores de seguridad.
    - *Eficiencia y Tiempos:* optimizando recursos y tiempos de ciclo / dentro de la jornada estándar.
 5. **Erradicación del "No":** En el nivel Insuficiente se describe el fallo técnico, la imprudencia o el defecto; nunca se formula como simple "No lo hace".
-6. **Ejemplo Descriptivo de Producto Obligatorio:** En cada nivel de logro se incluye un ejemplo concreto de cómo se manifiesta físicamente el producto entregado.
-7. **Línea de Auditoría de Rúbricas FP:** Antes del menú de control inter-fase, imprimir obligatoriamente:  
+6. **Ejemplo Descriptivo de Producto Obligatorio:** En cada nivel de logro se incluye un ejemplo concreto de cómo se manifiesta físicamente, digitalmente o de forma presencial el producto o desempeño entregado.
+7. **Calificación Individual por CE/RA y Frontera *Vehículo vs. Objeto*:** Aunque las SA-UT se desarrollen en equipos ágiles (ABR/ASC), la calificación de cada CE y la superación del RA ($\ge 5$) son siempre estrictamente individuales. Los hábitos de taller, trabajo en equipo, comunicación con el cliente o PRL solo se califican cuando forman parte expresa de los CEs del módulo; en otro caso, las dinámicas y defensas operan como vehículo de verificación auténtica (la revisión entre pares es exclusivamente formativa).
+8. **Línea de Auditoría de Rúbricas FP:** Antes del menú de control inter-fase, imprimir obligatoriamente:  
    `✅ Control de Cobertura de Rúbricas FP: 100% cubierto (todos los RAs y CEs del módulo con rúbrica técnica oficial completa | 0 omitidos)`.
 
 ### Estructura de la Rúbrica Técnica:
@@ -193,13 +193,13 @@ Cada sesión de 55 minutos debe contener un **mínimo de 2 tareas activas**, det
 2. **Descripción detallada con roles:**
    - *Rol del Docente:* Demostrador técnico, garante de la seguridad de taller, facilitador de andamiajes.
    - *Rol del Alumnado:* Operador técnico activo, analista de datos, documentador de calidad.
-3. **Cultura Organizacional y Pensamiento Técnico:** Especificar el rol asumido en el equipo (Scrum Master, Responsable de Calidad), tablero Kanban y rutina de diagnóstico aplicada.
+3. **Cultura Organizacional, Pensamiento Técnico y Protocolos ante la IA:** Especificar el rol asumido en el equipo (Scrum Master, Responsable de Calidad, Técnico PRL), tablero Kanban, rutina de diagnóstico aplicada (Ishikawa, 5 Porqués) y protocolos presenciales: **Auditoría Técnica de IA (*Quality / Code Review* en equipo)** contrastando tolerancias, normativa y PRL antes de ejecutar o desplegar, y **Briefing y Defensa Técnica ante Cliente sin pantallas** ante incidencias imprevistas.
 4. **Agrupamiento:** Individual en puesto de trabajo, parejas de taller, equipos de proyecto, gran grupo de briefing.
 5. **DUA Granular Aplicado en Taller:**
    - *Representación (El Qué):* Fichas técnicas plastificadas en banco de trabajo, videoguías QR con demostraciones paso a paso, pictogramas de advertencia y planos acotados en color.
    - *Acción y Expresión (El Cómo):* Menú de herramientas alternativas para el montaje, listas de verificación de calibración (checklists), simuladores digitales de pre-ensayo antes del corte físico.
    - *Implicación (El Por qué):* Retos auténticos con clientes reales del entorno, rotación equitativa de roles técnicos, retroalimentación formativa inmediata basada en tolerancias de calidad.
-6. **Instrumentos de Evaluación / Productos generados** en la tarea y criterios/RA evaluados.
+6. **Instrumentos de Evaluación / Productos y Evidencia Individual Observable en Puesto:** Indicar qué producto o desempeño genera el alumnado, criterios/RA evaluados y la **evidencia individual observable en puesto de taller** registrada por el docente cuando se trabaje en equipos ágiles.
 7. **Recursos de Taller, Herramientas, Maquinaria y EPIs obligatorios** (gafas de protección, guantes mecánicos, calzado de seguridad, extractores de humos).
 
 ---
