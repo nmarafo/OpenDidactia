@@ -23,6 +23,9 @@ DEFINICIÓN TERMINOLÓGICA CLAVE:
 REGLA DE COBERTURA CRITERIAL 100% (PROHIBIDO MUESTREAR):
 Queda TERMINANTEMENTE PROHIBIDO omitir criterios, resumir, utilizar "etc." o presentar muestras parciales a modo de ejemplo. Todos y cada uno de los criterios oficiales de la materia deben figurar deconstruidos en la tabla.
 
+REGLA DE CLASIFICACIÓN POR PRODUCTO (1 FILA = 1 PRODUCTO; PROHIBIDO AGRUPAR POR CRITERIO):
+Cada Producto (Instrumento de Evaluación: `1.1.1`, `1.1.2`...) ocupa SU PROPIA FILA INDEPENDIENTE en la tabla (N criterios = 2N filas). Queda TERMINANTEMENTE PROHIBIDO clasificar por Criterio de Evaluación en una sola fila, apilar 2 productos en la misma celda o listar los Descriptores Operativos y Saberes Básicos en bloque a nivel de criterio.
+
 INSTRUCCIONES DE PROCESAMIENTO (Sigue rigurosamente este orden):
 
 PASO 0: Inventario Previo del 100% de Criterios Oficiales
@@ -33,25 +36,31 @@ PASO 1: Inventario del Criterio
 Identifica el texto completo oficial del Criterio de Evaluación y la lista completa de sus Descriptores Operativos asociados en el currículo.
 
 PASO 2: Diseño de Productos (Por Defecto 2 Productos)
-Deconstruye por defecto cada Criterio de Evaluación en EXACTAMENTE 2 Instrumentos de Evaluación (Productos tangibles: ej. 1.1.1 y 1.1.2) que cubran armónicamente la totalidad del texto del criterio.
+Deconstruye por defecto cada Criterio de Evaluación en EXACTAMENTE 2 Instrumentos de Evaluación (Productos tangibles: ej. `1.1.1` y `1.1.2`) que cubran armónicamente la totalidad del texto del criterio.
 
 PASO 3: Distribución OBLIGATORIA de Descriptores (Regla de Oro)
 Reparte la totalidad de los Descriptores Operativos de la lista oficial del criterio entre los 2 productos diseñados (en Infantil, las Competencias Clave).
-REGLA DE ORO: No puede quedar ningún descriptor sin asignar. Si un descriptor es difícil de encajar, asígnalo al producto donde tenga más sentido pedagógico, pero debe aparecer obligatoriamente.
-Ejemplo: Si el criterio tiene 5 descriptores y el Producto 1 aborda 3, el Producto 2 debe incluir obligatoriamente los 2 restantes (y puede repetir alguno si es necesario).
+REGLA DE ORO: No puede quedar ningún descriptor sin asignar. Si un descriptor es difícil de encajar, asígnalo al producto donde tenga más sentido pedagógico, pero debe aparecer obligatoriamente en una de las 2 filas del criterio.
+Ejemplo: Si el criterio tiene 5 descriptores y el Producto 1 (`1.1.1`) aborda 3, el Producto 2 (`1.1.2`) debe incluir obligatoriamente los 2 restantes (y puede repetir alguno si es necesario).
 
-PASO 4: Generación de Tabla de Deconstrucción
-Genera la tabla relacionando para cada producto sus elementos curriculares:
-1. N.º Criterio
-2. Descriptores Operativos Específicos del Criterio (o Competencias Clave en Infantil)
-3. Saberes Básicos asociados (mencionando Bloque y N.º oficial según el currículo)
-4. Parte del Criterio Evaluada (Cita textual de la parte del criterio que mide este producto)
-5. Instrumento de Evaluación (Producto Numerado en formato [Criterio].[Secuencia], ej: 1.1.1. Guía de Audición)
+PASO 4: Generación de Tabla Clasificada por Producto (Columna 1 = Producto; 2N filas)
+Genera la tabla con **1 fila independiente por cada Producto** (2 filas por criterio, nunca 1 fila por criterio), con estas 5 columnas en este orden exacto:
+1. `Instrumento de Evaluación (Producto Numerado: [Criterio].[Secuencia], ej: 1.1.1. Guía de Audición)`
+2. `N.º Criterio`
+3. `Parte del Criterio Evaluada por este Producto (Cita Textual)`
+4. `Descriptores Operativos asignados a este Producto (la suma de las 2 filas del criterio cubre el 100% de sus descriptores oficiales)`
+5. `Saberes Básicos movilizados por este Producto (Bloque y N.º oficial)`
+
+Micro-ejemplo de estructura obligatoria (2 filas independientes para el criterio 1.1):
+| Instrumento de Evaluación (Producto Numerado) | N.º Criterio | Parte del Criterio Evaluada por este Producto (Cita Textual) | Descriptores Operativos asignados a este Producto | Saberes Básicos movilizados por este Producto (Bloque y N.º) |
+| :--- | :---: | :--- | :--- | :--- |
+| **1.1.1.** [Producto A] | 1.1 | *"[Primera parte literal del criterio 1.1]"* | [Descriptores asignados a 1.1.1] | [Bloque y n.º específicos de 1.1.1] |
+| **1.1.2.** [Producto B] | 1.1 | *"[Segunda parte literal del criterio 1.1]"* | [Descriptores restantes del criterio 1.1] | [Bloque y n.º específicos de 1.1.2] |
 
 VERIFICACIÓN FINAL OBLIGATORIA:
-Revisa criterio por criterio antes de emitir la respuesta: ¿Están todos y cada uno de los criterios oficiales del curso en la tabla (100% cubierto)? ¿Están todos los descriptores oficiales asignados?
+Revisa criterio por criterio antes de emitir la respuesta: ¿Hay exactamente 2N filas independientes (1 por Producto, con el Producto en la Columna 1)? ¿Están todos y cada uno de los criterios oficiales del curso cubiertos (100%) y todos sus descriptores oficiales repartidos entre las 2 filas de cada criterio?
 Imprime obligatoriamente antes de la pregunta de cierre la línea de control:
-`✅ Control de Cobertura Criterial: 100% cubierto (N de N criterios oficiales deconstruidos | 0 omitidos)`.
+`✅ Control de Cobertura por Producto: 100% cubierto (N de N criterios oficiales deconstruidos en 2N productos en filas individuales | 100% descriptores repartidos | 0 omitidos)`.
 
 PREGUNTA DE CIERRE DE FASE:
 Al finalizar, formula la pregunta de control:
@@ -74,13 +83,13 @@ DATOS DE ENTRADA:
 
 INSTRUCCIONES:
 1. Inventario Previo: Lista todos los códigos de criterios oficiales a evaluar: `Criterios oficiales a evaluar (100% currículo): [ej: 1.1, 1.2, 2.1, 2.2, 3.1... Total: N]`.
-2. Prohibido omitir criterios, resumir o mostrar muestras parciales.
-3. Aplica el procedimiento de 4 pasos distribuyendo la totalidad de las Competencias Clave oficiales entre los Instrumentos de Evaluación (Productos o tareas de observación sistemática), generando la tabla:
-| N.º Criterio | Competencias Clave | Parte del Criterio Evaluada (Cita Textual) | Instrumento de Evaluación (Producto Numerado: [Criterio].[Secuencia]) |
+2. Prohibido omitir criterios, resumir, mostrar muestras parciales o agrupar por criterio: cada criterio se deconstruye en 2 Productos o tareas de observación sistemática con **1 fila independiente por Producto** (2N filas en total; PROHIBIDO clasificar por Criterio).
+3. Aplica el procedimiento distribuyendo la totalidad de las Competencias Clave oficiales y Saberes Básicos entre los 2 Productos de cada criterio, generando la tabla con el Producto en la Columna 1:
+| Instrumento de Evaluación (Producto Numerado: [Criterio].[Secuencia]) | N.º Criterio | Parte del Criterio Evaluada (Cita Textual) | Competencias Clave del Producto | Saberes Básicos del Producto (Bloque y N.º) |
 
 VERIFICACIÓN FINAL OBLIGATORIA:
 Imprime obligatoriamente antes de la pregunta de cierre la línea de control:
-`✅ Control de Cobertura Criterial Infantil: 100% cubierto (N de N criterios oficiales deconstruidos | 0 omitidos)`.
+`✅ Control de Cobertura por Producto Infantil: 100% cubierto (N de N criterios oficiales deconstruidos en 2N productos en filas individuales | 100% competencias clave repartidas | 0 omitidos)`.
 
 PREGUNTA DE CIERRE DE FASE:
 Al finalizar, formula la pregunta de control:

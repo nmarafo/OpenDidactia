@@ -39,9 +39,9 @@ En la Comunidad Autónoma de Canarias, el **Plan Evalúa** del Servicio de Inspe
 
 ## 3. Protocolo Técnico de Diseño Curricular (7 Fases)
 
-1. **Fase 1 — Concreción Criterial y Deconstrucción (100 % Criterios):**
+1. **Fase 1 — Concreción Criterial y Deconstrucción por Producto (100 % Criterios, 1 fila = 1 Producto):**
    * Inventario previo obligatorio del 100 % de los criterios oficiales del curso/materia.
-   * Deconstrucción de cada criterio en **2 productos tangibles** (`[Criterio].[Secuencia]`, ej. `1.1.1` y `1.1.2`), repartiendo el 100 % de los Descriptores Operativos del Perfil de Salida (o Competencias Clave en Infantil) y vinculando los Saberes Básicos (Bloque y n.º).
+   * Deconstrucción de cada criterio en **2 productos tangibles** (`[Criterio].[Secuencia]`, ej. `1.1.1` y `1.1.2`), **clasificando los elementos curriculares por Producto en filas independientes** (`2N` filas para `N` criterios, con el Producto en la Columna 1; prohibido agrupar los 2 productos de un criterio en una sola fila o asignar descriptores y saberes en bloque al criterio), repartiendo entre las 2 filas el 100 % de los Descriptores Operativos del Perfil de Salida (o Competencias Clave en Infantil) y vinculando los Saberes Básicos (Bloque y n.º) de cada producto.
 2. **Fase 2 — Rúbricas Analíticas Oficiales por Producto con Graduadores (100 % Productos y Criterios):**
    * **Una rúbrica analítica independiente por cada Producto (`1.1.1`, `1.1.2`...)** generado en la Fase 1 (prohibido agrupar los 2 productos en una sola rúbrica por criterio).
    * **Verbo invariable** en los 4 niveles de desempeño.

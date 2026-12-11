@@ -10,7 +10,7 @@ Este documento constituye la **guía maestra de instrucciones y procedimientos**
 [ 📌 PASO 0: Datos de Partida (Etapa, Materia/Módulo, Nivel, CCAA) ]
                                 │
                                 ▼
-[ PASO 1: Concreción Criterial / Deconstrucción e Instrumentos (Productos) ]
+[ PASO 1: Concreción Criterial por Producto (1 fila = 1 Producto, 2N filas) ]
                                 │
                                 ▼  ◄─── [Pausa de Control Inter-Fase: Avanzar o Ajustar]
 [ PASO 2: Elaboración de Rúbricas Oficiales con Graduadores y Ejemplos ]
@@ -86,10 +86,15 @@ Al concluir cada fase o unidad didáctica, el agente **se detiene obligatoriamen
    * A cada uno de los 2 Productos diseñados se le relacionan obligatoriamente sus **Descriptores Operativos específicos** (excepto en Educación Infantil, donde se asocian Competencias Clave al no haber descriptores operativos de salida) y los **Saberes Básicos (citando Bloque y número oficial según el currículo)**.
    * Repartir la **totalidad** de los descriptores oficiales del criterio entre los 2 productos diseñados (**no puede quedar ningún descriptor sin asignar**).
 6. **Formato Numérico Estándar:** Cada instrumento se numera como `[Criterio].[Secuencia]` (ej: `1.1.1. Guía de Audición`, `1.1.2. Infografía de Hábitos Saludables`).
-7. **Tabla de Deconstrucción Obligatoria:**
-   * `N.º Criterio` | `Descriptores Operativos / Comp. Clave` | `Saberes Básicos (Bloque y N.º Oficial)` | `Parte del Criterio Evaluada (Cita Textual)` | `Instrumento de Evaluación (Producto Numerado)`
+7. **Clasificación Obligatoria por Producto (1 fila = 1 Producto; PROHIBIDO clasificar o agrupar por Criterio):**
+   * Cada Producto (`[Criterio].[Secuencia]`) ocupa **su propia fila independiente** (`2N` filas para `N` criterios) con el Producto en la **Columna 1**, su fracción textual del criterio, sus Descriptores Operativos (o CC en Infantil) y sus Saberes Básicos específicos (Bloque y n.º oficial). Queda terminantemente prohibido agrupar los 2 productos de un criterio en una sola fila o asignar descriptores y saberes en bloque al criterio.
+   * **Tabla de Deconstrucción Obligatoria (Columna 1 = Producto):**
+     `| Instrumento de Evaluación (Producto Numerado) | N.º Criterio | Parte del Criterio Evaluada (Cita Textual) | Descriptores Operativos / Comp. Clave del Producto | Saberes Básicos del Producto (Bloque y N.º Oficial) |`
+   * *Micro-ejemplo (2 filas independientes para el criterio 1.1):*
+     `| **1.1.1.** [Producto A] | 1.1 | *"[Primera parte literal]"* | [Descriptores A] | [Bloque y n.º específicos de 1.1.1] |`
+     `| **1.1.2.** [Producto B] | 1.1 | *"[Segunda parte literal]"* | [Descriptores B restantes] | [Bloque y n.º específicos de 1.1.2] |`
 8. **Línea de Auditoría de Cobertura:** Antes del menú de control inter-fase, imprimir obligatoriamente:  
-   `✅ Control de Cobertura Criterial: 100% cubierto (N de N criterios oficiales deconstruidos | 0 omitidos)`.
+   `✅ Control de Cobertura por Producto: 100% cubierto (N de N criterios oficiales deconstruidos en 2N productos en filas individuales | 100% descriptores repartidos | 0 omitidos)`.
 
 > **Pausa de Control Inter-Fase:** Al finalizar el Paso 1, pregunta al docente si desea pasar a la siguiente fase o realizar ajustes.
 

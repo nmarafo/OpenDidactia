@@ -40,13 +40,17 @@
 
 ---
 
-## 4. Matriz Curricular: Competencias Específicas, Criterios y Ponderación
+## 4. Matriz Curricular y Deconstrucción por Producto (Fase 1)
 
-| Competencia Específica | Criterio de Evaluación Oficial | Instrumentos (Productos Deconstruidos) | Ponderación (%) |
-| :--- | :--- | :--- | :---: |
-| **CE1:** *[Enunciado]* | **Crit. 1.1:** *[Enunciado]* | 1.1.1. *[Producto 1]*<br>1.1.2. *[Producto 2]* | **15%** |
-| **CE2:** *[Enunciado]* | **Crit. 2.1:** *[Enunciado]* | 2.1.1. *[Producto 3]* | **20%** |
-| *[...] | *[...] | *[...] | *[...] |
+> **Regla Estricta:** Cada Producto (Instrumento de Evaluación) ocupa **su propia fila independiente** (N criterios = 2N filas). Queda **prohibido** agrupar los 2 productos de un criterio en una misma fila o asignar descriptores y saberes en bloque al criterio.
+
+| Instrumento (Producto Numerado) | N.º Criterio y CE | Parte del Criterio Evaluada (Cita Textual) | Descriptores Operativos del Producto (o CC en EI) | Saberes Básicos del Producto (Bloque y N.º) | Ponderación (%) |
+| :--- | :---: | :--- | :--- | :--- | :---: |
+| **1.1.1.** *[Producto 1]* | **Crit. 1.1** (CE1) | *"[Primera parte literal del criterio 1.1]"* | *[Subconjunto A de descriptores]* | *[Bloque y n.º específicos de 1.1.1]* | **15%** *(Crit. 1.1)* |
+| **1.1.2.** *[Producto 2]* | **Crit. 1.1** (CE1) | *"[Segunda parte literal del criterio 1.1]"* | *[Subconjunto B restante — 100% cubierto]* | *[Bloque y n.º específicos de 1.1.2]* | *(incluido en 1.1)* |
+| **2.1.1.** *[Producto 3]* | **Crit. 2.1** (CE2) | *"[Primera parte literal del criterio 2.1]"* | *[Subconjunto A de descriptores]* | *[Bloque y n.º específicos de 2.1.1]* | **20%** *(Crit. 2.1)* |
+| **2.1.2.** *[Producto 4]* | **Crit. 2.1** (CE2) | *"[Segunda parte literal del criterio 2.1]"* | *[Subconjunto B restante — 100% cubierto]* | *[Bloque y n.º específicos de 2.1.2]* | *(incluido en 2.1)* |
+| *[...] | *[...] | *[...] | *[...] | *[...] | *[...] |
 
 ---
 

@@ -47,12 +47,12 @@
 
 ### 3.2. Tabla de Deconstrucción de Criterios en Instrumentos (Productos)
 
-> **Regla de Oro:** Todos los descriptores operativos asociados al criterio en el currículo deben quedar distribuidos entre los productos diseñados. No puede quedar ningún descriptor sin asignar.
+> **Regla de Oro:** Cada Producto ocupa **su propia fila independiente** (prohibido agrupar 2 productos en una sola fila por criterio). Todos los descriptores operativos y saberes básicos asociados al criterio deben quedar distribuidos entre sus productos sin dejar ninguno sin asignar.
 
-| N.º Criterio | Bloque de Descriptores Oficiales | Parte del Criterio Evaluada (Cita Textual) | Instrumento de Evaluación (Producto Numerado: [Criterio].[Secuencia]) |
-| :---: | :--- | :--- | :--- |
-| **Crit. 1.1** | *[CCL1, STEM2, CD3]* | *"[Cita textual de la primera parte del criterio]"* | **1.1.1. [Nombre del Producto 1, ej: Guía de Audición]** |
-| **Crit. 1.1** | *[CPSAA4, CC3]* | *"[Cita textual de la segunda parte del criterio]"* | **1.1.2. [Nombre del Producto 2, ej: Podcast Cooperativo]** |
+| Instrumento de Evaluación (Producto Numerado) | N.º Criterio | Parte del Criterio Evaluada (Cita Textual) | Descriptores Operativos del Producto (o CC en EI) | Saberes Básicos del Producto (Bloque y N.º) |
+| :--- | :---: | :--- | :--- | :--- |
+| **1.1.1. [Nombre del Producto 1, ej: Guía de Audición]** | **Crit. 1.1** | *"[Cita textual de la primera parte del criterio]"* | *[CCL1, STEM2, CD3]* | *[Bloque y n.º específicos de 1.1.1]* |
+| **1.1.2. [Nombre del Producto 2, ej: Podcast Cooperativo]** | **Crit. 1.1** | *"[Cita textual de la segunda parte del criterio]"* | *[CPSAA4, CC3]* | *[Bloque y n.º específicos de 1.1.2]* |
 
 ### 3.3. Saberes Básicos Movilizados
 * **Bloque [Nombre del Bloque]:**

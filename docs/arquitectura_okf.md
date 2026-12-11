@@ -145,7 +145,7 @@ flowchart TD
     B --> D["Recepción de la Fuente Curricular Oficial Externa (open-lex-edu / boletín oficial / documento aportado)"]
     D --> E["Extracción y CALCADO LITERAL de Criterios y Saberes Básicos (Fuente Externa - Prohibido inventar)"]
     
-    C --> F["Fase 1: Deconstrucción en 2 Productos Tangibles por Criterio (Metodología OKF)"]
+    C --> F["Fase 1: Deconstrucción y Clasificación por Producto (1 fila = 1 Producto, 2N filas)"]
     E --> F
     F --> G["Fase 2: Rúbricas Analíticas con Graduadores en Negrita (Guía Técnica OKF)"]
     G --> H["Fase 3: Matriz Anual de 9 SAs articulada con Efemérides de la CCAA (Catálogo OKF)"]

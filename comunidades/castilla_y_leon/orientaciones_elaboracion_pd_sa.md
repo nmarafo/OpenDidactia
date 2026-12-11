@@ -57,7 +57,7 @@ En el diseño de cualquier PD o SDA en Castilla y León, debe referenciarse prec
 
 Al aplicar el flujo de OpenDidactia en esta comunidad autónoma, el docente o agente de IA debe verificar secuencialmente:
 
-1. **Deconstrucción:** Desglose del 100% de los descriptores operativos o competencias clave del criterio en 1-2 productos tangibles.
+1. **Deconstrucción por Producto (Fase 1):** Clasificación en filas individuales por Producto (2 productos tangibles por criterio, prohibido agrupar por criterio), asignando a cada producto su fracción literal del criterio, sus descriptores operativos (o competencias clave en Infantil, repartiendo el 100% entre los 2 productos) y sus saberes básicos específicos (Bloque y n.º).
 2. **Rúbricas:** Rúbrica analítica por cada producto con 4 niveles de desempeño y ejemplo descriptivo de manifestación.
 3. **Planificación Anual (9 SDAs):** Distribución equilibrada en los 3 trimestres, conectando retos con efemérides y programas autonómicos.
 4. **Desarrollo de SDAs (Docente + Alumnado):**
