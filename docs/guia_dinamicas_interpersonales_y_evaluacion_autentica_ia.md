@@ -71,14 +71,20 @@ De este modo, la autenticidad de la evaluación no depende de detectores poco fi
 
 ---
 
-## 5. Cuatro Protocolos de Aula para Integrar la IA sin Perder el Vínculo Humano
+## 5. Diez Protocolos de Aula para Integrar la IA sin Perder el Vínculo Humano
 
-El procedimiento detallado paso a paso, los tiempos y el registro individual de estos cuatro protocolos se encuentran desarrollados en la **Sección 6** del [Catálogo de Rutinas de Pensamiento y Dinámicas de Grupo](catalogo_rutinas_pensamiento_y_dinamicas_grupo.md):
+El procedimiento detallado paso a paso, los tiempos y el registro individual de estos diez protocolos (aplicables a sesiones de 55 minutos en Régimen General, FP y ERE) se encuentran desarrollados en la **Sección 6** del [Catálogo de Rutinas de Pensamiento y Dinámicas de Grupo](catalogo_rutinas_pensamiento_y_dinamicas_grupo.md):
 
 1. ***Lápices y Pantallas al Centro*:** separa físicamente la deliberación humana previa y la síntesis individual posterior del tramo central de consulta digital guiada.
 2. ***Auditoría Cooperativa de IA* (*El Semáforo* + *¿Qué te hace decir eso?*):** el equipo examina un texto o dato generado por IA, detecta alucinaciones o descontextualizaciones (especialmente respecto a la realidad de Canarias) y justifica oralmente cada corrección con fuentes reales.
 3. ***Defensa en La Pecera o Paseo por el Museo con Preguntas Cruzadas*:** triangulación oral e interpersonal sobre un producto digital previo mediante preguntas sin guion en aula.
 4. ***Triangulación Individual en `1-2-4` y `Jigsaw`*:** extracción sistemática de evidencia individual (fase 1 en `1-2-4`, explicación de experto y síntesis individual en `Jigsaw`) sin romper la interdependencia positiva del equipo.
+5. ***Ingeniería Inversa de Prompts en Equipo* (*Folio Giratorio de Prompts*):** redacción en papel, predicción de sesgos y análisis compartido tras una única consulta grupal.
+6. ***Tribunal de Veracidad / Juicio Socrático a la IA*:** roles rotativos de *Fiscalía*, *Defensa* y *Jurado de Evidencias* para contrastar respuestas de IA únicamente con fuentes curriculares o técnicas reales.
+7. ***Citas Rápidas de Contrastación sin Pantallas* (*Speed-Dating Cognitivo*):** tres rondas breves en círculos concéntricos defendiendo conclusiones de memoria e intercambiando preguntas críticas.
+8. ***El Eslabón Humano* (*Co-creación en 3 Capas con Raíz Local*):** combina datos comunitarios o patrimonio local insustituibles, andamiaje ético digital y mesa redonda de firma y justificación humana.
+9. ***Giro Inesperado sin Pantallas* (*Estación de Crisis / Live Pivot*):** resolución cooperativa cara a cara y sin dispositivos ante una incidencia o restricción real introducida en directo por el docente.
+10. ***Círculo de Transparencia y Metacognición Compartida*:** cierre en círculo físico reconociendo qué aportó la IA, qué ayuda de un compañero resultó clave y qué domina cada estudiante *(estatus estrictamente `FORMATIVA (NO CALIFICABLE)`)*.
 
 ---
 

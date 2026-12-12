@@ -81,6 +81,8 @@ Cuando el alumnado dispone de IA capaz de redactar ensayos, memorias técnicas, 
 | **D. Música y Danza (Conservatorios)** | Análisis formal, armonía escrita o reseñas históricas con IA. | Escucha interactiva en **música de cámara/coro/conjunto**, lectura a vista, improvisación guiada y **audición pública comentada** en vivo. | Escala **1–10 entera sin decimales** y bloqueo por instrumento troncal. |
 | **E. Artísticas Superiores (EEAASS)** | Ensayos académicos, investigaciones artísticas y TFE asistidos acríticamente. | Seminarios críticos presenciales, *peer-critique* formativo de taller/escena, cuaderno de investigación contrastado y **defensa ante tribunal**. | Escala **0–10 con un decimal** y **créditos ECTS**. |
 
+> **Repertorio de protocolos presenciales ante la IA:** Para articular estas dinámicas en sesiones de aula, taller o ensayo sin perder el vínculo interpersonal, véanse los 10 protocolos operativos de la Sección 6 del [Catálogo de Rutinas y Dinámicas](catalogo_rutinas_pensamiento_y_dinamicas_grupo.md) (*Citas rápidas sin pantallas* y *Giro inesperado* en EOI y EDRE; *El eslabón humano* y *Galería* en Artes Plásticas y Conservatorios; *Tribunal de veracidad* y *Círculo de transparencia* en EEAASS).
+
 ---
 
 ## 5. Trazabilidad con el Estándar OKF

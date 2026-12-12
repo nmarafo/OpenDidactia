@@ -61,6 +61,7 @@ Estructuras de aprendizaje cooperativo formal (Spencer Kagan y Pere Pujolàs) qu
 * **PARADA DE 3 MINUTOS:** En medio de una explicación o modelado docente, se detiene la sesión durante 3 minutos para que los equipos dialoguen y formulen dos preguntas clarificadoras.
 * **ROMPECABEZAS (JIGSAW):** El material se divide en partes. Cada miembro del equipo se convierte en "experto" en una sección, se reúne con expertos de otros grupos para profundizar, y regresa a su equipo base para enseñar a sus compañeros.
 * *Otras estructuras catalogadas:* La Pecera (Fishbowl), Paseo por el Museo (Gallery Walk), Cabezas Numeradas Juntas, Parejas Cooperativas de Comprobación, Grupos de Investigación.
+* **Protocolos de Aula en la Era de la IA (10 dinámicas):** *Lápices y pantallas al centro*, *Auditoría cooperativa de IA*, *Defensa en La Pecera / Galería*, *Triangulación individual en 1-2-4 y Jigsaw*, *Ingeniería inversa de prompts*, *Tribunal de veracidad*, *Citas rápidas sin pantallas*, *El eslabón humano*, *Giro inesperado sin pantallas* y *Círculo de transparencia y metacognición* (procedimiento completo en la Sección 6 del [Catálogo de Rutinas y Dinámicas](catalogo_rutinas_pensamiento_y_dinamicas_grupo.md)).
 
 ---
 

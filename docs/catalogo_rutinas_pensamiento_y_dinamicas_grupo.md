@@ -378,7 +378,7 @@ Cuando un docente o un Agente de IA diseñe una sesión en OpenDidactia, **cada 
 
 ## 6. Dinámicas de Grupo y Relaciones Interpersonales en la Era de la IA (Evaluación Auténtica en Aula)
 
-Cuando la Inteligencia Artificial facilita al alumnado datos inmediatos, resúmenes y borradores de productos digitales, el tiempo presencial de aula potencia aquello que ninguna herramienta automatizada puede sustituir: la **deliberación cara a cara, la escucha activa, el contraste crítico entre iguales y la verificación auténtica en vivo**. Para orientar las sesiones de la **Fase 4** con amparo normativo (véase la [Guía de Dinámicas Interpersonales y Evaluación Auténtica ante la IA](guia_dinamicas_interpersonales_y_evaluacion_autentica_ia.md)), se incorporan cuatro protocolos operativos:
+Cuando la Inteligencia Artificial facilita al alumnado datos inmediatos, resúmenes y borradores de productos digitales, el tiempo presencial de aula potencia aquello que ninguna herramienta automatizada puede sustituir: la **deliberación cara a cara, la escucha activa, el contraste crítico entre iguales y la verificación auténtica en vivo**. Para orientar las sesiones de la **Fase 4** con amparo normativo (véase la [Guía de Dinámicas Interpersonales y Evaluación Auténtica ante la IA](guia_dinamicas_interpersonales_y_evaluacion_autentica_ia.md)), se incorporan diez protocolos operativos aplicables a sesiones de 55 minutos en los tres motores de OpenDidactia (Régimen General, FP y ERE):
 
 ### 6.1. LÁPICES Y PANTALLAS AL CENTRO (*Deliberación Humana antes del Dispositivo*)
 * **Propósito:** Separar físicamente la fase de pensamiento compartido y consenso interpersonal de la fase de consulta o producción asistida con IA/dispositivos digitales.
@@ -411,10 +411,69 @@ Cuando la Inteligencia Artificial facilita al alumnado datos inmediatos, resúme
   2. En **`Rompecabezas (Jigsaw)`**, recoger una evidencia breve de cómo cada especialista explica su bloque al grupo base y de la tarea de síntesis individual que integra los cuatro bloques.
   3. Mantener la **frontera *Vehículo vs. Objeto Evaluable***: la rúbrica valora exclusivamente los aprendizajes prescritos en el criterio oficial (disciplinares y, solo si constan en el criterio, cooperativos/comunicativos).
 
-### 6.5. Tabla de Trazabilidad Rápida en Aula
-| Qué puede apoyar la IA (fuera o dentro con guía) | Qué potencia el aula presencial (Dinámica de grupo) | Evidencia individual evaluable (vinculada al criterio) |
-| :--- | :--- | :--- |
-| Búsqueda inicial de datos, lluvia de ideas o borradores | *Lápices y pantallas al centro* + *1-2-4* (contraste previo) | Hipótesis y síntesis escrita u oral individual |
-| Generación de textos, esquemas o prototipos digitales | *Auditoría cooperativa de IA* (*El Semáforo* + evidencias) | Detección argumentada de errores y mejora justificada |
-| Maquetación o soporte multimedia del producto final | *Defensa en La Pecera* o *Galería con preguntas cruzadas* | Réplica oral individual sin guion defendiendo los saberes |
-| Preparación de bloques informativos diferenciados | *Rompecabezas (Jigsaw)* + *Folio Giratorio* | Explicación individual al grupo base y síntesis final |
+### 6.5. INGENIERÍA INVERSA DE PROMPTS EN EQUIPO (*Folio Giratorio de Prompts*)
+* **Propósito:** Entrenar la alfabetización crítica en IA haciendo explícito qué conocimiento previo y qué preguntas humanas determinan la calidad de una consulta digital antes de encender las pantallas.
+* **Procedimiento Operativo:**
+  1. *Diseño del Prompt en Papel (6-8 min):* Con los dispositivos apagados, el cuarteto redacta por turnos un *prompt* en un folio compartido precisando contexto, restricciones y criterio curricular de contraste.
+  2. *Predicción de Respuesta y Sesgos (4 min):* Antes de consultar, el equipo anota qué cree que responderá la IA y qué lagunas, sesgos o errores locales podría cometer.
+  3. *Consulta Única y Análisis Cara a Cara (12-14 min):* Se ejecuta una única consulta compartida (4 min) y el grupo contrasta en voz alta qué conocimiento humano faltaba en la pregunta inicial y cómo reformularla (8-10 min).
+* **Rol Docente, Registro Individual y Estatus Evaluativo:** Moderar la formulación de preguntas pertinentes sin usar la pantalla como sustituto del estudio; estatus habitual `FORMATIVA (NO CALIFICABLE)` o `AVANCE DE PRODUCTO CALIFICABLE`.
+* **Encaje en los 3 motores:** Régimen General (ESO/Bachillerato y Primaria superior), Formación Profesional (consultas técnicas de normativa o código) y ERE (análisis comparado de estilos, repertorios o referencias).
+
+### 6.6. TRIBUNAL DE VERACIDAD / JUICIO SOCRÁTICO A LA IA
+* **Propósito:** Desmitificar la autoridad aparente de los textos o soluciones generadas por IA mediante la deliberación argumentada, la escucha activa y el rigor documental entre iguales.
+* **Procedimiento Operativo:**
+  1. *Preparación de Roles sin Pantallas (10 min):* Ante un ensayo, diagnóstico técnico o análisis generado por IA, los equipos asumen tres roles rotativos: **Fiscalía** (detecta alucinaciones, errores conceptuales o descontextualizaciones), **Defensa** (rescata lo aprovechable y propone cómo rigorizarlo) y **Jurado de Evidencias** (prepara preguntas de verificación).
+  2. *Vista Oral Estructurada (12 min):* Fiscalía y Defensa exponen y replican con respeto (*criticar ideas, nunca a compañeros*), respondiendo a las preguntas del Jurado.
+  3. *Veredicto Motivado con Fuentes Reales (6 min):* Cada integrante del Jurado emite y registra un dictamen fundamentado exclusivamente en fuentes curriculares o técnicas contrastadas.
+* **Rol Docente, Registro Individual y Estatus Evaluativo:** Velar por la cortesía dialógica y la frontera *Vehículo vs. Objeto Evaluable*; estatus `FORMATIVA (NO CALIFICABLE)` o `INSTRUMENTO CALIFICABLE` si verifica un criterio/RA de análisis o argumentación mediante registro individual y rúbrica de Fase 2.
+* **Encaje en los 3 motores:** ESO y Bachillerato, Formación Profesional (juicio técnico de soluciones, presupuestos o seguridad PRL) y ERE (EOI niveles B2–C2 y seminarios críticos en EEAASS).
+
+### 6.7. CITAS RÁPIDAS DE CONTRASTACIÓN SIN PANTALLAS (*Speed-Dating Cognitivo*)
+* **Propósito:** Romper grupos estancos, multiplicar la interacción interpersonal en toda la clase y verificar de manera ágil que cada estudiante comprende y sabe defender su trabajo sin depender de una pantalla.
+* **Procedimiento Operativo:**
+  1. *Retirada de Dispositivos (2 min):* Tras elaborar un borrador o esquema previo, se guardan todas las tabletas y portátiles; el alumnado conserva solo un guion mínimo de palabras clave.
+  2. *Tres Rondas de Contraste (12 min):* En dos círculos concéntricos (*interior/exterior*) o filas enfrentadas, se realizan 3 rondas de 4 minutos: cada pareja expone de memoria sus conclusiones y recibe 1 pregunta crítica y 1 propuesta de mejora.
+  3. *Cierre Individual de Mejora (5 min):* Cada estudiante anota en su cuaderno qué aportación de sus compañeros mejoró su trabajo y no procedía de ninguna IA.
+* **Rol Docente, Registro Individual y Estatus Evaluativo:** Controlar los tiempos de rotación y recoger evidencias orales breves con lista de cotejo; estatus `FORMATIVA (NO CALIFICABLE)`, `AVANCE` o contraste presencial integrado en un `INSTRUMENTO CALIFICABLE` con registro individual.
+* **Encaje en los 3 motores:** Régimen General, EOI (`PCTO` y mediación interactiva en vivo), Conservatorios/Artes Plásticas (presentación ágil de bocetos o análisis) y FP (defensa técnica rotativa entre puestos).
+
+### 6.8. EL ESLABÓN HUMANO (*Co-creación en 3 Capas con Raíz Local*)
+* **Propósito:** Situar las vivencias comunitarias, la investigación de campo y la curaduría humana como el núcleo insustituible de cualquier proyecto complejo frente a la automatización genérica.
+* **Procedimiento Operativo:**
+  1. *Capa 1 — Raíz Humana y Comunitaria (trabajo de campo/aula):* El equipo recoge entrevistas a familiares, mayores o profesionales locales, mediciones reales o elementos del patrimonio de Canarias imposibles de generar por una IA.
+  2. *Capa 2 — Andamiaje Digital / IA Ético:* Se emplea la IA de forma declarada como apoyo en estructuración, prototipado o limpieza formal sobre los datos propios recogidos en la Capa 1.
+  3. *Capa 3 — Curaduría y Firma Humana en Equipo (12-15 min):* En mesa redonda presencial, cada integrante justifica oralmente qué decisión creativa o técnica modificó respecto a la sugerencia de la IA y firma su contribución verificada.
+* **Rol Docente, Registro Individual y Estatus Evaluativo:** Exigir la trazabilidad entre datos locales reales y producto final; estatus `AVANCE` o `INSTRUMENTO CALIFICABLE` con evaluación individual de autoría mediante rúbrica oficial de Fase 2.
+* **Encaje en los 3 motores:** Régimen General (ABP y Aprendizaje-Servicio con patrimonio insular), FP (encargos reales de clientes locales con validación en taller) y ERE (Artes Plásticas, Música y proyectos/TFE de EEAASS).
+
+### 6.9. GIRO INESPERADO SIN PANTALLAS (*Estación de Crisis / Live Pivot*)
+* **Propósito:** Comprobar la transferencia real de los aprendizajes y entrenar la autorregulación emocional y la cooperación solidaria ante imprevistos sin auxilio automatizado.
+* **Procedimiento Operativo:**
+  1. *Introducción del Imprevisto (2 min):* Sobre un producto o planificación ya elaborados, el docente introduce en directo una restricción real no prevista (cambio de destinatario, fallo de material, exigencia PRL, adaptación DUA o cambio de instrumentación/tempo).
+  2. *Renegociación Cara a Cara (12-15 min):* Sin dispositivos ni conexión, el equipo coopera para rediseñar la respuesta manteniendo la viabilidad técnica o comunicativa.
+  3. *Defensa del Ajuste (8-10 min):* Cada miembro explica y defiende su parte del reajuste adaptado ante el docente o la clase.
+* **Rol Docente, Registro Individual y Estatus Evaluativo:** Plantear restricciones realistas alineadas con el criterio o RA y observar el desempeño individual; estatus `FORMATIVA (NO CALIFICABLE)` o `INSTRUMENTO CALIFICABLE` como verificación presencial de transferencia.
+* **Encaje en los 3 motores:** FP (incidencias de taller, cliente y PRL), EDRE (cambios tácticos en pista/campo), EOI (mediación comunicativa imprevista) y ESO/Bachillerato (ABP/ABR).
+
+### 6.10. CÍRCULO DE TRANSPARENCIA Y METACOGNICIÓN COMPARTIDA (*¿Qué hizo la IA, qué hicimos juntos, qué sé yo?*)
+* **Propósito:** Construir una cultura de honestidad académica que elimine el ocultamiento del uso de IA, refuerce el reconocimiento mutuo entre compañeros y consolide la metacognición.
+* **Procedimiento Operativo:**
+  1. *Disposición en Círculo sin Pantallas (2 min):* Se retiran mesas intermedias y dispositivos para favorecer la mirada directa y la escucha respetuosa (apoyo visual con tarjetas de turno DUA).
+  2. *Tres Turnos Breves (8-10 min):* Cada estudiante comparte de forma breve o mediante tarjeta gráfica: (a) qué le facilitó o en qué le confundió la IA, (b) **qué ayuda o idea concreta de un compañero le sirvió para comprender mejor**, y (c) qué sabe explicar o hacer ahora por sí mismo.
+* **Rol Docente, Registro Individual y Estatus Evaluativo:** Crear clima seguro sin juicios ni sanciones; estatus **estrictamente `FORMATIVA (NO CALIFICABLE)`** (nunca lleva nota ni porcentaje, evitando penalizar la sinceridad del alumnado).
+* **Encaje en los 3 motores:** Aplicable transversalmente al cierre de sesiones o proyectos en Régimen General (Primaria, ESO y Bachillerato), Formación Profesional y Enseñanzas de Régimen Especial.
+
+### 6.11. Tabla de Trazabilidad Rápida en Aula (10 Protocolos)
+| Qué puede apoyar la IA (fuera o dentro con guía) | Qué potencia el aula presencial (Dinámica de grupo) | Evidencia individual y estatus evaluativo | Encaje (3 Motores) |
+| :--- | :--- | :--- | :--- |
+| Búsqueda inicial de datos, lluvia de ideas o borradores | **6.1.** *Lápices y pantallas al centro* + *1-2-4* | Hipótesis y síntesis individual (`FORMATIVA` / `AVANCE`) | RG · FP · ERE |
+| Generación de textos, esquemas o prototipos digitales | **6.2.** *Auditoría cooperativa de IA* (*El Semáforo*) | Detección argumentada de errores (`AVANCE` / `CALIFICABLE`) | RG · FP · ERE |
+| Maquetación o soporte multimedia del producto final | **6.3.** *Defensa en La Pecera* o *Galería cruzada* | Réplica oral sin guion (`INSTRUMENTO CALIFICABLE`) | RG · FP · ERE |
+| Preparación de bloques informativos diferenciados | **6.4.** *Triangulación individual en 1-2-4 y Jigsaw* | Explicación al grupo base y síntesis (`FORMATIVA` / `CALIFICABLE`) | RG · FP · ERE |
+| Formulación inicial de consultas o búsqueda técnica | **6.5.** *Ingeniería inversa de prompts* (*Folio Giratorio*) | Prompt en papel y ajuste tras contraste (`FORMATIVA` / `AVANCE`) | RG · FP · ERE |
+| Ensayos, códigos o diagnósticos técnicos cerrados | **6.6.** *Tribunal de veracidad / Juicio socrático* | Dictamen oral o escrito con fuentes (`FORMATIVA` / `CALIFICABLE`) | ESO/Bach · FP · ERE |
+| Borradores individuales de análisis o guiones orales | **6.7.** *Citas rápidas sin pantallas* (*Speed-Dating*) | Explicación oral rotativa y mejora anotada (`FORMATIVA` / `CALIFICABLE`) | RG · EOI · Art · FP |
+| Prototipado sobre datos de campo o patrimonio local | **6.8.** *El eslabón humano* (*Co-creación en 3 capas*) | Curaduría firmada y justificación oral (`AVANCE` / `CALIFICABLE`) | RG · FP · ERE |
+| Planificación técnica, táctica o comunicativa base | **6.9.** *Giro inesperado sin pantallas* (*Live Pivot*) | Defensa del ajuste ante restricción real (`FORMATIVA` / `CALIFICABLE`) | FP · EDRE · EOI · RG |
+| Uso instrumental previo en cualquier fase del reto | **6.10.** *Círculo de transparencia y metacognición* | Reflexión compartida y reconocimiento entre pares (`FORMATIVA — NO CALIFICABLE`) | RG · FP · ERE |
