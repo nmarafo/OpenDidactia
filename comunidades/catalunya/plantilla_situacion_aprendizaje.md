@@ -71,7 +71,7 @@
     * *Representación:* [Apoyos visuales, formatos accesibles].
     * *Acción y Expresión:* [Canales alternativos de ejecución].
     * *Implicación:* [Vínculo con el entorno de Catalunya y elección de roles].
-  - **Evidencia / Instrumento:** *[Producto parcial evaluable, si procede].*
+  - **Estatus Evaluativo e Instrumento / Evidencia:** *[Etiqueta obligatoria: `FORMATIVA (NO CALIFICABLE)` | `AVANCE PRODUCTO [X.X.Y] (Formativo)` | `INSTRUMENTO CALIFICABLE: Producto [X.X.Y] · Criterio [X.X] · Rúbrica Oficial [X.X.Y] (Fase 2)`].*
   - **Recursos:** *[Materiales físicos o herramientas digitales].*
 
 ---

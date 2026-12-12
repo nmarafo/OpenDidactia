@@ -77,7 +77,7 @@
   * *Representación (El Qué):* *[Apoyos visuales, muro de palabras con pictogramas, vídeo con subtítulos]*
   * *Acción y Expresión (El Cómo):* *[Opciones para responder de forma oral, gráfica o digital]*
   * *Implicación (El Por qué):* *[Conexión con su entorno cercano en Canarias, clima seguro sin juicios]*
-* **Instrumento / Producto Generado y Evidencia Individual:** *[Producto o desempeño evaluable y evidencia individual observable dentro de la dinámica grupal, ej: Registro individual de hipótesis / aportación en fase 1 de 1-2-4 / defensa oral en La Pecera]*
+* **Estatus Evaluativo e Instrumento / Evidencia Individual:** *[Etiqueta obligatoria: `FORMATIVA (NO CALIFICABLE)` | `AVANCE PRODUCTO [X.X.Y] (Formativo)` | `INSTRUMENTO CALIFICABLE: Producto [X.X.Y] · Criterio [X.X] · Rúbrica Oficial [X.X.Y] (Fase 2)` + registro individual observable dentro de la dinámica, ej. fase 1 de `1-2-4` o defensa en `La Pecera`].*
 * **Recursos:** *[Pizarra digital, mural analógico, proyector]*
 
 #### Tarea 1.2: [Título de la Tarea] (Duración: 30 minutos)
@@ -88,7 +88,7 @@
   * *Representación:* *[...]*
   * *Acción y Expresión:* *[...]*
   * *Implicación:* *[...]*
-* **Instrumento / Evidencia Individual:** *[Producto o desempeño y registro individual observable dentro de la dinámica]*
+* **Estatus Evaluativo e Instrumento / Evidencia Individual:** *[Etiqueta obligatoria: `FORMATIVA (NO CALIFICABLE)` | `AVANCE PRODUCTO [X.X.Y] (Formativo)` | `INSTRUMENTO CALIFICABLE: Producto [X.X.Y] · Criterio [X.X] · Rúbrica Oficial [X.X.Y] (Fase 2)` + registro individual observable si es calificable].*
 * **Recursos:** *[...]*
 
 ---

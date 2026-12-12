@@ -50,7 +50,7 @@ Al concluir cada fase o unidad didáctica, el agente **se detiene obligatoriamen
   > *1. Diseñar versión ALUMNADO (Paso 6) de esta misma unidad (versión comunicativa 'El Reto').*  
   > *2. Desarrollar siguiente SA DOCENTE (Paso 5) (pasar a diseñar la siguiente unidad).*  
   > *3. Desarrollar con más detalle la Sesión [indicar n.º de Sesión] (desglose minucioso paso a paso de tareas, modelado docente, preguntas guía, andamiajes DUA y recursos específicos)."*  
-  > *(Si se elige la opción 3 o se solicita más detalle de una sesión concreta, el agente la desarrolla exhaustivamente antes de continuar).*
+  > *(Si se elige la opción 3 o se solicita más detalle de una sesión concreta, el agente la desarrolla exhaustivamente respetando estrictamente los criterios de la SA y la clasificación de estatus evaluativo de cada tarea, declarando «Sesión estrictamente formativa — NO calificable» si no cierra ningún producto de Fase 1, y prohibiendo añadir criterios ajenos o escalas calificables/conductuales).*
 
 * **Al concluir cada SA para el Alumnado (Paso 6):**
   > *"¿Cómo deseas proceder?*  
@@ -192,13 +192,17 @@ Al desarrollar cada Situación de Aprendizaje (ej. SA 1), el agente debe:
       * *Principio I (Representación):* Múltiples opciones de percepción, lenguaje y comprensión.
       * *Principio II (Acción y Expresión):* Opciones de respuesta física, herramientas expresivas y andamiaje de funciones ejecutivas.
       * *Principio III (Implicación):* Opciones para captar interés, mantener el esfuerzo y fomentar la autorregulación.
-   6. **Instrumentos de Evaluación / Productos y Evidencia Individual Observable:** Indicar qué producto o desempeño genera el alumnado, qué parte del criterio evalúa (si es tarea evaluable) y **qué evidencia individual observable registra el docente dentro de la dinámica grupal** (p. ej. fase 1 de `1-2-4`, redacción autónoma en *Lápices en mano*, defensa oral en *La Pecera* o lista de cotejo vinculada a la rúbrica).
+   6. **Estatus Evaluativo Obligatorio e Instrumento / Evidencia Individual Observable:** Marcar CADA tarea con una única etiqueta cerrada:
+      * **`FORMATIVA (NO CALIFICABLE)`:** actividad de aprendizaje, exploración o andamiaje (registro de aula para *feedback* y ajustes DUA, sin calificación ni rúbrica de Fase 2).
+      * **`AVANCE DE INSTRUMENTO CALIFICABLE [X.X.Y] (Seguimiento formativo)`:** borrador o fase intermedia de un Producto oficial de Fase 1 (retroalimentación de mejora sin nota definitiva).
+      * **`INSTRUMENTO CALIFICABLE: Producto [X.X.Y] | Criterio [X.X] | Rúbrica Oficial [X.X.Y] (Fase 2)`:** único momento en que se recoge la **evidencia individual observable** dentro de la dinámica grupal para calificar el criterio mediante su rúbrica de Fase 2.
    7. **Recursos y Materiales:** Espacios, herramientas digitales y materiales físicos necesarios.
 6. **Matriz y Reglas de Evaluación Criterial de la SA (Prohibición de Porcentajes por Producto, SA o Autoevaluación):**
    * **Prohibido ponderar porcentualmente productos/instrumentos o la propia SA** (ej. *50 % producto digital / 40 % defensa oral / 10 % diario metacognitivo*).
    * **Prohibido asignar porcentaje o nota calificable a la autoevaluación o coevaluación** (*Kit básico*, preg. 2.37: solo el docente califica mediante *heteroevaluación*; la autoevaluación y la coevaluación son exclusivamente formativas y metacognitivas).
    * **Igualdad de valor criterial en Canarias (*Kit básico*, pregs. 2.22, 2.25 y 2.40):** Todos los criterios de evaluación tienen el mismo valor; los dos productos de un mismo criterio (`X.X.1` y `X.X.2`) se integran en una valoración cualitativa/criterial continua del criterio sin otorgar nunca menor relevancia evidencial a la defensa presencial sin IA que al entregable digital.
    * **Distinción *Instrumento vs. Herramienta*:** En cualquier matriz evaluativa de la SA, diferenciar explícitamente **Instrumento de Evaluación** (producto/desempeño) de **Herramienta de Evaluación** (rúbrica analítica, escala, lista de cotejo o diana).
+   * **Trazabilidad Cerrada en Sesiones y Opción 3 (`Desarrollar Sesión [n.º]`):** Solo califican los Productos numerados de Fase 1 asignados a esa SA con su Rúbrica de Fase 2. Queda prohibido añadir criterios ajenos a la SA o inventar escalas calificables/conductuales en sesiones sin cierre de producto (que deben declararse expresamente como **«Sesión estrictamente formativa (NO calificable; prepara el Producto [X.X.Y] de la Sesión [N])»**).
    * **Adaptación territorial (otras CCAA):** La ponderación porcentual solo puede aplicarse a **Criterios de Evaluación** si la normativa autonómica correspondiente así lo contempla (nunca en Educación Infantil ni sobre instrumentos aislados o autoevaluación).
 
 > **Consulta de Cierre y Detalle:** Al finalizar cada SA Docente, el agente plantea obligatoriamente el menú de 3 opciones: 1. Diseñar versión Alumnado; 2. Desarrollar siguiente SA Docente; 3. Desarrollar con más detalle la Sesión [indicar n.º de Sesión].

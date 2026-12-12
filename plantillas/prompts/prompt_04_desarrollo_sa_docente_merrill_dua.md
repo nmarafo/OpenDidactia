@@ -29,13 +29,17 @@ CRITERIOS METODOLÓGICOS OBLIGATORIOS:
         * Representación (Qué): Apoyos perceptivos, glosarios visuales con pictogramas, alternativas textuales y audiovisuales adaptadas al contexto canario.
         * Acción y Expresión (Cómo): Opciones de respuesta física, herramientas expresivas diversificadas y andamiaje de funciones ejecutivas (listas de cotejo, temporizadores).
         * Implicación (Por qué): Reclutar el interés, retos auténticos, opciones de elección y retroalimentación formativa de maestría.
-   - 6. Instrumentos de Evaluación / Productos y Evidencia Individual Observable: Especificar qué producto o desempeño presencial genera el alumnado, qué parte del Criterio de Evaluación evalúa (en caso de ser evaluable) y, cuando se trabaje mediante dinámica grupal, qué evidencia individual observable recoge el docente (observación sistemática, fase individual de `1-2-4`, redacción en *Lápices en mano*, defensa oral o lista de cotejo vinculada al criterio).
+   - 6. Estatus Evaluativo Obligatorio e Instrumento / Evidencia Individual Observable: Etiquetar CADA tarea obligatoriamente con uno de estos 3 estados cerrados:
+        * `FORMATIVA (NO CALIFICABLE)`: actividad de aprendizaje, exploración o andamiaje (genera seguimiento de aula para *feedback* y DUA, sin calificación ni rúbrica de Fase 2).
+        * `AVANCE DE INSTRUMENTO CALIFICABLE [X.X.Y] (Seguimiento formativo)`: borrador o fase intermedia de un Producto oficial de Fase 1 (retroalimentación de mejora sin nota definitiva).
+        * `INSTRUMENTO CALIFICABLE: Producto [X.X.Y] | Criterio [X.X] | Rúbrica Oficial [X.X.Y] (Fase 2)`: único momento donde se recoge la **evidencia individual observable** dentro de la dinámica para calificar el criterio mediante su rúbrica oficial.
    - 7. Recursos y materiales: Herramientas analógicas, tecnológicas, espacios y fuentes necesarias.
 5. Evaluación Criterial de la SA (Prohibición de Porcentajes por Producto/SA y Autoevaluación Calificable):
    - Distinción obligatoria entre Instrumento de Evaluación (producto o desempeño observable) y Herramienta de Evaluación (rúbrica analítica, escala, lista de cotejo o diana).
    - PROHIBIDO asignar porcentajes mecánicos a productos/instrumentos o a la SA (ej. *50 % producto digital / 40 % defensa oral / 10 % diario metacognitivo*).
    - PROHIBIDO otorgar peso porcentual o nota calificable a la autoevaluación o coevaluación: solo el docente califica mediante heteroevaluación (*Kit básico*, preg. 2.37); la autoevaluación y coevaluación tienen carácter exclusivamente formativo y metacognitivo.
    - En Canarias todos los criterios de evaluación tienen igual valor (*Kit básico*, pregs. 2.22, 2.25 y 2.40); en otras CCAA la ponderación se aplica solo a criterios si su normativa autonómica la contempla (nunca en Educación Infantil). En el *Par Evaluativo Híbrido*, no otorgar nunca menor relevancia evidencial a la verificación presencial sin IA que al producto digital.
+   - Trazabilidad Evaluativa Cerrada: Solo califican los Productos de Fase 1 asignados a esa SA con su Rúbrica de Fase 2. Queda prohibido añadir criterios nuevos ajenos a la SA o inventar escalas de observación/listas de cotejo calificables (ni indicadores conductuales) en sesiones puramente formativas.
 
 ESTRUCTURA DE SALIDA:
 - Encabezado: Metodología Activa Vertebradora elegida y su justificación pedagógica, Elementos curriculares trabajados (Competencias Específicas, Criterios oficiales, Saberes Básicos) y Planes del Centro vinculados.
@@ -49,5 +53,5 @@ Al finalizar el desarrollo de la Situación de Aprendizaje para el docente, form
 2. Desarrollar siguiente SA DOCENTE (Fase 4) (pasar a diseñar la siguiente unidad).
 3. Desarrollar con más detalle la Sesión [indicar n.º de Sesión] (desglose minucioso paso a paso de tareas, modelado docente, preguntas guía, andamiajes DUA y recursos concretos)."
 
-*Si el docente selecciona la opción 3 (o solicita más detalles de una sesión concreta), profundiza exhaustivamente en dicha sesión antes de continuar.* 
+*Si el docente selecciona la opción 3 (o solicita más detalles de una sesión concreta), profundiza exhaustivamente en dicha sesión antes de continuar, manteniendo estrictamente los mismos criterios de la SA y las 3 etiquetas cerradas de estatus evaluativo; si la sesión no cierra ningún producto de Fase 1, declárala explícitamente «Sesión estrictamente formativa (NO calificable; prepara el Producto [X.X.Y] de la Sesión [N])» sin añadir criterios ajenos ni escalas calificables.*
 ```

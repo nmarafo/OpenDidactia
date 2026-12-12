@@ -40,8 +40,15 @@ Desarrolla la totalidad de las sesiones de la UT. Cada sesión lectiva tiene SIE
    - *Principio I. Representación (El Qué):* Fichas plastificadas en banco de trabajo, videoguías de demostración paso a paso accesibles por código QR, planos y diagramas unifilares en color de alto contraste, glosario técnico con pictogramas.
    - *Principio II. Acción y Expresión (El Cómo):* Menús alternativos de herramientas, listas de verificación de secuencias mecánicas/operativas (checklists), simuladores software de prueba previa antes de la manipulación física.
    - *Principio III. Implicación (El Por qué):* Conexión con un encargo de cliente real, autonomía en la elección de roles técnicos, retroalimentación formativa inmediata basada en estándares de tolerancia profesional.
-6. Instrumento de Evaluación / Evidencia: Producto técnico o desempeño presencial generado en la tarea, parte del CE / RA que evalúa (indicando si aplica rúbrica) y, cuando se trabaje en equipos ágiles, **evidencia individual observable en puesto de taller** registrada por el docente.
+6. Estatus Evaluativo Obligatorio e Instrumento / Evidencia Individual Observable en Puesto: Marca CADA tarea obligatoriamente con una de las 3 etiquetas cerradas:
+   - `FORMATIVA (NO CALIFICABLE)`: práctica guiada o diagnóstico previo en taller (registro formativo y ajustes DUA, sin nota ni rúbrica de Fase 2).
+   - `AVANCE DE PRODUCTO CALIFICABLE [<código>] (Seguimiento formativo)`: fase intermedia de un Producto oficial de Fase 1.
+   - `INSTRUMENTO CALIFICABLE: Producto [<código>] | RA/CEs | Rúbrica Oficial Fase 2`: único momento donde se recoge la **evidencia individual observable en puesto de taller** para calificar los CEs mediante su rúbrica oficial.
 7. Recursos de Taller, Herramientas, Maquinaria y EPIs Obligatorios (gafas de protección, guantes de nitrilo/mecánicos, calzado de seguridad, mascarilla o extractores).
+
+REGLA DE TRAZABILIDAD EVALUATIVA CERRADA (FASE 4 Y OPCIÓN 3):
+- Distingue Instrumento (producto/desempeño en taller) de Herramienta (rúbrica analítica/checklist). Solo califican los Productos de Fase 1 asignados a esa UT mediante su Rúbrica de Fase 2 (sin porcentajes arbitrarios por producto/UT ni auto/coevaluación calificable).
+- En sesiones sin cierre de producto y al aplicar la Opción 3 (`Desarrollar Sesión`), declara expresamente «Sesión estrictamente formativa (NO calificable; prepara el Producto [<código>] de la Sesión [N])» y prohíbe añadir RAs/CEs ajenos a la UT o inventar escalas conductuales/calificables paralelas.
 
 PREGUNTA DE CIERRE DE FASE Y BIFURCACIÓN:
 Al finalizar el desarrollo de la Unidad de Trabajo para el docente, formula obligatoriamente el siguiente menú numerado:

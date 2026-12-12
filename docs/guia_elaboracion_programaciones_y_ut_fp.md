@@ -53,7 +53,7 @@ Al concluir cada fase técnica o Unidad de Trabajo (UT), el agente **se detiene 
   > *"¿Cómo deseas proceder con esta unidad ([N.º y Título de la UT])?*  
   > *1. Diseñar la versión para el ALUMNADO (Fase 6: Encargo del Cliente) de esta misma UT.*  
   > *2. Desarrollar la siguiente SA-UT para el DOCENTE (Fase 5 de la siguiente unidad).*  
-  > *3. Desarrollar con más detalle la Sesión [indicar n.º de Sesión] (desglose minucioso de tareas de taller, modelado técnico, protocolos PRL y checklists)."*  
+  > *3. Desarrollar con más detalle la Sesión [indicar n.º de Sesión] (desglose minucioso de tareas de taller, modelado técnico, protocolos PRL y checklists —manteniendo exclusivamente los RAs/CEs de la UT y el estatus evaluativo cerrado de cada tarea, declarando «Sesión estrictamente formativa — NO calificable» si no cierra ningún producto de Fase 1)."*  
   > *(Si se elige la opción 3 o se solicita más detalle de una sesión de taller, el agente la desarrolla exhaustivamente antes de continuar).*
 
 * **Al concluir la SA-UT para el Alumnado (Fase 6):**
@@ -199,7 +199,11 @@ Cada sesión de 55 minutos debe contener un **mínimo de 2 tareas activas**, det
    - *Representación (El Qué):* Fichas técnicas plastificadas en banco de trabajo, videoguías QR con demostraciones paso a paso, pictogramas de advertencia y planos acotados en color.
    - *Acción y Expresión (El Cómo):* Menú de herramientas alternativas para el montaje, listas de verificación de calibración (checklists), simuladores digitales de pre-ensayo antes del corte físico.
    - *Implicación (El Por qué):* Retos auténticos con clientes reales del entorno, rotación equitativa de roles técnicos, retroalimentación formativa inmediata basada en tolerancias de calidad.
-6. **Instrumentos de Evaluación / Productos y Evidencia Individual Observable en Puesto:** Indicar qué producto o desempeño genera el alumnado, criterios/RA evaluados y la **evidencia individual observable en puesto de taller** registrada por el docente cuando se trabaje en equipos ágiles.
+6. **Estatus Evaluativo Obligatorio e Instrumento / Evidencia Individual Observable en Puesto:** Distinguir **Instrumento** (producto/desempeño) de **Herramienta** (rúbrica/checklist) y marcar CADA tarea obligatoriamente con una de las 3 etiquetas cerradas:
+   - **`FORMATIVA (NO CALIFICABLE)`:** práctica previa, diagnóstico o andamiaje técnico (genera seguimiento de taller para *feedback* y DUA, sin calificación ni rúbrica de Fase 2).
+   - **`AVANCE DE PRODUCTO CALIFICABLE [<código>] (Seguimiento formativo)`:** fase intermedia de un Producto oficial de Fase 1 (revisión formativa antes de su cierre).
+   - **`INSTRUMENTO CALIFICABLE: Producto [<código>] | RA/CEs | Rúbrica Oficial Fase 2`:** único momento en que el docente recoge la **evidencia individual observable en puesto de taller** y califica los CEs mediante su rúbrica oficial.
+   *(Trazabilidad Evaluativa Cerrada en Fase 5 y Opción 3: solo califican los Productos de Fase 1 asignados a esa UT, sin porcentajes arbitrarios por producto/UT ni auto/coevaluación calificable; en sesiones sin cierre de producto y al aplicar la Opción 3 «Desarrollar Sesión», declarar «Sesión estrictamente formativa — NO calificable» y prohibir añadir RAs/CEs ajenos a la UT o inventar escalas calificables/conductuales).*
 7. **Recursos de Taller, Herramientas, Maquinaria y EPIs obligatorios** (gafas de protección, guantes mecánicos, calzado de seguridad, extractores de humos).
 
 ---
@@ -221,7 +225,7 @@ Para comunicar la UT al alumnado se genera una versión directa, motivadora y li
 > *"¿Cómo deseas proceder con esta unidad ([N.º y Título de la UT])?*  
 > *1. Diseñar la versión para el ALUMNADO (Fase 6: Encargo del Cliente) de esta misma UT.*  
 > *2. Desarrollar la siguiente SA-UT para el DOCENTE (Fase 5 de la siguiente unidad).*  
-> *3. Desarrollar con más detalle la Sesión [indicar n.º de Sesión] (desglose minucioso de tareas de taller, modelado técnico, protocolos PRL y checklists)."*
+> *3. Desarrollar con más detalle la Sesión [indicar n.º de Sesión] (desglose minucioso de tareas de taller, modelado técnico, protocolos PRL y checklists —manteniendo exclusivamente los RAs/CEs de la UT y el estatus evaluativo cerrado de cada tarea, declarando «Sesión estrictamente formativa — NO calificable» si no cierra ningún producto de Fase 1)."*
 
 ---
 

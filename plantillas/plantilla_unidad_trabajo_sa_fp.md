@@ -79,7 +79,7 @@
   - *Representación (El Qué):* [Ficha técnica plastificada en puesto, videoguía QR de demostración, planos acotados a color].
   - *Acción y Expresión (El Cómo):* [Lista de control de calibración, menú de herramientas alternativas, simulador digital previo].
   - *Implicación (El Por qué):* [Elección de técnica de acabado, relevancia del encargo para un cliente real, feedback formativo de tolerancias].
-* **Instrumento de Evaluación / Evidencia Individual Observable:** *[Producto o desempeño generado en la tarea y evidencia individual observable en puesto de taller, si es evaluable].*
+* **Estatus Evaluativo e Instrumento / Evidencia Individual Observable en Puesto:** *[Etiqueta obligatoria: `FORMATIVA (NO CALIFICABLE)` | `AVANCE PRODUCTO [<código>] (Formativo)` | `INSTRUMENTO CALIFICABLE: Producto [<código>] · RA/CEs · Rúbrica Oficial (Fase 2)` + evidencia individual observable en puesto de taller si es calificable].*
 * **Recursos de Taller y EPIs Obligatorios:** *[Maquinaria, herramientas específicas, gafas de seguridad, guantes técnicos, calzado de seguridad].*
 
 #### Tarea [N.2]: [Nombre de la Tarea Técnica] (Duración: XX min)
