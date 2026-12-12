@@ -31,11 +31,11 @@ Terminología: "Instrumento" = PRODUCTO/DESEMPEÑO (Podcast, Guía, La Pecera, 1
 
 COBERTURA 100% Y CLASIFICACIÓN POR PRODUCTO (PROHIBIDO AGRUPAR POR CRITERIO):
 - Inventario previo: Liste todos los códigos oficiales: `Criterios oficiales a evaluar (100% currículo): [1.1, 1.2, ..., Total: N]`.
-- Deconstrucción 100% (Par Evaluativo Híbrido): 2 Productos por criterio (2N: `1.1.1`, `1.1.2`...), combinando si procede 1 creación/análisis (admite IA ética) + 1 desempeño presencial/oral/cooperativo. Prohibido omitir/muestrear; coteje currículo externo.
+- Deconstrucción 100% (Par Evaluativo Híbrido): 2 Productos por criterio (2N: `1.1.1`, `1.1.2`...), combinando si procede 1 creación/análisis (admite uso ético y declarado de IA) + 1 desempeño presencial/oral/cooperativo. Prohibido omitir/muestrear; coteje currículo externo.
 - 1 fila por Producto (PROHIBIDO agrupar por Criterio): Cada fila = UN Producto (`[Crit].[Sec]`) con SU fracción literal del criterio, SUS Descriptores (o CC en EI) y SUS Saberes (Bloque/n.º). Nunca agrupe 2 productos ni asigne en bloque al criterio; entre ambas filas cubra el 100% del texto y descriptores.
 - Tabla (Col. 1 = Producto; 2N filas): | Instrumento (Producto Numerado) | N.º Criterio | Cita Textual Evaluada | Descriptores (o CC en EI) | Saberes (Bloque y N.º) | Naturaleza (CE) e Implicación IA |
-  (Col. 6: 1-2 líneas: naturaleza respecto al CE —creación/análisis vs. presencial— y papel IA: apoyo ético/auditoría/sin IA; en EI solo lúdica/observacional).
-  Ej: `1.1.1. [Prod A] | 1.1 | "[1.ª parte]" | [Desc A] | [Bloque/n.º] | Creación (IA apoyo ético)`; `1.1.2. [Prod B] | 1.1 | "[2.ª parte]" | [Desc B] | [Bloque/n.º] | Presencial (sin IA)`.
+  (Col. 6: 1-2 líneas: naturaleza CE —creación/análisis vs. presencial— y papel IA: uso ético y declarado con contraste/auditoría/sin IA; prohibido escribir "IA ética"; en EI solo lúdica/observacional).
+  Ej: `1.1.1. [Prod A] | 1.1 | "[1.ª parte]" | [Desc A] | [Bloque/n.º] | Creación (uso ético y declarado de IA)`; `1.1.2. [Prod B] | 1.1 | "[2.ª parte]" | [Desc B] | [Bloque/n.º] | Presencial (sin IA)`.
 - Auditoría obligatoria: `✅ Control de Cobertura por Producto: 100% cubierto (N de N criterios en 2N productos/filas individuales | 100% descriptores | 0 omitidos)`.
 [AL COMPLETAR: Imprima auditoría y menú de Fase 1].
 

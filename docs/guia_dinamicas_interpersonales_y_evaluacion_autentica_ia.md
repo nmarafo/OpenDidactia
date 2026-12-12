@@ -13,7 +13,7 @@ Cuando la Inteligencia Artificial resuelve en segundos la búsqueda de datos, la
 * **Las relaciones interpersonales y la empatía:** asumir roles rotativos, ayudar a quien se bloquea, autorregular las emociones y vivir la responsabilidad compartida dentro de un equipo heterogéneo.
 * **La metacognición real:** distinguir qué ha aportado la herramienta digital, qué ha contrastado el equipo y qué domina de verdad cada estudiante por sí mismo.
 
-En lugar de plantear una carrera policial contra el uso de la IA en casa, OpenDidactia responde mediante **diseño curricular y metodológico**: combinar el apoyo ético y transparente de herramientas digitales con **evidencias presenciales, orales, manipulativas y cooperativas en el aula**.
+En lugar de plantear una carrera policial contra el uso de la IA en casa, OpenDidactia responde mediante **diseño curricular y metodológico**: combinar el uso ético y declarado de herramientas digitales o IA con **evidencias presenciales, orales, manipulativas y cooperativas en el aula**.
 
 ---
 
@@ -55,7 +55,7 @@ Para superar sin incidencias cualquier revisión del **Plan Evalúa** o de la **
 Dado que OpenDidactia deconstruye por defecto cada criterio de Régimen General en **2 instrumentos (`X.X.1` y `X.X.2`)**, el estándar promueve que —siempre que la naturaleza del criterio lo permita— ambos instrumentos conformen un **Par Evaluativo Híbrido**:
 
 1. **Instrumento `X.X.1` — Producto de creación, investigación o análisis:**
-   * Admite apoyo ético y transparente de recursos digitales o IA (exploración inicial de datos, contraste de fuentes, prototipado de borradores), declarando qué se consultó y qué modificó o verificó el alumnado.
+   * Admite un uso ético y declarado de recursos digitales o IA (exploración inicial de datos, contraste de fuentes, prototipado de borradores), declarando qué se consultó y qué modificó o verificó el alumnado. *(Precisión terminológica: escribir siempre «uso ético y declarado de IA» indicando su función de apoyo y contraste; evitar la abreviatura «IA ética», ya que la responsabilidad ética recae en el uso humano y no en la herramienta).*
 2. **Instrumento `X.X.2` — Desempeño presencial, oral, manipulativo o cooperativo en aula:**
    * Se desarrolla cara a cara sin delegación posible en la IA (*La Pecera*, defensa en *Galería*, explicación cruzada en *Rompecabezas/Jigsaw*, fase individual + consenso en *1-2-4*, resolución en silencio tras *Lápices al centro*, interpretación o práctica en vivo).
 
@@ -64,7 +64,7 @@ Desde la propia tabla de Fase 1 se explicita la naturaleza de cada producto resp
 
 | Instrumento (Producto Numerado) | N.º Criterio | Parte del Criterio Evaluada | Descriptores | Saberes | Naturaleza del Producto (CE) e Implicación de la IA |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| **1.1.1.** Guía auditiva comentada | Crit. 1.1 | *"Identificar los principales rasgos estilísticos..."* | `CCL2, CP3, CD1` | Bloque A.1, A.3 | **Creación/análisis** (evidencia análisis documental). **IA:** apoyo ético permitido en búsqueda y borrador con contraste de fuentes reales. |
+| **1.1.1.** Guía auditiva comentada | Crit. 1.1 | *"Identificar los principales rasgos estilísticos..."* | `CCL2, CP3, CD1` | Bloque A.1, A.3 | **Creación/análisis** (evidencia análisis documental). **IA:** uso ético y declarado permitido en búsqueda y borrador con contraste de fuentes reales. |
 | **1.1.2.** Audición comentada en vivo en *La Pecera* | Crit. 1.1 | *"...relacionándolos con su contexto histórico y cultural."* | `CCEC1, CCEC2` | Bloque A.2, A.4 | **Desempeño presencial/oral** (verifica dominio real del CE en aula). **IA:** sin IA; defensa oral individual sin guion. |
 
 De este modo, la autenticidad de la evaluación no depende de detectores poco fiables, sino de la **propia arquitectura de las evidencias**.

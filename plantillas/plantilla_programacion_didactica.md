@@ -42,9 +42,9 @@
 
 | Instrumento (Producto Numerado) | N.º Criterio y CE | Parte del Criterio Evaluada (Cita Textual) | Descriptores Operativos del Producto (o CC en EI) | Saberes Básicos del Producto (Bloque y N.º) | Naturaleza (CE) e Implicación IA |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| **1.1.1.** *[Producto A]* | **Crit. 1.1** (CE1) | *"[Primera parte literal del criterio 1.1]"* | *[Subconjunto A de descriptores]* | *[Bloque y n.º específicos de 1.1.1]* | Creación/análisis (IA apoyo ético contrastado; en EI lúdico/manipulativo) |
+| **1.1.1.** *[Producto A]* | **Crit. 1.1** (CE1) | *"[Primera parte literal del criterio 1.1]"* | *[Subconjunto A de descriptores]* | *[Bloque y n.º específicos de 1.1.1]* | Creación/análisis (uso ético y declarado de IA con contraste; en EI lúdico/manipulativo) |
 | **1.1.2.** *[Producto B]* | **Crit. 1.1** (CE1) | *"[Segunda parte literal del criterio 1.1]"* | *[Subconjunto B restante — 100% cubierto]* | *[Bloque y n.º específicos de 1.1.2]* | Desempeño presencial/oral (sin IA; defensa/observación en aula) |
-| **2.1.1.** *[Producto C]* | **Crit. 2.1** (CE2) | *"[Primera parte literal del criterio 2.1]"* | *[Subconjunto A de descriptores]* | *[Bloque y n.º específicos de 2.1.1]* | Creación/análisis (IA apoyo ético contrastado; en EI lúdico/manipulativo) |
+| **2.1.1.** *[Producto C]* | **Crit. 2.1** (CE2) | *"[Primera parte literal del criterio 2.1]"* | *[Subconjunto A de descriptores]* | *[Bloque y n.º específicos de 2.1.1]* | Creación/análisis (uso ético y declarado de IA con contraste; en EI lúdico/manipulativo) |
 | **2.1.2.** *[Producto D]* | **Crit. 2.1** (CE2) | *"[Segunda parte literal del criterio 2.1]"* | *[Subconjunto B restante — 100% cubierto]* | *[Bloque y n.º específicos de 2.1.2]* | Desempeño presencial/oral (sin IA; defensa/observación en aula) |
 | *[...] | *[...] | *[...] | *[...] | *[...] | *[...] |
 

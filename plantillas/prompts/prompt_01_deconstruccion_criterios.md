@@ -52,12 +52,12 @@ Genera la tabla con **1 fila independiente por cada Producto** (2 filas por crit
 3. `Parte del Criterio Evaluada por este Producto (Cita Textual)`
 4. `Descriptores Operativos asignados a este Producto (la suma de las 2 filas del criterio cubre el 100% de sus descriptores oficiales)`
 5. `Saberes Básicos movilizados por este Producto (Bloque y N.º oficial)`
-6. `Naturaleza del Producto (CE) e Implicación de la IA` (1-2 líneas explicando la naturaleza del producto respecto al Criterio de Evaluación —creación/análisis vs. desempeño presencial— y qué papel concreto cumple o excluye la IA: apoyo ético contrastado, auditoría crítica en equipo o sin IA).
+6. `Naturaleza del Producto (CE) e Implicación de la IA` (1-2 líneas explicando la naturaleza del producto respecto al Criterio de Evaluación —creación/análisis vs. desempeño presencial— y qué papel concreto cumple o excluye la IA: uso ético y declarado de IA con contraste de fuentes reales, auditoría crítica en equipo o sin IA; prohibido escribir «IA ética» o «con IA ética», ya que la ética recae en el uso humano y no en la herramienta).
 
 Micro-ejemplo de estructura obligatoria (2 filas independientes para el criterio 1.1):
 | Instrumento de Evaluación (Producto Numerado) | N.º Criterio | Parte del Criterio Evaluada por este Producto (Cita Textual) | Descriptores Operativos asignados a este Producto | Saberes Básicos movilizados por este Producto (Bloque y N.º) | Naturaleza del Producto (CE) e Implicación de la IA |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| **1.1.1.** [Producto A] | 1.1 | *"[Primera parte literal del criterio 1.1]"* | [Descriptores asignados a 1.1.1] | [Bloque y n.º específicos de 1.1.1] | Creación/análisis (evidencia el componente documental del CE). **IA:** apoyo ético permitido en borrador con contraste de fuentes. |
+| **1.1.1.** [Producto A] | 1.1 | *"[Primera parte literal del criterio 1.1]"* | [Descriptores asignados a 1.1.1] | [Bloque y n.º específicos de 1.1.1] | Creación/análisis (evidencia el componente documental del CE). **IA:** uso ético y declarado permitido en borrador con contraste de fuentes reales. |
 | **1.1.2.** [Producto B] | 1.1 | *"[Segunda parte literal del criterio 1.1]"* | [Descriptores restantes del criterio 1.1] | [Bloque y n.º específicos de 1.1.2] | Desempeño presencial/oral (verifica dominio real del CE en aula). **IA:** sin IA; defensa en vivo. |
 
 VERIFICACIÓN FINAL OBLIGATORIA:

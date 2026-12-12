@@ -49,7 +49,7 @@ Distribuido a lo largo de las **35 a 37 semanas lectivas** del año escolar en l
 | **Enero** | Inicio de enero | **Vuelta de Vacaciones y Reencuentro** | Evaluación formativa del 1.º trimestre, autorregulación y metas para el 2.º periodo. |
 | **Enero** | 24 de enero | **Día Internacional de la Educación** | Derecho universal a la educación, cooperación internacional y erradicación de la pobreza. |
 | **Enero** | 30 de enero | **Día Escolar de la No Violencia y la Paz (DENIP)** | Celebración universal en colegios e institutos: mediación escolar y cultura de paz. |
-| **Febrero** | 2.ª semana feb. | **Día de Internet Segura (*Safer Internet Day*)** | Ciberseguridad, prevención del ciberacoso, identidad digital, privacidad e IA ética. |
+| **Febrero** | 2.ª semana feb. | **Día de Internet Segura (*Safer Internet Day*)** | Ciberseguridad, prevención del ciberacoso, identidad digital, privacidad y uso ético de la IA. |
 | **Febrero** | 11 de febrero | **Día Internacional de la Mujer y la Niña en la Ciencia** | Referentes científicas y tecnólogas, ruptura de estereotipos de género y proyectos STEAM. |
 | **Febrero** | Fecha móvil | **Carnavales Escolares** | Creatividad plástica, dramatización, expresión corporal, patrimonio festivo y folclórico. |
 | **Marzo** | 8 de marzo | **Día Internacional de las Mujeres (8M)** | Igualdad laboral, corresponsabilidad, historia del movimiento feminista y coeducación. |

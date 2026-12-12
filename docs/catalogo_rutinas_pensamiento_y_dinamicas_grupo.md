@@ -442,7 +442,7 @@ Cuando la Inteligencia Artificial facilita al alumnado datos inmediatos, resúme
 * **Propósito:** Situar las vivencias comunitarias, la investigación de campo y la curaduría humana como el núcleo insustituible de cualquier proyecto complejo frente a la automatización genérica.
 * **Procedimiento Operativo:**
   1. *Capa 1 — Raíz Humana y Comunitaria (trabajo de campo/aula):* El equipo recoge entrevistas a familiares, mayores o profesionales locales, mediciones reales o elementos del patrimonio de Canarias imposibles de generar por una IA.
-  2. *Capa 2 — Andamiaje Digital / IA Ético:* Se emplea la IA de forma declarada como apoyo en estructuración, prototipado o limpieza formal sobre los datos propios recogidos en la Capa 1.
+  2. *Capa 2 — Uso Ético y Declarado de la IA (Andamiaje):* Se emplea la IA de forma declarada como apoyo en estructuración, prototipado o limpieza formal sobre los datos propios recogidos en la Capa 1.
   3. *Capa 3 — Curaduría y Firma Humana en Equipo (12-15 min):* En mesa redonda presencial, cada integrante justifica oralmente qué decisión creativa o técnica modificó respecto a la sugerencia de la IA y firma su contribución verificada.
 * **Rol Docente, Registro Individual y Estatus Evaluativo:** Exigir la trazabilidad entre datos locales reales y producto final; estatus `AVANCE` o `INSTRUMENTO CALIFICABLE` con evaluación individual de autoría mediante rúbrica oficial de Fase 2.
 * **Encaje en los 3 motores:** Régimen General (ABP y Aprendizaje-Servicio con patrimonio insular), FP (encargos reales de clientes locales con validación en taller) y ERE (Artes Plásticas, Música y proyectos/TFE de EEAASS).

@@ -51,7 +51,7 @@
 
 | Instrumento de Evaluación (Producto Numerado) | N.º Criterio | Parte del Criterio Evaluada (Cita Textual) | Descriptores Operativos del Producto (o CC en EI) | Saberes Básicos del Producto (Bloque y N.º) | Naturaleza (CE) e Implicación IA |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| **1.1.1. [Nombre del Producto 1, ej: Guía de Audición]** | **Crit. 1.1** | *"[Cita textual de la primera parte del criterio]"* | *[CCL1, STEM2, CD3]* | *[Bloque y n.º específicos de 1.1.1]* | Creación/análisis (IA apoyo ético contrastado; en EI lúdico/manipulativo) |
+| **1.1.1. [Nombre del Producto 1, ej: Guía de Audición]** | **Crit. 1.1** | *"[Cita textual de la primera parte del criterio]"* | *[CCL1, STEM2, CD3]* | *[Bloque y n.º específicos de 1.1.1]* | Creación/análisis (uso ético y declarado de IA con contraste; en EI lúdico/manipulativo) |
 | **1.1.2. [Nombre del Producto 2, ej: Podcast / Defensa en La Pecera]** | **Crit. 1.1** | *"[Cita textual de la segunda parte del criterio]"* | *[CPSAA4, CC3]* | *[Bloque y n.º específicos de 1.1.2]* | Desempeño presencial/oral (sin IA; defensa/observación en aula) |
 
 ### 3.3. Saberes Básicos Movilizados
